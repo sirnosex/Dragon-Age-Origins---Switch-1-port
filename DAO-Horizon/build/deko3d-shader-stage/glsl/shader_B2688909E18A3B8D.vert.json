@@ -1,0 +1,47 @@
+{
+ "name": "shader_B2688909E18A3B8D.vert",
+ "stage": "vert",
+ "attributes": [
+  {
+   "index": 0,
+   "slot": 0,
+   "offset_words": 0,
+   "format": "FMT_32_32_32_FLOAT",
+   "stride_words": 8,
+   "signed": true,
+   "integer": true,
+   "exp_adjust": 0
+  },
+  {
+   "index": 1,
+   "slot": 0,
+   "offset_words": 7,
+   "format": "FMT_8_8_8_8",
+   "stride_words": 8,
+   "signed": false,
+   "integer": false,
+   "exp_adjust": 0
+  },
+  {
+   "index": 2,
+   "slot": 0,
+   "offset_words": 3,
+   "format": "FMT_32_32_32_32_FLOAT",
+   "stride_words": 8,
+   "signed": true,
+   "integer": true,
+   "exp_adjust": 0
+  }
+ ],
+ "textures": {},
+ "interpolators": [
+  0,
+  1,
+  2
+ ],
+ "inputs": [],
+ "colors": [],
+ "has_jump": false,
+ "uses_bools": false,
+ "kill": false
+}

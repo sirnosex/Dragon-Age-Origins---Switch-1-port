@@ -1,0 +1,18 @@
+# Functions that must keep their registers in ctx (share_registers = true): pieces of a split function
+# entered with live registers, or prologue-less routines that write non-volatile registers. Named by
+# legobatman-recomp-main/tools/scripts/check_reads_before_writes.py and check_nonvolatile_writers.py, then
+# reviewed by hand. Listed after dao-overrides.toml, so these win (a [functions] entry replaces the whole
+# record, so each entry here must carry every field its address needs — none of these are declared there).
+[functions]
+
+# r97, both gates: a 2-instruction fragment (`lwz r20,16032(r30)`) with no prologue that is handed r30 live
+# and returns its result in r20. Both would be lost as locals.
+
+# r97, nonvolatile gate: 178 lines that load f14-f31 from the caller's r4 without saving them, so the caller
+# reads them back.
+"0x82aaaafc" = { share_registers = true }
+# Known exception, NOT marked: 0x83116840 is the game's setjmp (DAO.toml setjmp_address, replaced by the
+# generator's ppc_setjmp handling). It reads CR and f14-f31 before writing them because saving them into the
+# jmp_buf is its whole job, so check_reads_before_writes.py always reports it. Marking it share_registers
+# would force every caller to hand its registers over through ctx, which is the opposite of what is wanted.
+# (The sibling port excludes its own 826BB770 the same way.)

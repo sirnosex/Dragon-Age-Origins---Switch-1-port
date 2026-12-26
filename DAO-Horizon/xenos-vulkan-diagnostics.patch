@@ -1,0 +1,855 @@
+diff --git a/sdk/include/rex/graphics/vulkan/deferred_command_buffer.h b/sdk/include/rex/graphics/vulkan/deferred_command_buffer.h
+index 9d2a848..4678168 100644
+--- a/sdk/include/rex/graphics/vulkan/deferred_command_buffer.h
++++ b/sdk/include/rex/graphics/vulkan/deferred_command_buffer.h
+@@ -1,4 +1,5 @@
+ #pragma once
++#include <rex/graphics/dao_gpu_timing.h>
+ /**
+  ******************************************************************************
+  * Xenia : Xbox 360 Emulator Research Project                                 *
+@@ -181,6 +182,15 @@ class DeferredCommandBuffer {
+                 sizeof(VkBufferCopy) * region_count);
+   }
+ 
++  void CmdDaoCopyImage(VkImage source, VkImage dest, const std::vector<VkImageCopy>& regions) {
++    const size_t offset = rex::align(sizeof(ArgsDaoCopyImage), alignof(VkImageCopy));
++    auto* bytes = reinterpret_cast<uint8_t*>(WriteCommand(Command::kDaoCopyImage,
++        offset + regions.size() * sizeof(VkImageCopy)));
++    auto& args = *reinterpret_cast<ArgsDaoCopyImage*>(bytes);
++    args.source = source; args.dest = dest; args.count = uint32_t(regions.size());
++    std::memcpy(bytes + offset, regions.data(), regions.size() * sizeof(VkImageCopy));
++  }
++
+   void CmdVkBeginQuery(VkQueryPool query_pool, uint32_t query, VkQueryControlFlags flags) {
+     auto& args = *reinterpret_cast<ArgsVkBeginQuery*>(
+         WriteCommand(Command::kVkBeginQuery, sizeof(ArgsVkBeginQuery)));
+@@ -353,6 +363,7 @@ class DeferredCommandBuffer {
+ 
+  private:
+   enum class Command {
++    kDaoCopyImage,
+     kVkBeginRenderPass,
+     kVkBeginQuery,
+     kVkBindDescriptorSets,
+@@ -386,6 +397,7 @@ class DeferredCommandBuffer {
+   struct CommandHeader {
+     Command command;
+     uint32_t arguments_size_elements;
++    rex::graphics::dao_gpu::Category timing_category;
+   };
+   static constexpr size_t kCommandHeaderSizeElements =
+       (sizeof(CommandHeader) + sizeof(uintmax_t) - 1) / sizeof(uintmax_t);
+@@ -467,6 +479,12 @@ class DeferredCommandBuffer {
+     static_assert(alignof(VkImageSubresourceRange) <= alignof(uintmax_t));
+   };
+ 
++  struct ArgsDaoCopyImage {
++    VkImage source, dest;
++    uint32_t count;
++    static_assert(alignof(VkImageCopy) <= alignof(uintmax_t));
++  };
++
+   struct ArgsVkCopyBuffer {
+     VkBuffer src_buffer;
+     VkBuffer dst_buffer;
+diff --git a/sdk/include/rex/graphics/vulkan/render_target_cache.h b/sdk/include/rex/graphics/vulkan/render_target_cache.h
+index 34f7033..303e331 100644
+--- a/sdk/include/rex/graphics/vulkan/render_target_cache.h
++++ b/sdk/include/rex/graphics/vulkan/render_target_cache.h
+@@ -303,7 +303,7 @@ class VulkanRenderTargetCache final : public RenderTargetCache {
+                        VkImage image, VkDeviceMemory memory, VkImageView view_depth_color,
+                        VkImageView view_depth_stencil, VkImageView view_stencil,
+                        VkImageView view_srgb, VkImageView view_color_transfer_separate,
+-                       size_t descriptor_set_index_transfer_source)
++                       size_t descriptor_set_index_transfer_source, bool direct_copy_supported)
+         : RenderTarget(key),
+           render_target_cache_(render_target_cache),
+           image_(image),
+@@ -313,10 +313,15 @@ class VulkanRenderTargetCache final : public RenderTargetCache {
+           view_stencil_(view_stencil),
+           view_srgb_(view_srgb),
+           view_color_transfer_separate_(view_color_transfer_separate),
+-          descriptor_set_index_transfer_source_(descriptor_set_index_transfer_source) {}
++          descriptor_set_index_transfer_source_(descriptor_set_index_transfer_source),
++          direct_copy_supported_(direct_copy_supported) {}
+     ~VulkanRenderTarget();
+ 
+     VkImage image() const { return image_; }
++    bool direct_copy_supported() const { return direct_copy_supported_; }
++    // Only the last explicit zero clear is tracked. Any possible stencil
++    // write invalidates it before this image is used as a transfer source.
++    Transfer::Rectangle known_zero_stencil{};
+ 
+     VkImageView view_depth_color() const { return view_depth_color_; }
+     VkImageView view_depth_stencil() const { return view_depth_stencil_; }
+@@ -378,6 +383,7 @@ class VulkanRenderTargetCache final : public RenderTargetCache {
+ 
+     // 2 sampled images for depth / stencil, 1 sampled image for color.
+     size_t descriptor_set_index_transfer_source_;
++    bool direct_copy_supported_ = false;
+ 
+     VkPipelineStageFlags current_stage_mask_ = 0;
+     VkAccessFlags current_access_mask_ = 0;
+diff --git a/sdk/include/rex/ui/vulkan/functions/device_1_0.inc b/sdk/include/rex/ui/vulkan/functions/device_1_0.inc
+index aa55a4a..da95f92 100644
+--- a/sdk/include/rex/ui/vulkan/functions/device_1_0.inc
++++ b/sdk/include/rex/ui/vulkan/functions/device_1_0.inc
+@@ -13,6 +13,7 @@ XE_UI_VULKAN_FUNCTION(vkCmdBindVertexBuffers)
+ XE_UI_VULKAN_FUNCTION(vkCmdClearAttachments)
+ XE_UI_VULKAN_FUNCTION(vkCmdClearColorImage)
+ XE_UI_VULKAN_FUNCTION(vkCmdCopyBuffer)
++XE_UI_VULKAN_FUNCTION(vkCmdCopyImage)
+ XE_UI_VULKAN_FUNCTION(vkCmdCopyBufferToImage)
+ XE_UI_VULKAN_FUNCTION(vkCmdCopyImageToBuffer)
+ XE_UI_VULKAN_FUNCTION(vkCmdCopyQueryPoolResults)
+diff --git a/sdk/include/rex/ui/vulkan/functions/instance_1_0.inc b/sdk/include/rex/ui/vulkan/functions/instance_1_0.inc
+index b4ad934..0da71a5 100644
+--- a/sdk/include/rex/ui/vulkan/functions/instance_1_0.inc
++++ b/sdk/include/rex/ui/vulkan/functions/instance_1_0.inc
+@@ -6,6 +6,7 @@ XE_UI_VULKAN_FUNCTION(vkEnumeratePhysicalDevices)
+ XE_UI_VULKAN_FUNCTION(vkGetDeviceProcAddr)
+ XE_UI_VULKAN_FUNCTION(vkGetPhysicalDeviceFeatures)
+ XE_UI_VULKAN_FUNCTION(vkGetPhysicalDeviceFormatProperties)
++XE_UI_VULKAN_FUNCTION(vkGetPhysicalDeviceImageFormatProperties)
+ XE_UI_VULKAN_FUNCTION(vkGetPhysicalDeviceMemoryProperties)
+ XE_UI_VULKAN_FUNCTION(vkGetPhysicalDeviceProperties)
+ XE_UI_VULKAN_FUNCTION(vkGetPhysicalDeviceQueueFamilyProperties)
+diff --git a/sdk/src/graphics/vulkan/command_processor.cpp b/sdk/src/graphics/vulkan/command_processor.cpp
+index 09851bb..01852e5 100644
+--- a/sdk/src/graphics/vulkan/command_processor.cpp
++++ b/sdk/src/graphics/vulkan/command_processor.cpp
+@@ -1,3 +1,5 @@
++#include <rex/graphics/dao_frame_timing.h>
++#include <rex/graphics/dao_gpu_timing.h>
+ /**
+  ******************************************************************************
+  * Xenia : Xbox 360 Emulator Research Project                                 *
+@@ -55,6 +57,11 @@ extern "C" void RexNativeVideoShutdown() __attribute__((weak));
+ #endif
+ 
+ // Legacy backend compatibility aliases for shared readback controls.
++REXCVAR_DEFINE_BOOL(dao_skip_additive, false, "GPU/Vulkan",
++                    "DAO diagnostic: omit additive depth-tested color-only draws without memory export");
++REXCVAR_DEFINE_BOOL(dao_trace_passes, false, "GPU/Vulkan",
++                    "Trace draws, resolves and EDRAM transfers after a slow swap");
++
+ REXCVAR_DEFINE_BOOL(vulkan_readback_resolve, false, "GPU/Vulkan",
+                     "Read render-to-texture results on the CPU")
+     .lifecycle(rex::cvar::Lifecycle::kHotReload);
+@@ -2289,6 +2296,9 @@ extern "C" bool RexSwitchPerfSkip(unsigned bit);
+ 
+ void VulkanCommandProcessor::IssueSwap(uint32_t frontbuffer_ptr, uint32_t frontbuffer_width,
+                                        uint32_t frontbuffer_height) {
++  rex::graphics::dao_timing::Scope dao_swap_timing(rex::graphics::dao_timing::swap);
++  if (REXCVAR_GET(dao_trace_passes)) rex::graphics::dao_timing::AdvancePassTrace();
++  rex::graphics::dao_gpu::CategoryScope dao_gpu_category(rex::graphics::dao_gpu::composition);
+   SCOPE_profile_cpu_f("gpu");
+ #if REX_PLATFORM_SWITCH
+   RexSwitchPerfCount(0);
+@@ -3630,6 +3640,7 @@ Shader* VulkanCommandProcessor::LoadShader(xenos::ShaderType shader_type, uint32
+ bool VulkanCommandProcessor::IssueDraw(xenos::PrimitiveType prim_type, uint32_t index_count,
+                                        IndexBufferInfo* index_buffer_info,
+                                        bool major_mode_explicit) {
++  rex::graphics::dao_gpu::CategoryScope dao_gpu_category(rex::graphics::dao_gpu::drawing);
+ #if XE_GPU_FINE_GRAINED_DRAW_SCOPES
+   SCOPE_profile_cpu_f("gpu");
+ #endif  // XE_GPU_FINE_GRAINED_DRAW_SCOPES
+@@ -3721,6 +3732,22 @@ bool VulkanCommandProcessor::IssueDraw(xenos::PrimitiveType prim_type, uint32_t
+   }
+   reg::RB_DEPTHCONTROL normalized_depth_control = draw_util::GetNormalizedDepthControl(regs);
+ 
++  // DS2's reduced-resolution particle path motivated isolating additive overdraw.
++  // This is an omission experiment, not a half-resolution renderer. Keep copies,
++  // memory exports, stencil/depth writes and MRT passes on the reference path.
++  const auto dao_blend = regs.Get<reg::RB_BLENDCONTROL>();
++  const uint32_t dao_color_mask = regs[XE_GPU_REG_RB_COLOR_MASK];
++  if (pixel_shader && !memexport_used_vertex && !memexport_used_pixel &&
++      normalized_depth_control.z_enable && !normalized_depth_control.z_write_enable &&
++      !normalized_depth_control.stencil_enable && (dao_color_mask & 7) &&
++      !(dao_color_mask & ~uint32_t(15)) &&
++      dao_blend.color_destblend == xenos::BlendFactor::kOne &&
++      dao_blend.color_comb_fcn == xenos::BlendOp::kAdd) {
++    const bool omit = REXCVAR_GET(dao_skip_additive);
++    rex::graphics::dao_timing::AdditiveDraw(omit);
++    if (omit) return true;
++  }
++
+   uint32_t ps_param_gen_pos = UINT32_MAX;
+   uint32_t interpolator_mask =
+       pixel_shader ? (vertex_shader->writes_interpolators() &
+@@ -4447,6 +4474,7 @@ bool VulkanCommandProcessor::IssueDraw_MemexportReadbackFastPath(uint32_t total_
+ }
+ 
+ bool VulkanCommandProcessor::IssueCopy() {
++  rex::graphics::dao_gpu::CategoryScope dao_gpu_category(rex::graphics::dao_gpu::resolve);
+ #if XE_GPU_FINE_GRAINED_DRAW_SCOPES
+   SCOPE_profile_cpu_f("gpu");
+ #endif  // XE_GPU_FINE_GRAINED_DRAW_SCOPES
+@@ -5047,8 +5075,8 @@ void VulkanCommandProcessor::CheckSubmissionFenceAndDeviceLoss(uint64_t await_su
+     // synchronization scope all commands that occur earlier in submission
+     // order."
+     VkResult wait_result =
+-        dfn.vkWaitForFences(device, uint32_t(await_submission - submission_completed_),
+-                            submissions_in_flight_fences_.data(), VK_TRUE, UINT64_MAX);
++        rex::graphics::dao_timing::Measure(rex::graphics::dao_timing::fence, [&] { return dfn.vkWaitForFences(device, uint32_t(await_submission - submission_completed_),
++                            submissions_in_flight_fences_.data(), VK_TRUE, UINT64_MAX); });
+     if (wait_result == VK_SUCCESS) {
+       fences_awaited += await_submission - submission_completed_;
+     } else {
+@@ -5063,7 +5091,7 @@ void VulkanCommandProcessor::CheckSubmissionFenceAndDeviceLoss(uint64_t await_su
+   // that for simplicity.
+   while (fences_awaited < fences_total) {
+     VkResult fence_status =
+-        dfn.vkWaitForFences(device, 1, &submissions_in_flight_fences_[fences_awaited], VK_TRUE, 0);
++        rex::graphics::dao_timing::Measure(rex::graphics::dao_timing::fence, [&] { return dfn.vkWaitForFences(device, 1, &submissions_in_flight_fences_[fences_awaited], VK_TRUE, 0); });
+     if (fence_status != VK_SUCCESS) {
+       if (fence_status == VK_ERROR_DEVICE_LOST) {
+         device_lost_ = true;
+@@ -5496,7 +5524,7 @@ bool VulkanCommandProcessor::EndSubmission(bool is_swap) {
+ #if REX_PLATFORM_SWITCH
+       RexSwitchPerfCount(7);
+ #endif
+-      submit_result = dfn.vkQueueSubmit(queue_acquisition.queue(), 1, &submit_info, fence);
++      submit_result = rex::graphics::dao_timing::Measure(rex::graphics::dao_timing::submit, [&] { return dfn.vkQueueSubmit(queue_acquisition.queue(), 1, &submit_info, fence); });
+     }
+     if (submit_result != VK_SUCCESS) {
+       REXGPU_ERROR("Failed to submit a Vulkan command buffer");
+diff --git a/sdk/src/graphics/vulkan/deferred_command_buffer.cpp b/sdk/src/graphics/vulkan/deferred_command_buffer.cpp
+index b49e033..03ea563 100644
+--- a/sdk/src/graphics/vulkan/deferred_command_buffer.cpp
++++ b/sdk/src/graphics/vulkan/deferred_command_buffer.cpp
+@@ -40,13 +40,25 @@ void DeferredCommandBuffer::Execute(VkCommandBuffer command_buffer) {
+   const ui::vulkan::VulkanDevice::Functions& dfn =
+       command_processor_.GetVulkanDevice()->functions();
+   const uintmax_t* stream = command_stream_.data();
++  const auto* timing_device = command_processor_.GetVulkanDevice();
++  rex::graphics::dao_gpu::Capture gpu_timing(timing_device, command_buffer, &command_processor_,
++      command_processor_.GetCurrentSubmission(), command_processor_.GetCompletedSubmission(),
++      timing_device->queue_family_graphics_compute());
+   size_t stream_remaining = command_stream_.size();
+   while (stream_remaining) {
+     const CommandHeader& header = *reinterpret_cast<const CommandHeader*>(stream);
++    gpu_timing.Next(header.timing_category);
+     stream += kCommandHeaderSizeElements;
+     stream_remaining -= kCommandHeaderSizeElements;
+ 
+     switch (header.command) {
++      case Command::kDaoCopyImage: {
++        const auto& args = *reinterpret_cast<const ArgsDaoCopyImage*>(stream);
++        dfn.vkCmdCopyImage(command_buffer, args.source, VK_IMAGE_LAYOUT_TRANSFER_SRC_OPTIMAL,
++            args.dest, VK_IMAGE_LAYOUT_TRANSFER_DST_OPTIMAL, args.count,
++            reinterpret_cast<const VkImageCopy*>(reinterpret_cast<const uint8_t*>(stream) +
++                rex::align(sizeof(ArgsDaoCopyImage), alignof(VkImageCopy))));
++      } break;
+       case Command::kVkBeginRenderPass: {
+         auto& args = *reinterpret_cast<const ArgsVkBeginRenderPass*>(stream);
+         size_t offset_bytes = sizeof(ArgsVkBeginRenderPass);
+@@ -322,6 +334,7 @@ void DeferredCommandBuffer::Execute(VkCommandBuffer command_buffer) {
+     stream += header.arguments_size_elements;
+     stream_remaining -= header.arguments_size_elements;
+   }
++  gpu_timing.End();
+ }
+ 
+ void DeferredCommandBuffer::CmdVkPipelineBarrier(
+@@ -420,6 +433,7 @@ void* DeferredCommandBuffer::WriteCommand(Command command, size_t arguments_size
+   command_stream_.resize(offset + kCommandHeaderSizeElements + arguments_size_elements);
+   CommandHeader& header = *reinterpret_cast<CommandHeader*>(command_stream_.data() + offset);
+   header.command = command;
++  header.timing_category = rex::graphics::dao_gpu::recording_category;
+   header.arguments_size_elements = uint32_t(arguments_size_elements);
+   return command_stream_.data() + (offset + kCommandHeaderSizeElements);
+ }
+diff --git a/sdk/src/graphics/vulkan/pipeline_cache.cpp b/sdk/src/graphics/vulkan/pipeline_cache.cpp
+index 75e9870..b26526b 100644
+--- a/sdk/src/graphics/vulkan/pipeline_cache.cpp
++++ b/sdk/src/graphics/vulkan/pipeline_cache.cpp
+@@ -1,3 +1,4 @@
++#include <rex/graphics/dao_frame_timing.h>
+ /**
+  ******************************************************************************
+  * Xenia : Xbox 360 Emulator Research Project                                 *
+@@ -3028,6 +3029,7 @@ bool VulkanPipelineCache::TryGetPipelineCreationArgumentsForDescription(
+ 
+ bool VulkanPipelineCache::EnsurePipelineCreated(const PipelineCreationArguments& creation_arguments,
+                                                 VkShaderModule fragment_shader_override) {
++  rex::graphics::dao_timing::Scope dao_pipeline_timing(rex::graphics::dao_timing::pipeline);
+   VkPipeline existing_pipeline =
+       creation_arguments.pipeline->second.pipeline.load(std::memory_order_acquire);
+   bool is_placeholder =
+diff --git a/sdk/src/graphics/vulkan/render_target_cache.cpp b/sdk/src/graphics/vulkan/render_target_cache.cpp
+index feacf4d..f2d32d7 100644
+--- a/sdk/src/graphics/vulkan/render_target_cache.cpp
++++ b/sdk/src/graphics/vulkan/render_target_cache.cpp
+@@ -10,6 +10,9 @@
+  */
+ 
+ #include <algorithm>
++#include <rex/graphics/dao_gpu_timing.h>
++#include <rex/graphics/dao_edram_copy.h>
++#include <rex/graphics/dao_frame_timing.h>
+ #include <array>
+ #include <cstddef>
+ #include <cstdint>
+@@ -37,6 +40,11 @@
+ #include <rex/math.h>
+ #include <rex/ui/vulkan/util.h>
+ 
++REXCVAR_DEFINE_BOOL(dao_edram_direct_copy, true, "GPU/Vulkan",
++                    "Use native copies for compatible single-sample RGBA8 EDRAM ownership transfers");
++REXCVAR_DEFINE_BOOL(dao_depth_transfer_optimization, true, "GPU/Vulkan",
++                    "Avoid unused host-depth scratch copies and use native copies for matching depth formats/sample counts");
++
+ REXCVAR_DEFINE_STRING(render_target_path_vulkan, "", "GPU/Vulkan",
+                       "Vulkan render target implementation path")
+     .lifecycle(rex::cvar::Lifecycle::kInitOnly);
+@@ -1152,6 +1160,13 @@ bool VulkanRenderTargetCache::Resolve(const memory::Memory& memory,
+   if (!resolve_info.coordinate_info.width_div_8 || !resolve_info.height_div_8) {
+     return true;
+   }
++  if (rex::graphics::dao_timing::TakePassTraceSlot()) {
++    REXGPU_INFO("[pass-trace] resolve dst={:08X} bytes={} size={}x{} clear-depth={} clear-color={}",
++                resolve_info.copy_dest_extent_start, resolve_info.copy_dest_extent_length,
++                uint32_t(resolve_info.coordinate_info.width_div_8) * 8,
++                uint32_t(resolve_info.height_div_8) * 8,
++                resolve_info.IsClearingDepth(), resolve_info.IsClearingColor());
++  }
+ #if REX_PLATFORM_SWITCH
+   RexSwitchPerfCount(9);
+   RexSwitchPerfAdd(10, uint64_t(resolve_info.coordinate_info.width_div_8) * 8 *
+@@ -1419,10 +1434,35 @@ bool VulkanRenderTargetCache::Update(bool is_rasterization_done,
+       RenderTarget* const* depth_and_color_render_targets =
+           last_update_accumulated_render_targets();
+ 
++      using rex::graphics::dao_timing::TakePassTraceSlot;
++      if (TakePassTraceSlot()) {
++        const auto key = [&](uint32_t index) {
++          const auto* target = depth_and_color_render_targets[index];
++          return target ? target->key().key : 0u;
++        };
++        const auto front = register_file().Get<reg::RB_STENCILREFMASK>();
++        const auto back = register_file().Get<reg::RB_STENCILREFMASK>(XE_GPU_REG_RB_STENCILREFMASK_BF);
++        REXGPU_INFO("[pass-trace] draw-request raster={} depth={:08X} color={:08X}/{:08X}/{:08X}/{:08X} depth-control={:08X} stencil-front={:08X} stencil-back={:08X} color-mask={:04X}",
++                    is_rasterization_done, key(0), key(1), key(2), key(3), key(4),
++                    normalized_depth_control.value, front.value, back.value, normalized_color_mask);
++      }
+       PerformTransfersAndResolveClears(1 + xenos::kMaxColorRenderTargets,
+                                        depth_and_color_render_targets, last_update_transfers());
+ 
+       if (depth_and_color_render_targets[0]) {
++        const auto& stencil = normalized_depth_control;
++        using xenos::StencilOp;
++        const bool front_writes = stencil.stencilfail != StencilOp::kKeep ||
++            stencil.stencilzpass != StencilOp::kKeep || stencil.stencilzfail != StencilOp::kKeep;
++        const bool back_writes = stencil.backface_enable &&
++            (stencil.stencilfail_bf != StencilOp::kKeep ||
++             stencil.stencilzpass_bf != StencilOp::kKeep || stencil.stencilzfail_bf != StencilOp::kKeep);
++        // The backend can select either mask for both faces on some devices.
++        const bool masks_allow_writes = register_file().Get<reg::RB_STENCILREFMASK>().stencilwritemask ||
++            register_file().Get<reg::RB_STENCILREFMASK>(XE_GPU_REG_RB_STENCILREFMASK_BF).stencilwritemask;
++        if (is_rasterization_done && stencil.stencil_enable && masks_allow_writes && (front_writes || back_writes)) {
++          static_cast<VulkanRenderTarget*>(depth_and_color_render_targets[0])->known_zero_stencil = {};
++        }
+         render_pass_key.depth_and_color_used |= 1 << 0;
+         render_pass_key.depth_format = depth_and_color_render_targets[0]->key().GetDepthFormat();
+       }
+@@ -1903,6 +1943,10 @@ RenderTargetCache::RenderTarget* VulkanRenderTargetCache::CreateRenderTarget(Ren
+   }
+   image_create_info.tiling = VK_IMAGE_TILING_OPTIMAL;
+   image_create_info.usage = VK_IMAGE_USAGE_SAMPLED_BIT;
++  if (!key.is_depth && key.msaa_samples == xenos::MsaaSamples::k1X &&
++      key.GetColorFormat() == xenos::ColorRenderTargetFormat::k_8_8_8_8) {
++    image_create_info.usage |= VK_IMAGE_USAGE_TRANSFER_SRC_BIT | VK_IMAGE_USAGE_TRANSFER_DST_BIT;
++  }
+   image_create_info.sharingMode = VK_SHARING_MODE_EXCLUSIVE;
+   image_create_info.queueFamilyIndexCount = 0;
+   image_create_info.pQueueFamilyIndices = nullptr;
+@@ -1928,6 +1972,23 @@ RenderTargetCache::RenderTarget* VulkanRenderTargetCache::CreateRenderTarget(Ren
+                  key.is_depth ? "depth" : "color", static_cast<uint32_t>(key.resource_format));
+     return nullptr;
+   }
++  if (key.is_depth) {
++    const auto& ifn = vulkan_device->vulkan_instance()->functions();
++    VkFormatProperties format_properties{};
++    ifn.vkGetPhysicalDeviceFormatProperties(vulkan_device->physical_device(), image_create_info.format, &format_properties);
++    constexpr VkFormatFeatureFlags required = VK_FORMAT_FEATURE_TRANSFER_SRC_BIT | VK_FORMAT_FEATURE_TRANSFER_DST_BIT;
++    if ((format_properties.optimalTilingFeatures & required) == required) {
++      VkImageFormatProperties image_properties{};
++      const auto usage = image_create_info.usage | VK_IMAGE_USAGE_TRANSFER_SRC_BIT | VK_IMAGE_USAGE_TRANSFER_DST_BIT;
++      if (ifn.vkGetPhysicalDeviceImageFormatProperties(vulkan_device->physical_device(), image_create_info.format,
++          image_create_info.imageType, image_create_info.tiling, usage, image_create_info.flags, &image_properties) == VK_SUCCESS &&
++          (image_properties.sampleCounts & image_create_info.samples) &&
++          image_create_info.extent.width <= image_properties.maxExtent.width &&
++          image_create_info.extent.height <= image_properties.maxExtent.height) image_create_info.usage = usage;
++    }
++  }
++  const bool direct_copy_supported = (image_create_info.usage & VK_IMAGE_USAGE_TRANSFER_SRC_BIT) &&
++                                     (image_create_info.usage & VK_IMAGE_USAGE_TRANSFER_DST_BIT);
+   VkImage image;
+   VkDeviceMemory memory;
+   if (!ui::vulkan::util::CreateDedicatedAllocationImage(
+@@ -2096,7 +2157,7 @@ RenderTargetCache::RenderTarget* VulkanRenderTargetCache::CreateRenderTarget(Ren
+ 
+   return new VulkanRenderTarget(key, *this, image, memory, view_depth_color, view_depth_stencil,
+                                 view_stencil, view_srgb, view_color_transfer_separate,
+-                                descriptor_set_index_transfer_source);
++                                descriptor_set_index_transfer_source, direct_copy_supported);
+ }
+ 
+ bool VulkanRenderTargetCache::IsHostDepthEncodingDifferent(
+@@ -4573,6 +4634,7 @@ void VulkanRenderTargetCache::PerformTransfersAndResolveClears(
+     const std::vector<Transfer>* render_target_transfers,
+     const uint64_t* render_target_resolve_clear_values,
+     const Transfer::Rectangle* resolve_clear_rectangle) {
++  rex::graphics::dao_gpu::CategoryScope dao_gpu_category(rex::graphics::dao_gpu::edram);
+   assert_true(GetPath() == Path::kHostRenderTargets);
+ #if REX_PLATFORM_SWITCH
+   RexSwitchPerfCount(11);
+@@ -4590,6 +4652,29 @@ void VulkanRenderTargetCache::PerformTransfersAndResolveClears(
+   DeferredCommandBuffer& command_buffer = command_processor_.deferred_command_buffer();
+ 
+   bool resolve_clear_needed = render_target_resolve_clear_values && resolve_clear_rectangle;
++  const bool optimize_depth = REXCVAR_GET(dao_depth_transfer_optimization);
++  const auto unused_host_depth = [](const Transfer& transfer, RenderTargetKey dest) {
++    return dest.is_depth && transfer.source && transfer.source->key().is_depth &&
++           transfer.source->key().GetDepthFormat() == dest.GetDepthFormat();
++  };
++  const auto can_copy = [&](const VulkanRenderTarget& dest, const Transfer& transfer) {
++    const auto key = dest.key();
++    if (draw_resolution_scale_x() != 1 || draw_resolution_scale_y() != 1 ||
++        !dest.direct_copy_supported()) return false;
++    if (key.is_depth) {
++      if (!optimize_depth) return false;
++    } else if (!REXCVAR_GET(dao_edram_direct_copy) ||
++               key.msaa_samples != xenos::MsaaSamples::k1X ||
++               key.GetColorFormat() != xenos::ColorRenderTargetFormat::k_8_8_8_8) {
++      return false;
++    }
++    const auto* source = static_cast<VulkanRenderTarget*>(transfer.source);
++    if (!source || !source->direct_copy_supported() || source->image() == dest.image()) return false;
++    const auto source_key = source->key();
++    return source_key.is_depth == key.is_depth && source_key.msaa_samples == key.msaa_samples &&
++           source_key.resource_format == key.resource_format &&
++           (key.is_depth || !transfer.host_depth_source);
++  };
+   VkClearRect resolve_clear_rect;
+   if (resolve_clear_needed) {
+     // Assuming the rectangle is already clamped by the setup function from the
+@@ -4619,11 +4704,16 @@ void VulkanRenderTargetCache::PerformTransfersAndResolveClears(
+     if (!dest_rt_key.is_depth) {
+       continue;
+     }
++    rex::graphics::dao_gpu::CategoryScope host_store_timing(rex::graphics::dao_gpu::host_depth_store);
+     const std::vector<Transfer>& depth_transfers = render_target_transfers[i];
+     for (const Transfer& transfer : depth_transfers) {
+       if (transfer.host_depth_source != dest_rt) {
+         continue;
+       }
++      if (optimize_depth && unused_host_depth(transfer, dest_rt_key)) {
++        rex::graphics::dao_timing::DepthScratchAvoided();
++        continue;
++      }
+       if (!host_depth_store_set_up) {
+         // Pipeline.
+         command_processor_.BindExternalComputePipeline(
+@@ -4708,6 +4798,12 @@ void VulkanRenderTargetCache::PerformTransfersAndResolveClears(
+       continue;
+     }
+     const std::vector<Transfer>& dest_transfers = render_target_transfers[i];
++    // Native copies establish their own transfer layouts below. Avoid first
++    // switching these images to shader-read / attachment layouts and back.
++    if (!resolve_clear_needed && !dest_transfers.empty() &&
++        std::all_of(dest_transfers.begin(), dest_transfers.end(), [&](const Transfer& transfer) {
++          return can_copy(*static_cast<VulkanRenderTarget*>(dest_rt), transfer);
++        })) continue;
+     if (!resolve_clear_needed && dest_transfers.empty()) {
+       continue;
+     }
+@@ -4809,14 +4905,129 @@ void VulkanRenderTargetCache::PerformTransfersAndResolveClears(
+       continue;
+     }
+ 
+-    const std::vector<Transfer>& current_transfers = render_target_transfers[i];
+-    if (current_transfers.empty() && !resolve_clear_needed) {
++    const auto& transfers = render_target_transfers[i];
++    std::vector<Transfer> shader_transfers;
++    if (transfers.empty() && !resolve_clear_needed) {
+       continue;
+     }
+ 
+     auto& dest_vulkan_rt = *static_cast<VulkanRenderTarget*>(dest_rt);
+     RenderTargetKey dest_rt_key = dest_vulkan_rt.key();
+ 
++    const VkImageAspectFlags copy_aspects = dest_rt_key.is_depth
++        ? VK_IMAGE_ASPECT_DEPTH_BIT | VK_IMAGE_ASPECT_STENCIL_BIT : VK_IMAGE_ASPECT_COLOR_BIT;
++    for (const auto& transfer : transfers) {
++      if (!rex::graphics::dao_timing::TakePassTraceSlot()) break;
++      REXGPU_INFO("[pass-trace] transfer src={:08X} dst={:08X} tiles=[{},{}) host-depth={:08X}",
++                  transfer.source->key().key, dest_rt_key.key, transfer.start_tiles, transfer.end_tiles,
++                  transfer.host_depth_source ? transfer.host_depth_source->key().key : 0u);
++    }
++    if (resolve_clear_needed && rex::graphics::dao_timing::TakePassTraceSlot()) {
++      const auto& rect = *resolve_clear_rectangle;
++      REXGPU_INFO("[pass-trace] resolve-clear dst={:08X} rect={},{},{}x{} value={:016X}",
++                  dest_rt_key.key, rect.x_pixels, rect.y_pixels, rect.width_pixels, rect.height_pixels,
++                  render_target_resolve_clear_values[i]);
++    }
++    if (dest_rt_key.is_depth) {
++      if (!transfers.empty()) dest_vulkan_rt.known_zero_stencil = {};
++      for (const auto& transfer : transfers) {
++        const auto source_key = transfer.source->key();
++        rex::graphics::dao_timing::DepthType(!source_key.is_depth ? 0 :
++            source_key.resource_format != dest_rt_key.resource_format ? 1 :
++            source_key.msaa_samples != dest_rt_key.msaa_samples ? 2 : 3);
++      }
++    }
++    // Matching depth formats/sample counts or single-sample RGBA8 need a bit-preserving copy,
++    // not the general shader-based addressing and attachment draw path.
++    // Ownership ranges are disjoint, so compatible regions can be copied
++    // independently even when other regions require a shader conversion.
++    std::vector<std::vector<VkImageCopy>> copy_regions(transfers.size());
++    uint64_t copied_pixels = 0, copied_regions = 0, copied_transfers = 0;
++    for (size_t t = 0; t < transfers.size(); ++t) {
++        const auto& transfer = transfers[t];
++        if (!can_copy(dest_vulkan_rt, transfer)) {
++          shader_transfers.push_back(transfer);
++          continue;
++        }
++        const auto* source = static_cast<const VulkanRenderTarget*>(transfer.source);
++        const auto source_key = source->key();
++        Transfer::Rectangle rectangles[Transfer::kMaxRectanglesWithCutout];
++        const uint32_t rectangles_count = transfer.GetRectangles(dest_rt_key.base_tiles,
++            dest_rt_key.GetPitchTiles(), dest_rt_key.msaa_samples, false, rectangles, resolve_clear_rectangle);
++        std::vector<rex::graphics::dao_edram::Region> plan;
++        for (uint32_t r = 0; r < rectangles_count; ++r) {
++          const auto& rect = rectangles[r];
++          if (!rex::graphics::dao_edram::Plan(source_key.base_tiles, source_key.GetPitchTiles(),
++              GetRenderTargetHeight(source_key.pitch_tiles_at_32bpp, source_key.msaa_samples),
++              dest_rt_key.base_tiles, dest_rt_key.GetPitchTiles(),
++              GetRenderTargetHeight(dest_rt_key.pitch_tiles_at_32bpp, dest_rt_key.msaa_samples),
++              rect.x_pixels, rect.y_pixels, rect.width_pixels, rect.height_pixels, plan,
++              xenos::kEdramTileWidthSamples >> uint32_t(dest_rt_key.msaa_samples >= xenos::MsaaSamples::k4X),
++              xenos::kEdramTileHeightSamples >> uint32_t(dest_rt_key.msaa_samples >= xenos::MsaaSamples::k2X))) {
++            plan.clear();
++            break;
++          }
++        }
++        if (plan.empty()) {
++          shader_transfers.push_back(transfer);
++          continue;
++        }
++        ++copied_transfers;
++        for (const auto& region : plan) {
++          VkImageCopy copy{};
++          copy.srcSubresource = {dest_rt_key.is_depth ? VK_IMAGE_ASPECT_DEPTH_BIT : VK_IMAGE_ASPECT_COLOR_BIT, 0, 0, 1};
++          copy.dstSubresource = copy.srcSubresource;
++          copy.srcOffset = {int32_t(region.sx), int32_t(region.sy), 0};
++          copy.dstOffset = {int32_t(region.dx), int32_t(region.dy), 0};
++          copy.extent = {region.width, region.height, 1};
++          copy_regions[t].push_back(copy);
++          if (dest_rt_key.is_depth) {
++            copy.srcSubresource.aspectMask = copy.dstSubresource.aspectMask = VK_IMAGE_ASPECT_STENCIL_BIT;
++            copy_regions[t].push_back(copy);
++            ++copied_regions;
++          }
++          copied_pixels += uint64_t(region.width) * region.height;
++          ++copied_regions;
++        }
++    }
++    if (copied_transfers) {
++      rex::graphics::dao_gpu::CategoryScope direct_timing(dest_rt_key.is_depth ?
++          rex::graphics::dao_gpu::depth_copy : rex::graphics::dao_gpu::edram_copy);
++      command_processor_.PushImageMemoryBarrier(dest_vulkan_rt.image(),
++          ui::vulkan::util::InitializeSubresourceRange(copy_aspects),
++          dest_vulkan_rt.current_stage_mask(), VK_PIPELINE_STAGE_TRANSFER_BIT,
++          dest_vulkan_rt.current_access_mask(), VK_ACCESS_TRANSFER_WRITE_BIT,
++          dest_vulkan_rt.current_layout(), VK_IMAGE_LAYOUT_TRANSFER_DST_OPTIMAL);
++      dest_vulkan_rt.SetUsage(VK_PIPELINE_STAGE_TRANSFER_BIT, VK_ACCESS_TRANSFER_WRITE_BIT,
++                              VK_IMAGE_LAYOUT_TRANSFER_DST_OPTIMAL);
++      for (size_t t = 0; t < transfers.size(); ++t) {
++        if (copy_regions[t].empty()) continue;
++        auto& source = *static_cast<VulkanRenderTarget*>(transfers[t].source);
++        command_processor_.PushImageMemoryBarrier(source.image(),
++            ui::vulkan::util::InitializeSubresourceRange(copy_aspects),
++            source.current_stage_mask(), VK_PIPELINE_STAGE_TRANSFER_BIT,
++            source.current_access_mask(), VK_ACCESS_TRANSFER_READ_BIT,
++            source.current_layout(), VK_IMAGE_LAYOUT_TRANSFER_SRC_OPTIMAL);
++        source.SetUsage(VK_PIPELINE_STAGE_TRANSFER_BIT, VK_ACCESS_TRANSFER_READ_BIT,
++                        VK_IMAGE_LAYOUT_TRANSFER_SRC_OPTIMAL);
++        command_processor_.SubmitBarriers(true);
++        command_buffer.CmdDaoCopyImage(source.image(), dest_vulkan_rt.image(), copy_regions[t]);
++      }
++      VkPipelineStageFlags stage; VkAccessFlags access; VkImageLayout layout;
++      dest_vulkan_rt.GetDrawUsage(&stage, &access, &layout);
++      command_processor_.PushImageMemoryBarrier(dest_vulkan_rt.image(),
++          ui::vulkan::util::InitializeSubresourceRange(copy_aspects),
++          VK_PIPELINE_STAGE_TRANSFER_BIT, stage, VK_ACCESS_TRANSFER_WRITE_BIT, access,
++          VK_IMAGE_LAYOUT_TRANSFER_DST_OPTIMAL, layout);
++      dest_vulkan_rt.SetUsage(stage, access, layout);
++      rex::graphics::dao_timing::EdramTransfers(true, dest_rt_key.is_depth, copied_transfers, copied_regions, copied_pixels);
++    }
++    if (shader_transfers.empty() && !resolve_clear_needed) continue;
++    const auto& current_transfers = shader_transfers;
++    rex::graphics::dao_timing::EdramTransfers(false, dest_rt_key.is_depth, current_transfers.size());
++    rex::graphics::dao_gpu::CategoryScope shader_transfer_timing(dest_rt_key.is_depth ?
++        rex::graphics::dao_gpu::depth_shader : rex::graphics::dao_gpu::edram);
++
+     // Late barriers in case there was cross-copying that prevented merging of
+     // barriers.
+     {
+@@ -4908,6 +5119,10 @@ void VulkanRenderTargetCache::PerformTransfersAndResolveClears(
+           auto& source_vulkan_rt = *static_cast<VulkanRenderTarget*>(transfer.source);
+           VulkanRenderTarget* host_depth_source_vulkan_rt =
+               j ? nullptr : static_cast<VulkanRenderTarget*>(transfer.host_depth_source);
++          if (optimize_depth && host_depth_source_vulkan_rt && unused_host_depth(transfer, dest_rt_key)) {
++            host_depth_source_vulkan_rt = nullptr;
++            rex::graphics::dao_timing::DepthHostSourceAvoided();
++          }
+           if (host_depth_source_vulkan_rt &&
+               host_depth_source_vulkan_rt->temporary_sort_index() == UINT32_MAX) {
+             host_depth_source_vulkan_rt->SetTemporarySortIndex(rt_sort_index++);
+@@ -4925,6 +5140,52 @@ void VulkanRenderTargetCache::PerformTransfersAndResolveClears(
+                   ? host_depth_source_vulkan_rt->key().msaa_samples
+                   : xenos::MsaaSamples::k1X;
+           if (j) {
++            // The fallback already clears these destination rectangles to zero.
++            // When the source footprint is provably zero, that clear is the
++            // complete stencil transfer, so omit all eight reconstruction draws.
++            if (optimize_depth && source_rt_key.is_depth) {
++              const auto& zero = source_vulkan_rt.known_zero_stencil;
++              if (zero.width_pixels && zero.height_pixels) {
++                const uint32_t src_x = source_rt_key.msaa_samples >= xenos::MsaaSamples::k4X ? 2 : 1;
++                const uint32_t src_y = source_rt_key.msaa_samples >= xenos::MsaaSamples::k2X ? 2 : 1;
++                const uint32_t dst_x = dest_rt_key.msaa_samples >= xenos::MsaaSamples::k4X ? 2 : 1;
++                const uint32_t dst_y = dest_rt_key.msaa_samples >= xenos::MsaaSamples::k2X ? 2 : 1;
++                constexpr uint32_t tile_w = xenos::kEdramTileWidthSamples;
++                constexpr uint32_t tile_h = xenos::kEdramTileHeightSamples;
++                Transfer::Rectangle rectangles[Transfer::kMaxRectanglesWithCutout];
++                const auto rectangle_count = transfer.GetRectangles(
++                    dest_rt_key.base_tiles, dest_pitch_tiles, dest_rt_key.msaa_samples,
++                    false, rectangles, resolve_clear_rectangle);
++                bool all_zero = rectangle_count != 0;
++                for (uint32_t r = 0; r < rectangle_count && all_zero; ++r) {
++                  const auto& rect = rectangles[r];
++                  std::vector<rex::graphics::dao_edram::Region> source_regions;
++                  all_zero = rex::graphics::dao_edram::Plan(
++                      source_rt_key.base_tiles, source_rt_key.GetPitchTiles(),
++                      GetRenderTargetHeight(source_rt_key.pitch_tiles_at_32bpp, source_rt_key.msaa_samples) * src_y,
++                      dest_rt_key.base_tiles, dest_pitch_tiles,
++                      GetRenderTargetHeight(dest_rt_key.pitch_tiles_at_32bpp, dest_rt_key.msaa_samples) * dst_y,
++                      rect.x_pixels * dst_x, rect.y_pixels * dst_y,
++                      rect.width_pixels * dst_x, rect.height_pixels * dst_y, source_regions);
++                  for (const auto& region : source_regions) {
++                    // Require whole source tiles to be zero. This covers every
++                    // sample regardless of the host's MSAA sample permutation.
++                    const uint32_t left = region.sx / tile_w * tile_w;
++                    const uint32_t top = region.sy / tile_h * tile_h;
++                    const uint32_t right = (region.sx + region.width + tile_w - 1) / tile_w * tile_w;
++                    const uint32_t bottom = (region.sy + region.height + tile_h - 1) / tile_h * tile_h;
++                    all_zero &= left >= zero.x_pixels * src_x && top >= zero.y_pixels * src_y &&
++                        right <= (zero.x_pixels + zero.width_pixels) * src_x &&
++                        bottom <= (zero.y_pixels + zero.height_pixels) * src_y;
++                  }
++                }
++                if (all_zero) {
++                  stencil_clear_rectangle_count += rectangle_count;
++                  rex::graphics::dao_timing::StencilRebuildAvoided();
++                  continue;
++                }
++              }
++            }
+             new_transfer_shader_key.mode = source_rt_key.is_depth
+                                                ? TransferMode::kDepthToStencilBit
+                                                : TransferMode::kColorToStencilBit;
+@@ -4953,6 +5214,7 @@ void VulkanRenderTargetCache::PerformTransfersAndResolveClears(
+             }
+           }
+           current_transfer_invocations_.emplace_back(transfer, new_transfer_shader_key);
++          current_transfer_invocations_.back().transfer.host_depth_source = host_depth_source_vulkan_rt;
+           if (j) {
+             current_transfer_invocations_.back().transfer.host_depth_source = nullptr;
+           }
+@@ -5060,6 +5322,22 @@ void VulkanRenderTargetCache::PerformTransfersAndResolveClears(
+       for (auto it = current_transfer_invocations_.cbegin();
+            it != current_transfer_invocations_.cend(); ++it) {
+         const TransferInvocation& transfer_invocation_first = *it;
++        namespace timing = rex::graphics::dao_gpu;
++        auto category = timing::recording_category;
++        if (dest_rt_key.is_depth) {
++          const auto mode = it->shader_key.mode;
++          const auto source_key = it->transfer.source->key();
++          if (mode == TransferMode::kDepthToStencilBit || mode == TransferMode::kColorToStencilBit) {
++            category = timing::depth_stencil_bits;
++          } else if (!source_key.is_depth) {
++            category = timing::depth_from_color;
++          } else if (source_key.msaa_samples != dest_rt_key.msaa_samples) {
++            category = timing::depth_msaa_remap;
++          } else {
++            category = timing::depth_same_samples;
++          }
++        }
++        timing::CategoryScope transfer_timing(category);
+         // Will be merging transfers from the same source into one mesh.
+         auto it_merged_first = it, it_merged_last = it;
+         uint32_t transfer_rectangle_count = transfer_invocation_first.transfer.GetRectangles(
+@@ -5444,6 +5722,10 @@ void VulkanRenderTargetCache::PerformTransfersAndResolveClears(
+         }
+       }
+       command_buffer.CmdVkClearAttachments(1, &resolve_clear_attachment, 1, &resolve_clear_rect);
++      if (dest_rt_key.is_depth) {
++        dest_vulkan_rt.known_zero_stencil = resolve_clear_attachment.clearValue.depthStencil.stencil == 0
++            ? *resolve_clear_rectangle : Transfer::Rectangle{};
++      }
+     }
+   }
+ }
+diff --git a/sdk/src/ui/vulkan/vulkan_device.cpp b/sdk/src/ui/vulkan/vulkan_device.cpp
+index 0279615..39ae490 100644
+--- a/sdk/src/ui/vulkan/vulkan_device.cpp
++++ b/sdk/src/ui/vulkan/vulkan_device.cpp
+@@ -10,6 +10,7 @@
+  */
+ 
+ #include <algorithm>
++#include <rex/graphics/dao_gpu_timing.h>
+ #include <cstring>
+ #include <string>
+ #include <unordered_map>
+@@ -897,6 +898,7 @@ std::unique_ptr<VulkanDevice> VulkanDevice::CreateIfSupported(
+ 
+ VulkanDevice::~VulkanDevice() {
+   if (device_) {
++    rex::graphics::dao_gpu::Release(this);
+     vulkan_instance_->functions().vkDestroyDevice(device_, nullptr);
+   }
+ }
+diff --git a/sdk/src/ui/vulkan/vulkan_presenter.cpp b/sdk/src/ui/vulkan/vulkan_presenter.cpp
+index 271e8b6..1ddb507 100644
+--- a/sdk/src/ui/vulkan/vulkan_presenter.cpp
++++ b/sdk/src/ui/vulkan/vulkan_presenter.cpp
+@@ -1,3 +1,5 @@
++#include <rex/graphics/dao_frame_timing.h>
++#include <rex/graphics/dao_gpu_timing.h>
+ /**
+  ******************************************************************************
+  * Xenia : Xbox 360 Emulator Research Project                                 *
+@@ -58,6 +60,9 @@ extern "C" {
+ }
+ #endif
+ 
++REXCVAR_DEFINE_BOOL(dao_wait_before_present, false, "UI/Presenter",
++                    "DAO diagnostic: drain the present queue before measuring presentation");
++
+ REXCVAR_DEFINE_BOOL(present_render_pass_clear, true, "UI/Presenter",
+                     "Clear render pass during presentation");
+ 
+@@ -929,7 +934,7 @@ bool VulkanPresenter::CaptureGuestOutput(RawImage& image_out) {
+         const VulkanDevice::Queue::Acquisition queue_acquisition =
+             vulkan_device_->AcquireQueue(vulkan_device_->queue_family_graphics_compute(), 0);
+         submit_result =
+-            dfn.vkQueueSubmit(queue_acquisition.queue(), 1, &submit_info, fence_acqusition.fence());
++            rex::graphics::dao_timing::Measure(rex::graphics::dao_timing::submit, [&] { return dfn.vkQueueSubmit(queue_acquisition.queue(), 1, &submit_info, fence_acqusition.fence()); });
+       }
+       if (submit_result != VK_SUCCESS) {
+         REXLOG_ERROR(
+@@ -1421,7 +1426,7 @@ void VulkanPresenter::SellarRefrescosYEsperar() {
+       const VulkanDevice::Queue::Acquisition queue_acquisition =
+           vulkan_device_->AcquireQueue(vulkan_device_->queue_family_graphics_compute(), 0);
+       perfil = PintadoTramo(kTrozoRefrescoCandado, perfil);
+-      if (dfn.vkQueueSubmit(queue_acquisition.queue(), 0, nullptr, fence_acqusition.fence()) !=
++      if (rex::graphics::dao_timing::Measure(rex::graphics::dao_timing::submit, [&] { return dfn.vkQueueSubmit(queue_acquisition.queue(), 0, nullptr, fence_acqusition.fence()); }) !=
+           VK_SUCCESS) {
+         // Same as before: the refresh commands will still run, but this fence stays
+         // unsignaled and there is nothing to wait for. It is reported because here it is
+@@ -1514,7 +1519,7 @@ bool VulkanPresenter::RefreshGuestOutputImpl(
+     const VulkanDevice::Queue::Acquisition queue_acquisition =
+         vulkan_device_->AcquireQueue(vulkan_device_->queue_family_graphics_compute(), 0);
+     perfil = PintadoTramo(kTrozoRefrescoCandado, perfil);
+-    if (dfn.vkQueueSubmit(queue_acquisition.queue(), 0, nullptr, fence_acqusition.fence()) !=
++    if (rex::graphics::dao_timing::Measure(rex::graphics::dao_timing::submit, [&] { return dfn.vkQueueSubmit(queue_acquisition.queue(), 0, nullptr, fence_acqusition.fence()); }) !=
+         VK_SUCCESS) {
+       fence_acqusition.SubmissionSucceededSignalFailed();
+     }
+@@ -2039,6 +2044,10 @@ Presenter::PaintResult VulkanPresenter::PaintAndPresentImpl(bool execute_ui_draw
+         "drawing to the swapchain");
+     return PaintResult::kNotPresented;
+   }
++  rex::graphics::dao_gpu::Capture gpu_composition_timing(vulkan_device_, draw_command_buffer,
++      &paint_context_, paint_context_.submission_tracker.GetCurrentSubmission(),
++      paint_context_.submission_tracker.UpdateAndGetCompletedSubmission(),
++      vulkan_device_->queue_family_graphics_compute(), rex::graphics::dao_gpu::composition);
+   // vkResetCommandPool resets from both initial and recording states, still
+   // safe to return early from this function in case of an error.
+   perfil = PintadoTramo(kTrozoResetPool, perfil);
+@@ -2067,9 +2076,9 @@ Presenter::PaintResult VulkanPresenter::PaintAndPresentImpl(bool execute_ui_draw
+     ++paint_context_.anticipadas_aciertos;
+   } else {
+     ++paint_context_.anticipadas_fallos;
+-    acquire_result = dfn.vkAcquireNextImageKHR(
++    acquire_result = rex::graphics::dao_timing::Measure(rex::graphics::dao_timing::acquire, [&] { return dfn.vkAcquireNextImageKHR(
+         device, paint_context_.swapchain, UINT64_MAX, adquisicion_en_cpu ? VK_NULL_HANDLE : acquire_semaphore,
+-        adquisicion_en_cpu ? acquire_fence : VK_NULL_HANDLE, &swapchain_image_index);
++        adquisicion_en_cpu ? acquire_fence : VK_NULL_HANDLE, &swapchain_image_index); });
+   }
+   switch (acquire_result) {
+     case VK_SUCCESS:
+@@ -2096,7 +2105,7 @@ Presenter::PaintResult VulkanPresenter::PaintAndPresentImpl(bool execute_ui_draw
+   if (adquisicion_en_cpu) {
+     // Here, on the presenter thread and without the queue lock, instead of inside the GPU channel.
+     const auto antes = std::chrono::steady_clock::now();
+-    dfn.vkWaitForFences(device, 1, &acquire_fence, VK_TRUE, UINT64_MAX);
++    rex::graphics::dao_timing::Measure(rex::graphics::dao_timing::fence, [&] { return dfn.vkWaitForFences(device, 1, &acquire_fence, VK_TRUE, UINT64_MAX); });
+     dfn.vkResetFences(device, 1, &acquire_fence);
+     const double ms = std::chrono::duration<double, std::milli>(std::chrono::steady_clock::now() - antes).count();
+     static uint64_t esperas = 0;
+@@ -2690,6 +2699,7 @@ Presenter::PaintResult VulkanPresenter::PaintAndPresentImpl(bool execute_ui_draw
+ 
+   dfn.vkCmdEndRenderPass(draw_command_buffer);
+ 
++  gpu_composition_timing.End();
+   dfn.vkEndCommandBuffer(draw_command_buffer);
+   perfil = PintadoTramo(kTrozoGrabar, perfil);
+ 
+@@ -2740,10 +2750,10 @@ Presenter::PaintResult VulkanPresenter::PaintAndPresentImpl(bool execute_ui_draw
+           vulkan_device_->AcquireQueue(vulkan_device_->queue_family_graphics_compute(), 0);
+       perfil = PintadoTramo(kTrozoCandadoEnvio, perfil);
+       submit_result =
+-          dfn.vkQueueSubmit(queue_acquisition.queue(), 1, &submit_info, fence_acqusition.fence());
++          rex::graphics::dao_timing::Measure(rex::graphics::dao_timing::submit, [&] { return dfn.vkQueueSubmit(queue_acquisition.queue(), 1, &submit_info, fence_acqusition.fence()); });
+       if (ui_fence_acquisition.fence() != VK_NULL_HANDLE && submit_result == VK_SUCCESS) {
+-        if (dfn.vkQueueSubmit(queue_acquisition.queue(), 0, nullptr,
+-                              ui_fence_acquisition.fence()) != VK_SUCCESS) {
++        if (rex::graphics::dao_timing::Measure(rex::graphics::dao_timing::submit, [&] { return dfn.vkQueueSubmit(queue_acquisition.queue(), 0, nullptr,
++                              ui_fence_acquisition.fence()); }) != VK_SUCCESS) {
+           ui_fence_acquisition.SubmissionSucceededSignalFailed();
+         }
+       }
+@@ -2783,7 +2793,15 @@ Presenter::PaintResult VulkanPresenter::PaintAndPresentImpl(bool execute_ui_draw
+     const VulkanDevice::Queue::Acquisition queue_acquisition =
+         vulkan_device_->AcquireQueue(paint_context_.present_queue_family, 0);
+     perfil = PintadoTramo(kTrozoCandadoPresentar, perfil);
+-    present_result = dfn.vkQueuePresentKHR(queue_acquisition.queue(), &present_info);
++    if (REXCVAR_GET(dao_wait_before_present)) {
++      const auto wait_idle = reinterpret_cast<PFN_vkQueueWaitIdle>(
++          vulkan_device_->vulkan_instance()->functions().vkGetDeviceProcAddr(device, "vkQueueWaitIdle"));
++      const VkResult drain = rex::graphics::dao_timing::Measure(
++          rex::graphics::dao_timing::gpu_drain,
++          [&] { return wait_idle ? wait_idle(queue_acquisition.queue()) : VK_ERROR_INITIALIZATION_FAILED; });
++      if (drain != VK_SUCCESS) REXGPU_ERROR("[v23] pre-present queue drain failed: {}", int(drain));
++    }
++    present_result = rex::graphics::dao_timing::Measure(rex::graphics::dao_timing::present, [&] { return dfn.vkQueuePresentKHR(queue_acquisition.queue(), &present_info); });
+     perfil = PintadoTramo(kTrozoPresentar, perfil);
+   }
+   /*
+@@ -2803,8 +2821,8 @@ Presenter::PaintResult VulkanPresenter::PaintAndPresentImpl(bool execute_ui_draw
+     const VkSemaphore semaforo = paint_context_.semaforos_anticipados[ranura];
+     if (semaforo != VK_NULL_HANDLE) {
+       uint32_t indice_anticipado = 0;
+-      const VkResult r = dfn.vkAcquireNextImageKHR(device, paint_context_.swapchain, 0, semaforo,
+-                                                   VK_NULL_HANDLE, &indice_anticipado);
++      const VkResult r = rex::graphics::dao_timing::Measure(rex::graphics::dao_timing::acquire, [&] { return dfn.vkAcquireNextImageKHR(device, paint_context_.swapchain, 0, semaforo,
++                                                   VK_NULL_HANDLE, &indice_anticipado); });
+       if (r == VK_SUCCESS || r == VK_SUBOPTIMAL_KHR) {
+         paint_context_.imagen_anticipada = indice_anticipado;
+         paint_context_.semaforo_anticipado = semaforo;

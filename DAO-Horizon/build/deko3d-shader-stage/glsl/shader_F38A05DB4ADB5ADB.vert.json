@@ -1,0 +1,37 @@
+{
+ "name": "shader_F38A05DB4ADB5ADB.vert",
+ "stage": "vert",
+ "attributes": [
+  {
+   "index": 0,
+   "slot": 0,
+   "offset_words": 0,
+   "format": "FMT_16_16_16_16_FLOAT",
+   "stride_words": 6,
+   "signed": true,
+   "integer": true,
+   "exp_adjust": 0
+  },
+  {
+   "index": 1,
+   "slot": 0,
+   "offset_words": 4,
+   "format": "FMT_16_16_FLOAT",
+   "stride_words": 6,
+   "signed": true,
+   "integer": true,
+   "exp_adjust": 0
+  }
+ ],
+ "textures": {},
+ "interpolators": [
+  0,
+  1,
+  2
+ ],
+ "inputs": [],
+ "colors": [],
+ "has_jump": false,
+ "uses_bools": false,
+ "kill": false
+}

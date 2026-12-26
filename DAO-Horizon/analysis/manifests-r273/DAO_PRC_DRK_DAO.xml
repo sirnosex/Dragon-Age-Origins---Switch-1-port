@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest Type="AddIn">
+	<AddInsList>
+		<AddInItem UID="DAO_PRC_DRK_DAO" Name="DAO_PRC_DRK_DAO" ExtendedModuleUID="Single Player" Priority="501" Enabled="1" State="2" Format="1" BioWare="1" LicenseMask="0x00000000">
+			<Title DefaultText="Blightblood (for Origins)">
+				<en-us>
+					<![CDATA[Blightblood (for Origins)]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Sang vicié (Origins)]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Sangue del Flagello (Origins)]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Blut der Verderbnis (Origins)]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Sangrarruina (Origins)]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Skazikrew (Początek)]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Кровь Мора (Начало)]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Blightblood (for Origins)]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Meč Nákazy (Prameny)]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Vészvére (Vérvonalak)]]>
+				</hu-hu>
+			</Title>
+			<Description DefaultText="Complete the Darkspawn Chronicles to unlock a special reward in Dragon Age: Origins.">
+				<en-us>
+					<![CDATA[Complete the Darkspawn Chronicles to unlock a special reward in Dragon Age: Origins.]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Terminez Les Chroniques des engeances pour débloquer une récompense spéciale dans Dragon Age: Origins.]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Completa Cronache della Prole Oscura per sbloccare una ricompensa speciale in Dragon Age: Origins.]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Schließe "Die Chroniken der Dunklen Brut" ab, um eine besondere Belohnung in Dragon Age: Origins freizuschalten.]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Completa las Crónicas de los engendros para desbloquear un premio especial en Dragon Age: Origins.]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Ukończ Kroniki Mrocznych Pomiotów, aby odblokować specjalną nagrodę w Dragon Age: Początek.]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Пройдите дополнение Хроники порождений тьмы, чтобы получить особую награду в игре Dragon Age: Начало.]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Complete the Darkspawn Chronicles to unlock a special reward in Dragon Age: Origins.]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Dokonči Kroniky zplozenců a odemkni tak speciální bonus ve hře Dragon Age: Prameny.]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Játszd végig az Éjfattyú krónikákat, hogy különleges jutalmat kapj a Dragon Age: Vérvonalakban.]]>
+				</hu-hu>
+			</Description>
+			<Image>drkspwn_chron_module</Image>
+			<Rating DefaultText="M for Mature">
+				<en-us>
+					<![CDATA[M for Mature]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[M pour public mature]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[M come Maturo]]>
+				</it-it>
+				<de-de>
+					<![CDATA[M for Mature]]>
+				</de-de>
+				<es-es>
+					<![CDATA[M (adultos)]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[PEGI 18+]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA["В" значит Взрослый]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[M for Mature]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[M for Mature]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[M (felnőtteknek)]]>
+				</hu-hu>
+			</Rating>
+			<RatingDescription DefaultText="(For Mature Audiences)">
+				<en-us>
+					<![CDATA[(For Mature Audiences)]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[(Pour joueurs matures)]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[(Per un pubblico maturo)]]>
+				</it-it>
+				<de-de>
+					<![CDATA[(For Mature Audiences)]]>
+				</de-de>
+				<es-es>
+					<![CDATA[(Para público adulto)]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[(Dla dorosłych odbiorców)]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[(Для взрослой аудитории)]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[(For Mature Audiences)]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[(Pro dospělé uživatele)]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[(csak felnőtteknek)]]>
+				</hu-hu>
+			</RatingDescription>
+			<URL DefaultText="http://go.bioware.com/dragonage/store/en-us/darkspawn">
+				<en-us>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/darkspawn]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/darkspawn]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[http://go.bioware.com/dragonage/store/it-it/darkspawn]]>
+				</it-it>
+				<de-de>
+					<![CDATA[http://go.bioware.com/dragonage/store/de-de/darkspawn]]>
+				</de-de>
+				<es-es>
+					<![CDATA[http://go.bioware.com/dragonage/store/es-es/darkspawn]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/darkspawn]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-ru/darkspawn]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/darkspawn]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[http://go.bioware.com/dragonage/store/cs-cz/darkspawn]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[http://go.bioware.com/dragonage/store/hu-hu/darkspawn]]>
+				</hu-hu>
+			</URL>
+			<ReleaseDate>28/04/2010</ReleaseDate>
+			<Version>.11885</Version>
+			<GameVersion>11885</GameVersion>
+			<Type>1</Type>
+			<Publisher DefaultText="Electronic Arts">
+				<en-us>
+					<![CDATA[Electronic Arts]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Electronic Arts]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Electronic Arts]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Electronic Arts]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Electronic Arts]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Electronic Arts]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Electronic Arts]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Electronic Arts]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Electronic Arts]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Electronic Arts]]>
+				</hu-hu>
+			</Publisher>
+			<PrereqList/>
+			<FileList>
+				<Folder src="packages/" Type="package"/>
+				<Folder src="addins/" Type="addin"/>
+			</FileList>
+		</AddInItem>
+	</AddInsList>
+</Manifest>

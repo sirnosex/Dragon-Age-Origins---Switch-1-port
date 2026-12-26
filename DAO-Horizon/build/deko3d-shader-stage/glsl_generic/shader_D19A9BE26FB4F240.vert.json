@@ -1,0 +1,39 @@
+{
+ "name": "shader_D19A9BE26FB4F240.vert",
+ "stage": "vert",
+ "attributes": [
+  {
+   "index": 0,
+   "slot": 95,
+   "offset_words": 0,
+   "format": "FMT_32_32_32_FLOAT",
+   "stride_words": 7,
+   "signed": true,
+   "integer": true,
+   "exp_adjust": 0,
+   "reg": 1,
+   "mask": 15
+  },
+  {
+   "index": 1,
+   "slot": 95,
+   "offset_words": 3,
+   "format": "FMT_32_32_32_32_FLOAT",
+   "stride_words": 7,
+   "signed": true,
+   "integer": true,
+   "exp_adjust": 0,
+   "reg": 0,
+   "mask": 15
+  }
+ ],
+ "textures": {},
+ "interpolators": [
+  0
+ ],
+ "inputs": [],
+ "colors": [],
+ "has_jump": false,
+ "uses_bools": false,
+ "kill": false
+}

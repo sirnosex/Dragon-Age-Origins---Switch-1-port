@@ -1,0 +1,2 @@
+build = ["powershell.exe", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "DAO-Horizon/desktop-diagnostic/rebuild.ps1", "-Batch", "{batch}"]
+launch = ["DAO-Horizon/build/host/desktop-diagnostic/dao-desktop-diagnostic.exe", "DAO-Horizon/local-input/game", "--vulkan", "{capture}"]

@@ -1,0 +1,14 @@
+{
+ "name": "shader_E66E371EA23144FD.vert",
+ "stage": "vert",
+ "attributes": [],
+ "textures": {},
+ "interpolators": [
+  0
+ ],
+ "inputs": [],
+ "colors": [],
+ "has_jump": false,
+ "uses_bools": false,
+ "kill": false
+}

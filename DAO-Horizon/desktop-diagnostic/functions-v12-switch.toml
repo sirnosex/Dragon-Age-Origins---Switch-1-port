@@ -1,0 +1,10 @@
+# Preserve the seven verified desktop targets and add the v12 hardware target.
+[functions]
+"0x8251B630" = {}
+"0x82A365C8" = {}
+"0x82F582A8" = {}
+"0x82F5CE68" = {}
+"0x82FEDA78" = {}
+"0x82FEDB50" = {}
+"0x82FF6670" = {}
+"0x83048748" = {}

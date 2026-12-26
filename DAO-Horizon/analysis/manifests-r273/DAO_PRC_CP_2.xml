@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest Type="AddIn">
+	<AddInsList>
+		<AddInItem UID="DAO_PRC_CP_2" Name="PRC_CP2_Shale" ExtendedModuleUID="Single Player" Priority="100" Enabled="1" State="2" Format="1" BioWare="1" LicenseMask="0x00000001">
+			<Title DefaultText="The Stone Prisoner">
+				<en-us>
+					<![CDATA[The Stone Prisoner]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Le prisonnier de la Pierre]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Il prigioniero di pietra]]>
+				</it-it>
+				<de-de>
+					<![CDATA[In Stein gefangen]]>
+				</de-de>
+				<es-es>
+					<![CDATA[El prisionero de piedra]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Kamienny więzień]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Каменная пленница]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[The Stone Prisoner]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Kamenný vězeň]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Kőbe zárva]]>
+				</hu-hu>
+			</Title>
+			<Description DefaultText="Some copies of Dragon Age: Origins contain a redemption code for this content. Check your game's packaging before purchasing. Crafted by the ancient dwarves as their first line of defense against the darkspawn, the dread sentinels known as golems dwindled in number after the art of their creation was lost. Shale, one of the few golems remaining, was found in the Deep Roads, reactivated and brought to the surface, and may prove to be the Grey Wardens' most effective weapon against the onslaught of the Blight. Includes: (1) Shale, a unique and powerful golem, as a recruitable party member who is fully integrated into the main Dragon Age: Origins campaign. (2) Brand new plots and adventure areas. (3) Fantastic new items.">
+				<en-us>
+					<![CDATA[Some copies of Dragon Age: Origins contain a redemption code for this content. Check your game's packaging before purchasing. Crafted by the ancient dwarves as their first line of defense against the darkspawn, the dread sentinels known as golems dwindled in number after the art of their creation was lost. Shale, one of the few golems remaining, was found in the Deep Roads, reactivated and brought to the surface, and may prove to be the Grey Wardens' most effective weapon against the onslaught of the Blight. Includes: (1) Shale, a unique and powerful golem, as a recruitable party member who is fully integrated into the main Dragon Age: Origins campaign. (2) Brand new plots and adventure areas. (3) Fantastic new items.]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Certains exemplaires de Dragon Age: Origins peuvent contenir un code d'accès gratuit pour ce contenu. Vérifiez l'emballage du jeu avant d'acheter. Forgées par les nains du temps jadis pour leur tenir lieu de premier rempart contre les engeances, les formidables sentinelles connues sous le nom de golems ont largement décru en nombre depuis que l'art de leur création s'est perdu. Shale, l'un des derniers golems qui aient subsisté, fut retrouvé dans les Tréfonds, réactivé puis ramené à la surface. Il pourrait représenter un inestimable atout pour les Gardes des ombres dans leur lutte contre l'Enclin.]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Alcune copie di Dragon Age: Origins includono un codice da riscattare gratuito per questo contenuto. Controlla la confezione del gioco prima dell'acquisto. Realizzate dai nani come prima linea di difesa contro la Prole Oscura, le temibili sentinelle note come golem si fecero sempre meno numerose dopo che l'arte della loro creazione andò perduta. Shale, uno dei pochi golem rimasti, fu trovata nelle Vie Profonde, riattivata e portata in superficie. Potrebbe rivelarsi l'arma più potente dei Custodi Grigi contro il massacro provocato dal Flagello. Include: (1) Shale, un golem unico e potente, membro reclutabile del gruppo pienamente integrato nella campagna principale di Dragon Age: Origins. (2) Nuove missioni e zone da esplorare.]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Einige Exemplare von Dragon Age: Origins enthalten einen Gutscheincode für diesen Inhalt. Sieh bitte vor dem Kauf des Spiels auf der Verpackung nach. Die Zwerge vergangener Zeiten erschufen gewaltige, als Golems bekannte, Wächter als erste Verteidigungslinie gegen die Dunkle Brut. Allerdings ging die Kunst ihrer Erschaffung verloren, sodass ihre Zahl im Laufe der Zeit sank. Einer der wenigen verbliebenen Golems namens Shale wurde in den Tiefen Wegen entdeckt, reaktiviert und an die Oberfläche gebracht. Hier könnte er sich als die effektivste Waffe der Grauen Wächter im Kampf gegen die Dunkle Brut erweisen.]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Algunas copias de Dragon Age: Origins tienen un código de canje para este contenido. Comprueba el embalaje de tu juego antes de comprar. Los temibles centinelas llamados gólems fueron fabricados por los antiguos enanos para formar la primera línea de defensa contra los engendros tenebrosos. Ahora el secreto de su creación se ha perdido y su número se ha reducido drásticamente. Shale, uno de los pocos gólems restantes, fue descubierta en los Caminos de las Profundidades y, tras ser reactivada y llevada de vuelta a la superficie, podría convertirse en el arma más eficaz de los guardas grises contra el ataque de la Ruina.]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Niektóre egzemplarze gry Dragon Age: Początek zawierają kod do odblokowania tego dodatku. Przed jego zakupem sprawdź opakowanie swojej gry. Budzący grozę strażnicy znani jako golemy zostali skonstruowani przez pradawne krasnoludy jako pierwsza linia obrony przed mrocznymi pomiotami. Ich liczba znacznie się zmniejszyła, kiedy utracono wiedzę o ich tworzeniu. Shale, jeden z niewielu pozostałych golemów, został znaleziony na Głębokich Ścieżkach, ponownie uaktywniony i sprowadzony na powierzchnię. Może okazać się jeszcze najskuteczniejszym orężem Szarej Straży w walce z nacierającą Plagą.]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[В вашей копии "Dragon Age: Начало" может оказаться бесплатный код выкупа для этого контента. Проверьте упаковку перед покупкой. Грозные стражи, известные как големы, созданы гномами древности как первая линия обороны от порождений тьмы. С годами их число уменьшилось, так как секрет их создания был утерян. Шейлу, одного из немногих оставшихся големов, нашли на Глубинных тропах, оживили и доставили на поверхность. Она может оказаться наиболее действенным оружием Серых Стражей в борьбе с нашествием порождений тьмы. Входят: (1) Шейла, уникальный и могущественный голем, который может стать вашим спутником и является неотъемлемой частью основной кампании "Dragon Age: Начало". (2) Совершенно новые сюжеты и территории.]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Some copies of Dragon Age: Origins contain a redemption code for this content. Check your game's packaging before purchasing. Crafted by the ancient dwarves as their first line of defense against the darkspawn, the dread sentinels known as golems dwindled in number after the art of their creation was lost. Shale, one of the few golems remaining, was found in the Deep Roads, reactivated and brought to the surface, and may prove to be the Grey Wardens' most effective weapon against the onslaught of the Blight. Includes: (1) Shale, a unique and powerful golem, as a recruitable party member who is fully integrated into the main Dragon Age: Origins campaign. (2) Brand new plots and adventure areas. (3) Fantastic new items.]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Obávaní hlídači zvaní golemové byli vyrobeni trpaslíky žijícími v dávných dobách a měli sloužit v první linii obrany proti zplozencům. Jakmile však bylo ztraceno tajemství jejich výroby, začalo golemů ubývat. Shale, jeden z poledních zbývajících golemů, byl nalezen v Hlubokých cestách, znovu aktivován a vyveden na povrch. Mohla by se tak z něj stát nejúčinnější zbraň Šedého strážce v boji s Nákazou.
+
+Některé kopie hry Dragon Age: Prameny obsahují kód pro získání tohoto obsahu. Před nákupem si prohlédněte balení své hry.
+
+Chceš-li najít Shale:
+* Hraj Dragon Age: Prameny až po dokončení úkolů ve vesnici Lothering.
+* Vydej se do Sulcherova průsmyku, který bude přidán do západní části mapy světa.
+* Najdi znepokojeného obchodníka s dohodou, která bude možná až příliš dobrá na to, aby to byla pravda.
+
+Obsahuje:
+* Shale, jedinečného a mocného golema, kterého je možné vzít jako člena výpravy a který je plně integrován do hlavního tažení hry Dragon Age: Prameny.
+* Úplně nové oblasti, v nichž se odehrává děj i dobrodružství.
+* Úžasné nové předměty.]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[A gólemek rettegett őrök, akiket készítőik, az ősi törpék, az éjfattyak elleni első védvonalnak szántak. Számuk erősen megcsappant, mióta létrehozásuk titka odaveszett. Palát, a fennmaradt gólemek egyikét a mélyutakon találták, s ott is aktiválták újra, mielőtt a felszínre hozták. Kiderülhet, hogy ő a szürke kamarások leghatékonyabb fegyvere a Veszedelem ellen.
+
+A Dragon Age: Vérvonalak egyes példányai beváltható kódokat tartalmaznak ehhez a tartalomhoz. A megvásárlás előtt ellenőrizd a játék csomagolását!
+
+Pala megtalálásához:
+* Játssz a Dragon Age: Vérvonalakkal, míg míg el nem jutsz Lotheringbe.
+* Vedd az irányt a világtérkép nyugati részén megjelenő Sulcher-hágó felé.
+* Keresd meg a zavart kalmárt, aki olyasmit ajánl, ami túl szép ahhoz, hogy igaz legyen.
+
+Tartalma:
+* Pala, az egyedi és nagyhatalmú gólem; felvehető csapattag, akit integráltunk a Dragon Age: Vérvonalak fő hadjáratába.
+* Teljesen új cselekményszálak és kalandterületek.
+* Fantasztikus új tárgyak.]]>
+				</hu-hu>
+			</Description>
+			<Image>shl_module</Image>
+			<Rating DefaultText="M for Mature">
+				<en-us>
+					<![CDATA[M for Mature]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[M pour public mature]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[M come Maturo]]>
+				</it-it>
+				<de-de>
+					<![CDATA[M for Mature]]>
+				</de-de>
+				<es-es>
+					<![CDATA[M de maduro]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Dla dorosłych]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[M — для игроков от 17 лет]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[M for Mature]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[M jako Mature (Dospělí)]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[M (felnőtt)]]>
+				</hu-hu>
+			</Rating>
+			<RatingDescription DefaultText="M for Mature">
+				<en-us>
+					<![CDATA[M for Mature]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[M pour public mature]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[M come Maturo]]>
+				</it-it>
+				<de-de>
+					<![CDATA[M for Mature]]>
+				</de-de>
+				<es-es>
+					<![CDATA[M de maduro]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Dla dorosłych]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[M — для игроков от 17 лет]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[M for Mature]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[M jako Mature (Dospělí)]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[M (felnőtt)]]>
+				</hu-hu>
+			</RatingDescription>
+			<URL DefaultText="http://go.bioware.com/dragonage/store/en-us/shale">
+				<en-us>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/shale]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[http://go.bioware.com/dragonage/store/fr-fr/shale]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[http://go.bioware.com/dragonage/store/it-it/shale]]>
+				</it-it>
+				<de-de>
+					<![CDATA[http://go.bioware.com/dragonage/store/de-de/shale]]>
+				</de-de>
+				<es-es>
+					<![CDATA[http://go.bioware.com/dragonage/store/es-es/shale]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[http://go.bioware.com/dragonage/store/pl-pl/shale]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[http://go.bioware.com/dragonage/store/ru-ru/shale]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/shale]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[http://go.bioware.com/dragonage/store/cs-cz/shale]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[http://go.bioware.com/dragonage/store/hu-hu/shale]]>
+				</hu-hu>
+			</URL>
+			<ReleaseDate>07/10/2009</ReleaseDate>
+			<Version>1.0.9885</Version>
+			<GameVersion>9885</GameVersion>
+			<Type>1</Type>
+			<Publisher DefaultText="Electronic Arts">
+				<en-us>
+					<![CDATA[Electronic Arts]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Electronic Arts]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Electronic Arts]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Electronic Arts]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Electronic Arts]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Electronic Arts]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Electronic Arts]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Electronic Arts]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Electronic Arts]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Electronic Arts]]>
+				</hu-hu>
+			</Publisher>
+			<PrereqList/>
+			<FileList>
+				<Folder src="packages/" Type="package"/>
+				<Folder src="addins/" Type="addin"/>
+			</FileList>
+		</AddInItem>
+	</AddInsList>
+</Manifest>

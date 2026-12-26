@@ -1,0 +1,125 @@
+#version 460
+// cvhd xenos2glsl: shader_A26EC4D97666E816.vert (vert)
+invariant gl_Position;
+layout(location = 0) in vec4 in_0;  // vf0 offset 0 FMT_32_32_32_FLOAT
+layout(location = 1) in vec4 in_1;  // vf0 offset 3 FMT_32_32_FLOAT
+layout(std140, binding = 0) uniform Consts { vec4 c[256]; };
+layout(std140, binding = 1) uniform Sys { vec4 ndc_scale; vec4 ndc_offset; vec4 alpha; uvec4 bools[2]; uvec4 loops[8]; };
+layout(location = 0) out vec4 o_0;
+layout(location = 1) out vec4 o_1;
+layout(location = 2) out vec4 o_2;
+layout(location = 3) out vec4 o_3;
+layout(location = 4) out vec4 o_4;
+layout(location = 5) out vec4 o_5;
+layout(location = 6) out vec4 o_6;
+layout(location = 7) out vec4 o_7;
+vec4 xmul(vec4 a, vec4 b) { vec4 p = a * b; return mix(p, vec4(0.0), isnan(p)); }
+float xmuls(float a, float b) { float p = a * b; return isnan(p) ? 0.0 : p; }
+vec4 xmad(vec4 a, vec4 b, vec4 c) { vec4 p = a * b + c; return mix(p, c, isnan(p)); }
+float xmads(float a, float b, float c) { float p = a * b + c; return isnan(p) ? c : p; }
+float xdot4(vec4 a, vec4 b) { return xmads(a.w, b.w, xmads(a.z, b.z, xmads(a.y, b.y, xmuls(a.x, b.x)))); }
+float xdot3(vec4 a, vec4 b) { return xmads(a.z, b.z, xmads(a.y, b.y, xmuls(a.x, b.x))); }
+float xdot2(vec4 a, vec4 b) { return xmads(a.y, b.y, xmuls(a.x, b.x)); }
+float xclampinf(float v) { return isinf(v) ? sign(v) * 3.402823466e38 : v; }
+const float XBIG = 1.152921504606847e18;  // 2^60
+float xflushinf(float v) { return isinf(v) ? 0.0 * sign(v) : v; }
+void main() {
+  vec4 r0 = vec4(0.0);
+  vec4 r1 = vec4(0.0);
+  vec4 r2 = vec4(0.0);
+  vec4 r3 = vec4(0.0);
+  vec4 r4 = vec4(0.0);
+  vec4 o0 = vec4(0.0);
+  vec4 o1 = vec4(0.0);
+  vec4 o2 = vec4(0.0);
+  vec4 o3 = vec4(0.0);
+  vec4 o4 = vec4(0.0);
+  vec4 o5 = vec4(0.0);
+  vec4 o6 = vec4(0.0);
+  vec4 o7 = vec4(0.0);
+  vec4 oPos = vec4(0.0);
+  bool p0 = false;
+  float ps = 0.0;
+  int a0 = 0;
+  float tex_lod = 0.0;
+  vec3 tex_grad_h = vec3(0.0), tex_grad_v = vec3(0.0);
+  r1.x = in_0.x;
+  r1.y = in_0.y;
+  r1.z = in_0.z;
+  r1.w = 1.0;
+  vec4 v3042 = max(r1, r1);
+  oPos = v3042;
+  r2.x = in_1.x;
+  r2.y = in_1.y;
+  float s3043 = (1.0 / c[0].x);
+  ps = s3043;
+  r0.x = vec4(s3043).x;
+  vec4 v3044 = xmul(r0.xxxx, c[254].xyyy);
+  r0.x = v3044.x;
+  r0.y = v3044.y;
+  vec4 v3045 = max(r2.xyyy, r2.xyyy);
+  o7.x = v3045.x;
+  o7.y = v3045.y;
+  vec4 v3046 = xmul(r0.xyyy, c[1].xxxx);
+  r3.x = v3046.x;
+  r3.y = v3046.y;
+  vec4 v3047 = ((-r3.xxxx) + r2.yyyy);
+  float s3047 = max((r2.xx).x, (r2.xx).y);
+  ps = s3047;
+  r3.z = v3047.z;
+  r0.x = vec4(s3047).x;
+  vec4 v3048 = max(r3.zzzz, r3.zzzz);
+  float s3048 = max((r2.xx).x, (r2.xx).y);
+  ps = s3048;
+  r1.z = v3048.z;
+  r1.x = vec4(s3048).x;
+  vec4 v3049 = xmad(r3.yyyy, c[255].xwzy, r3.zzzz);
+  r4 = v3049;
+  vec4 v3050 = max(r4.xxxy, r4.xxxy);
+  float s3050 = max((r4.zz).x, (r4.zz).y);
+  ps = s3050;
+  r2.z = v3050.z;
+  r2.w = v3050.w;
+  r0.y = vec4(s3050).y;
+  vec4 v3051 = (r3.yyzz + r3.yyyy);
+  float s3051 = max((r4.ww).x, (r4.ww).y);
+  ps = s3051;
+  r1.y = v3051.y;
+  r1.w = v3051.w;
+  r0.z = vec4(s3051).z;
+  vec4 v3052 = (r3.zzzz + r1.yyyy);
+  float s3052 = max((r1.ww).x, (r1.ww).y);
+  ps = s3052;
+  r0.w = v3052.w;
+  r1.y = vec4(s3052).y;
+  vec4 v3053 = max(r2.xwww, r2.xwww);
+  o5.x = v3053.x;
+  o5.y = v3053.y;
+  vec4 v3054 = max(r2.xzzz, r2.xzzz);
+  o6.x = v3054.x;
+  o6.y = v3054.y;
+  vec4 v3055 = max(r1.xzzz, r1.xzzz);
+  o0.x = v3055.x;
+  o0.y = v3055.y;
+  vec4 v3056 = max(r1.xyyy, r1.xyyy);
+  o1.x = v3056.x;
+  o1.y = v3056.y;
+  vec4 v3057 = max(r0.xwww, r0.xwww);
+  o2.x = v3057.x;
+  o2.y = v3057.y;
+  vec4 v3058 = max(r0.xzzz, r0.xzzz);
+  o3.x = v3058.x;
+  o3.y = v3058.y;
+  vec4 v3059 = max(r0.xyyy, r0.xyyy);
+  o4.x = v3059.x;
+  o4.y = v3059.y;
+  gl_Position = vec4(oPos.xy * ndc_scale.xy + ndc_offset.xy * oPos.w, oPos.z * ndc_scale.z + ndc_offset.z * oPos.w, oPos.w);
+  o_0 = o0;
+  o_1 = o1;
+  o_2 = o2;
+  o_3 = o3;
+  o_4 = o4;
+  o_5 = o5;
+  o_6 = o6;
+  o_7 = o7;
+}

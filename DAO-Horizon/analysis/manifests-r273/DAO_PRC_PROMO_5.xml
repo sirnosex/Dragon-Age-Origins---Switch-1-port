@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest Type="AddIn">
+	<AddInsList>
+		<AddInItem UID="DAO_PRC_PROMO_5" Name="PROMO_Dalish_Ring" ExtendedModuleUID="Single Player" Priority="1" Enabled="1" State="2" Format="1" BioWare="1" LicenseMask="0x00000010">
+			<Title DefaultText="Dalish Promise Ring">
+				<en-us>
+					<![CDATA[Dalish Promise Ring]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Bague de fiançailles dalatienne]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Promessa dei dalish]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Verlobungsring der Dalish]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Anillo de compromiso dalishano]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Dalijski Pierścień Obietnicy]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Долийское кольцо обещания]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Dalish Promise Ring]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Dálský prsten zaslíbení]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Pagonyelf jegygyűrű]]>
+				</hu-hu>
+			</Title>
+			<Description DefaultText="Intended for a Dalish elf's betrothed, this enchanted silver band was blessed by the tribe's keeper to ensure a long, healthy life.">
+				<en-us>
+					<![CDATA[Intended for a Dalish elf's betrothed, this enchanted silver band was blessed by the tribe's keeper to ensure a long, healthy life.]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Destinée à la promise d'un elfe dalatien, cette bague enchantée en argent a reçu la bénédiction de l'Archiviste pour assurer au couple une vie longue et heureuse.]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Creato per la fidanzata di un elfo dalish, questo anello incantato d'argento è stato benedetto dal guardiano di qualche tribù affinché conferisca una vita lunga e sana.]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Die Dalish-Elfen schenken ihren Zukünftigen diese verzauberten Silberringe, die vom Hüter des Stammes gesegnet wurden, um ihren Trägern ein langes Leben voller Gesundheit zu gewähren.]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Este anillo de plata encantado destinado al prometido de un elfo dalishano ha sido bendecido por el custodio de la tribu para proporcionarle una vida larga y saludable.]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Ten zaklęty srebrny pierścień, przeznaczony dla narzeczonej dalijskiego elfa, poświęcony został przez opiekuna plemienia i ma zapewniać długie, wolne od chorób życie.]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Это волшебное серебряное колечко, предназначенное для невесты долийского эльфа, благословил хранитель клана, чтобы оно обеспечило хозяйке долгую и здоровую жизнь.]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Intended for a Dalish elf's betrothed, this enchanted silver band was blessed by the tribe's keeper to ensure a long, healthy life.]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Určený pro snoubence dálských elfů, je tento stříbrný kroužek požehnán archivářem kmene, aby zajistil dlouhý a zdravý život.]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[A pagonyelf jegyesek hordják ezt a mágikus ezüstgyűrűt, amelyet a törzs megtartója áld meg, hogy a házastársak hosszú, egészséges életet éljenek.]]>
+				</hu-hu>
+			</Description>
+			<Image>dalishpromise_module</Image>
+			<Rating DefaultText="">
+				<en-us>
+					<![CDATA[]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[]]>
+				</it-it>
+				<de-de>
+					<![CDATA[]]>
+				</de-de>
+				<es-es>
+					<![CDATA[]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[]]>
+				</hu-hu>
+			</Rating>
+			<RatingDescription DefaultText="">
+				<en-us>
+					<![CDATA[]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[]]>
+				</it-it>
+				<de-de>
+					<![CDATA[]]>
+				</de-de>
+				<es-es>
+					<![CDATA[]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[]]>
+				</hu-hu>
+			</RatingDescription>
+			<URL DefaultText="http://go.bioware.com/dragonage/store/en-us/promisering">
+				<en-us>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/promisering]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[http://go.bioware.com/dragonage/store/fr-fr/bandoffire (site en anglais)]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[http://go.bioware.com/dragonage/store/it-it/promisering]]>
+				</it-it>
+				<de-de>
+					<![CDATA[http://go.bioware.com/dragonage/store/de-de/promisering]]>
+				</de-de>
+				<es-es>
+					<![CDATA[http://go.bioware.com/dragonage/store/es-es/promisering]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[http://go.bioware.com/dragonage/store/pl-pl/promisering]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[http://go.bioware.com/dragonage/store/ru-ru/promisering]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/promisering]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[http://go.bioware.com/dragonage/store/cs-cz/promisering]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[http://go.bioware.com/dragonage/store/hu-hu/promisering]]>
+				</hu-hu>
+			</URL>
+			<ReleaseDate>07/10/2009</ReleaseDate>
+			<Version>1.0.9885</Version>
+			<GameVersion>9885</GameVersion>
+			<Type>1</Type>
+			<Publisher DefaultText="Electronic Arts">
+				<en-us>
+					<![CDATA[Electronic Arts]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Electronic Arts]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Electronic Arts]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Electronic Arts]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Electronic Arts]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Electronic Arts]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Electronic Arts]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Electronic Arts]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Electronic Arts]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Electronic Arts]]>
+				</hu-hu>
+			</Publisher>
+			<PrereqList/>
+			<FileList>
+				<Folder src="packages/" Type="package"/>
+				<Folder src="addins/" Type="addin"/>
+			</FileList>
+		</AddInItem>
+	</AddInsList>
+</Manifest>

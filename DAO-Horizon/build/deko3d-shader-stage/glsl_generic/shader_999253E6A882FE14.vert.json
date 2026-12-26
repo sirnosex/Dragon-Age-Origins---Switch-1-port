@@ -1,0 +1,69 @@
+{
+ "name": "shader_999253E6A882FE14.vert",
+ "stage": "vert",
+ "attributes": [
+  {
+   "index": 0,
+   "slot": 0,
+   "offset_words": 0,
+   "format": "FMT_32_32_32_32_FLOAT",
+   "stride_words": 10,
+   "signed": true,
+   "integer": true,
+   "exp_adjust": 0,
+   "reg": 7,
+   "mask": 15
+  },
+  {
+   "index": 1,
+   "slot": 0,
+   "offset_words": 4,
+   "format": "FMT_8_8_8_8",
+   "stride_words": 10,
+   "signed": false,
+   "integer": false,
+   "exp_adjust": 0,
+   "reg": 3,
+   "mask": 15
+  },
+  {
+   "index": 2,
+   "slot": 0,
+   "offset_words": 8,
+   "format": "FMT_16_16_FLOAT",
+   "stride_words": 10,
+   "signed": true,
+   "integer": true,
+   "exp_adjust": 0,
+   "reg": 1,
+   "mask": 14
+  },
+  {
+   "index": 3,
+   "slot": 0,
+   "offset_words": 5,
+   "format": "FMT_8_8_8_8",
+   "stride_words": 10,
+   "signed": false,
+   "integer": true,
+   "exp_adjust": 0,
+   "reg": 0,
+   "mask": 15
+  }
+ ],
+ "textures": {},
+ "interpolators": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "inputs": [],
+ "colors": [],
+ "has_jump": false,
+ "uses_bools": false,
+ "kill": false
+}

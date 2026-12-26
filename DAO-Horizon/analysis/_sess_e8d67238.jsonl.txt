@@ -1,0 +1,2 @@
+--- line 1 keys=type,version,id,createdAt,cwd,isSeeded,delegationDepth,agentPreset len=222 ---
+{"type":"session","version":4,"id":"session-e8d67238-8530-4a3b-8d67-a71eac0285ca","createdAt":1796319619671,"cwd":"B:\\Software\\Vibecoded\\Dragon Age Origins","isSeeded":false,"delegationDepth":0,"agentPreset":"standard"}

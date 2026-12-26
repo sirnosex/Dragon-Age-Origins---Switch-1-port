@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest Type="AddIn">
+	<AddInsList>
+		<AddInItem UID="DAO_PRC_CP_1" Name="PRC_CP1_Cailan" ExtendedModuleUID="Single Player" Priority="200" Enabled="1" State="2" Format="1" BioWare="1" LicenseMask="0x00000001">
+			<Title DefaultText="Return to Ostagar">
+				<en-us>
+					<![CDATA[Return to Ostagar]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Retour à Ostagar]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Ritorno a Ostagar]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Rückkehr nach Ostagar]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Retorno a Ostagar]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Powrót do Ostagaru]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Возвращение в Остагар]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Return to Ostagar]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Návrat do Ostagaru]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Visszatérés Ostagarba]]>
+				</hu-hu>
+			</Title>
+			<Description DefaultText="Your memories of the battle of Ostagar will haunt you for years to come. It laid waste to your order and claimed the lives of many great men and women, including the brash young King Cailan and your mentor, Duncan. The time has come for the Grey Wardens to make their return to Ostagar and exact their revenge upon the darkspawn.  Includes: * A return to the battlefields of Ostagar, now thick with darkspawn encamped amidst the snow. * An opportunity to reclaim the lost arms and armor of a king. * A second chance to add Dog to your party.  There are rumors that a fellow survivor of the battle has escaped from captivity and is seeking the Grey Wardens' help. To find the survivor: * Play through Dragon Age: Origins until after the village of Lothering. * Journey to Bann Loren's Lands along the Bannorn's northwest border.">
+				<en-us>
+					<![CDATA[Your memories of the battle of Ostagar will haunt you for years to come. It laid waste to your order and claimed the lives of many great men and women, including the brash young King Cailan and your mentor, Duncan. The time has come for the Grey Wardens to make their return to Ostagar and exact their revenge upon the darkspawn.
+
+Includes:
+* A return to the battlefields of Ostagar, now thick with darkspawn encamped amidst the snow.
+* An opportunity to reclaim the lost arms and armor of a king.
+* A second chance to add Dog to your party.
+
+There are rumors that a fellow survivor of the battle has escaped from captivity and is seeking the Grey Wardens' help. To find the survivor:
+* Play through Dragon Age: Origins until after the village of Lothering.
+* Journey to Bann Loren's Lands along the Bannorn's northwest border.]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Vos souvenirs de la bataille d'Ostagar vous hanteront plusieurs années encore. L'Ordre fut décimé, et nombre d'hommes et femmes de valeur y perdirent la vie, dont le jeune et téméraire roi Cailan, ainsi que votre mentor, Duncan. L'heure est venue pour les Gardes des ombres d'à nouveau fouler la plaine désolée d'Ostagar et d'assouvir leur vengeance.
+
+La rumeur court qu'un autre rescapé de la bataille a échappé à la captivité et recherche l'aide des Gardes des ombres. Pour trouver le survivant :
+* Jouez la campagne de Dragon Age: Origins jusqu'après les événements du village de Lothering.
+* Voyagez jusque dans les terres du bann Loren, non loin de la frontière nord-orientale des fiefs bannerets.
+
+Comprend :
+* Une redécouverte du champ de bataille d'Ostagar, désormais infesté d'engeances enfouies parmi les congères.
+* Les armes et armures perdues d'un roi.
+* Une seconde opportunité d'ajouter le Chien mabari à votre groupe.]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[I tuoi ricordi della battaglia di Ostagar ti perseguiteranno per anni. Ha annientato il tuo ordine e spezzato le vite di molti uomini e donne validi, incluso l'avventato e giovane Re Cailan e il tuo mentore, Duncan. È giunto il momento che i Custodi Grigi tornino a Ostagar per vendicarsi dei prole oscura.
+
+Si dice che un superstite della battaglia sia fuggito di prigione per cercare l'aiuto dei Custodi Grigi. Per trovare il superstite:
+* Gioca a Dragon Age: Origins fino a raggiungere e superare il villaggio di Lothering.
+* Raggiungi le terre di Bann Loren, lungo i confini nordorientali del bannorn.
+
+Include:
+* Il ritorno al campo di battaglia di Ostagar, ora occupato dai prole oscura e dalla neve.
+* Le armi e l'armatura perdute del re.
+* Una seconda occasione di aggiungere il mabari al tuo gruppo.]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Deine Erinnerungen an die Schlacht von Ostagar werden dich noch jahrelang heimsuchen. In ihr wurde dein Orden zerschlagen, und viele große Männer und Frauen verloren ihr Leben, unter ihnen auch der ungestüme, junge König Cailan und dein Mentor Duncan. Für die Grauen Wächter ist die Zeit gekommen, nach Ostagar zurückzukehren und Rache an der Dunklen Brut zu üben.
+
+Es kursieren Gerüchte, dass ein Überlebender der Schlacht aus einem Kerker geflohen ist und nun die Hilfe der Grauen Wächter sucht. So findest du den Überlebenden:
+* Spiele Dragon Age: Origins, bis du das Dorf Lothering hinter dir gelassen hast.
+* Reise in Bann Lorens Ländereien an der nordöstlichen Grenze des Bannorn.
+
+Enthält:
+* Die Rückkehr zu den Schlachtfeldern Ostagars, die nun von Schnee und Lagern der Dunklen Brut bedeckt sind.
+* Die verlorenen Waffen und die Rüstung eines Königs.
+* Eine weitere Chance, den Hund in die Gruppe aufzunehmen.]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Tus recuerdos de la batalla de Ostagar te perseguirán como un fantasma en los años venideros. Devastó a tu orden y arrebató las vidas de muchos grandes hombres y mujeres, incluyendo al joven e impetuoso rey Cailan y a tu mentor, Duncan. Ha llegado la hora de que los guardas grises vuelvan a Ostagar y se venguen de los engendros tenebrosos.
+
+Se rumorea que un compañero, superviviente de la batalla, ha escapado de su cautividad y busca la ayuda de los guardas grises. Para encontrar al superviviente:
+* Juega a Dragon Age: Origins hasta pasar el pueblo de Lothering.
+* Ve a las tierras del bann Loren por la frontera noreste del bannorn.
+
+Incluye:
+* Un regreso a los campos de batalla de Ostagar, ahora repletos de engendros tenebrosos que han acampado en medio de la nieve.
+* Las armas y la armadura perdidas de un rey.
+* Una segunda oportunidad de añadir un perro a tu grupo.]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Wspomnienia bitwy pod Ostagarem długo jeszcze będą cię prześladować. W jej trakcie zadano potężny cios Twemu bractwu, zginęło wiele wspaniałych kobiet i mężczyzn, w tym młody, pewny siebie król Cailan  oraz twój mentor, Duncan. Pora już, by Szara Straż powróciła do Ostagaru i dokonała zemsty na mrocznych pomiotach.
+
+Krąży plotka, wedle której pewien uczestnik bitwy pod Ostagarem zdołał zbiec z lochów banna Lorena i szuka pomocy Szarej Straży. Aby go odszukać:
+* Graj w Dragon Age: Początek aż do wyjścia z wioski Lothering.
+* Udaj się na ziemie banna Lorena.
+
+Zawiera:
+* Szansę powrotu na pole bitwy pod Ostagarem, gdzie wprost roi się od obozujących pośród śniegu pomiotów.
+* Utraconą broń oraz pancerz króla.
+* Kolejną okazję na przyłączenie bojowego ogara do Twojej drużyny.]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Битва обескровила орден, отняв жизнь у многих великих людей, среди которых были отважный молодой король Кайлан и ваш наставник Дункан. Пришла пора Серым Стражам вернуться в Остагар и отомстить порождениям тьмы.
+
+Ходят слухи, что после боя в живых остался один человек, который избежал плена и просит о помощи Серых Стражей. Чтобы найти выжившего:
+* Запустите игру Dragon Age: Начало и доберитесь до деревни Лотеринг.
+* Вдоль северо-восточной границы баннорна доберитесь до земель банна Лорена.
+
+Вас ждет:
+* Возвращение на поле боя при Остагаре, где на снегу разбили лагерь порождения тьмы.
+* Потерянное оружие и доспехи короля.
+* Вторая возможность взять в отряд собаку.]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Your memories of the battle of Ostagar will haunt you for years to come. It laid waste to your order and claimed the lives of many great men and women, including the brash young King Cailan and your mentor, Duncan. The time has come for the Grey Wardens to make their return to Ostagar and exact their revenge upon the darkspawn.
+
+Includes:
+* A return to the battlefields of Ostagar, now thick with darkspawn encamped amidst the snow.
+* An opportunity to reclaim the lost arms and armor of a king.
+* A second chance to add Dog to your party.
+
+There are rumors that a fellow survivor of the battle has escaped from captivity and is seeking the Grey Wardens' help. To find the survivor:
+* Play through Dragon Age: Origins until after the village of Lothering.
+* Journey to Bann Loren's Lands along the Bannorn's northwest border.]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Vzpomínky na bitvu u Ostagaru vás budou pronásledovat ještě řadu let. Skoro zničila váš řád a připravila o život mnoho dobrých mužů i žen, včetně ukvapeného mladého krále Cailana a vašeho učitele Duncana. Nastal čas, aby se Šedí strážci navrátili do Ostagaru a vykonali pomstu na zplozencích.
+
+Kolují zvěsti, že jeden z přeživších bitvy unikl ze zajetí a hledá pomoc Šedých strážců. Abyste našli přeživšího:
+* Hrajte Dragon Age: Prameny, dokud neopustíte vesnici Lothering.
+* Vydejte se na území banna Lorena podél severovýchodní hranice bannství.
+
+Zahrnuje:
+* Návrat na bojiště Ostagaru, které je teď poseté zplozenci tábořícími ve sněhu.
+* Ztracenou výzbroj krále.
+* Druhou šanci, jak přidat do své skupiny psa.]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Az ostagari csata emlékei talán még évek múltán is kísérteni fognak. Megtizedelte rendedet, és más nagyszerű asszonyok és férfiak is meghaltak ott, beleértve királyodat, Cailant és mentorodat, Duncant is. Eljött az idő, hogy a szürke kamarások visszatérjenek Ostagarba, és bosszút álljanak az éjfattyakon.
+
+Pletykálnak róla, hogy a csata egy másik túlélője megszökött a fogságból és a szürke kamarások segítségét keresi. Ha meg akarod találni:
+* Játszd végig a Dragon Age: Vérvonalak játékot Lotheringig.
+* Utazz Loren bann földjéig Bannon északkeleti határa mentén.
+
+Benne:
+* Visszatérés Ostagar csatateréig, ahol most éjfattyak táboroznak.
+* Egy király elveszett fegyverei és páncélzata.
+* Második esély hogy kutya a csapatod tagja legyen.]]>
+				</hu-hu>
+			</Description>
+			<Image>cp1_module</Image>
+			<Rating DefaultText="M for Mature">
+				<en-us>
+					<![CDATA[M for Mature]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[M pour public mature]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[M come Maturo]]>
+				</it-it>
+				<de-de>
+					<![CDATA[M for Mature]]>
+				</de-de>
+				<es-es>
+					<![CDATA[M (adultos)]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[PEGI 18+]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[В значит Взрослый]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[M for Mature]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[M jako pro dospělé (Mature)]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[M (felnőtt)]]>
+				</hu-hu>
+			</Rating>
+			<RatingDescription DefaultText="M for Mature">
+				<en-us>
+					<![CDATA[M for Mature]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[M pour public mature]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[M come Maturo]]>
+				</it-it>
+				<de-de>
+					<![CDATA[M for Mature]]>
+				</de-de>
+				<es-es>
+					<![CDATA[M (adultos)]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[PEGI 18+]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[В значит Взрослый]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[M for Mature]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[M jako pro dospělé (Mature)]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[M (felnőtt)]]>
+				</hu-hu>
+			</RatingDescription>
+			<URL DefaultText="http://go.bioware.com/dragonage/store/en-us/ostagar">
+				<en-us>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/ostagar]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/ostagar (site en anglais)]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[http://go.bioware.com/dragonage/store/it/ostagar]]>
+				</it-it>
+				<de-de>
+					<![CDATA[http://go.bioware.com/dragonage/store/de/ostagar]]>
+				</de-de>
+				<es-es>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/ostagar]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/ostagar]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[http://go.bioware.com/dragonage/store/ru-ru/ostagar]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/ostagar]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/ostagar]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/shale]]>
+				</hu-hu>
+			</URL>
+			<ReleaseDate>04/01/2010</ReleaseDate>
+			<Version>1.0.10695</Version>
+			<GameVersion>10695</GameVersion>
+			<Type>1</Type>
+			<Publisher DefaultText="Electronic Arts">
+				<en-us>
+					<![CDATA[Electronic Arts]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Electronic Arts]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Electronic Arts]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Electronic Arts]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Electronic Arts]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Electronic Arts]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Electronic Arts]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Electronic Arts]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Electronic Arts]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Electronic Arts]]>
+				</hu-hu>
+			</Publisher>
+			<PrereqList/>
+			<FileList>
+				<Folder src="packages/" Type="package"/>
+				<Folder src="addins/" Type="addin"/>
+			</FileList>
+		</AddInItem>
+	</AddInsList>
+</Manifest>

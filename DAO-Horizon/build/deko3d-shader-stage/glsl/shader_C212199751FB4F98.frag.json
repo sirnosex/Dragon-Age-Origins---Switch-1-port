@@ -1,0 +1,14 @@
+{
+ "name": "shader_C212199751FB4F98.frag",
+ "stage": "frag",
+ "attributes": [],
+ "textures": {},
+ "interpolators": [],
+ "inputs": [],
+ "colors": [
+  0
+ ],
+ "has_jump": false,
+ "uses_bools": false,
+ "kill": false
+}

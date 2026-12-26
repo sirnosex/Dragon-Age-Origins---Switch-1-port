@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">XDroid360</string>
+
+    <string name="launcher_empty">No game yet.\n\nTap the button below and pick your own Xbox 360 game: a disc image (.iso) or a .zip. The phone builds the game from it.</string>
+    <string name="launcher_add">Add game</string>
+
+    <string name="instance_play">Play</string>
+    <string name="instance_settings">Settings</string>
+    <string name="instance_export_log">Share the last log</string>
+    <string name="instance_update">Update game</string>
+    <string name="instance_update_text">Rebuilds \"%1$s\" for this version of the launcher. The game files, saves and settings stay; usually about a minute.</string>
+    <string name="instance_update_go">Update</string>
+    <string name="instance_update_available">Update available: %1$s</string>
+    <string name="instance_update_offer_title">A game update is available</string>
+    <string name="instance_update_offer_text">%1$s. Update now? Your saves and settings stay.</string>
+    <string name="instance_play_anyway">Play anyway</string>
+    <string name="instance_update_unavailable">This game wasn\'t built on this phone: add it again instead.</string>
+    <string name="instance_delete">Delete</string>
+    <string name="instance_delete_confirm">Delete \"%1$s\"? This can\'t be undone.</string>
+    <string name="instance_no_log">No log yet: play once first.</string>
+
+    <string name="setting_driver">Vulkan driver</string>
+    <string name="setting_driver_pick">Choose a driver file (.so or .zip)…</string>
+    <string name="setting_driver_hint">Automatic: the built-in Turnip on an Adreno 8xx or 7xx, the system driver on any other GPU. Built-in Turnip: always (for an Adreno 8xx or 7xx). System driver: the phone\'s own. Custom driver: a driver file you choose.</string>
+    <string-array name="drivers">
+        <item>Automatic</item>
+        <item>Built-in Turnip</item>
+        <item>System driver</item>
+        <item>Custom driver</item>
+    </string-array>
+    <string name="setting_sysmem">Turnip rendering mode (TU_DEBUG=sysmem)</string>
+    <string-array name="sysmem">
+        <item>Auto (on for Adreno 8xx)</item>
+        <item>On</item>
+        <item>Off</item>
+    </string-array>
+    <string name="setting_hud">Info panel</string>
+    <string name="setting_hud_off">Off</string>
+    <string name="setting_hud_fps">Only FPS</string>
+    <string name="setting_hud_full">Full info</string>
+    <string name="setting_hud_hint">Full info shows a bar at the top: GPU and CPU load, memory, power draw, temperature and an FPS graph. Handy to see what slows the game down.</string>
+    <string name="setting_language">Game language</string>
+    <string name="setting_renderer">Renderer</string>
+    <string name="renderer_xenia">Xenia</string>
+    <string name="renderer_native">Native</string>
+    <string name="renderer_new">NEW</string>
+    <string name="renderer_hint">Xenia emulates the Xbox 360\'s graphics chip: the most tested way. Native draws the game\'s scenes with Vulkan directly, without that emulation; it is new, so if something looks wrong, switch back to Xenia and send a bug report. Takes effect the next time the game starts.</string>
+    <string name="language_auto">The phone\'s language</string>
+    <string name="setting_diagnostics">Diagnostics for bug reports</string>
+    <string name="setting_diagnostics_help">Writes the GPU\'s measurements into the game\'s log (a little slower). Turn it on, play the part that misbehaves, then Report a bug.</string>
+    <string name="setting_lod">Texture quality</string>
+    <string-array name="lod">
+        <item>Full (sharpest)</item>
+        <item>Half (default, faster)</item>
+        <item>Quarter (fastest, blurry)</item>
+    </string-array>
+    <string name="setting_controls">On-screen controls</string>
+    <string name="setting_control_gamepad">Virtual gamepad (two fixed sticks)</string>
+    <string name="setting_control_touch">Touch controls (move + swipe to look)</string>
+    <string name="setting_control_hint">Touch: press and drag anywhere free on the left half to move; swipe the right half to look. The camera stops as soon as your finger stops moving. On-screen buttons and the D-pad remain available. Adjust camera sensitivity in the game settings, when supported.</string>
+    <string name="setting_vibrate">Vibrate on on-screen buttons</string>
+    <string name="driver_installed">Driver installed: %1$s</string>
+    <string name="driver_not_found">No .so driver in that file.</string>
+    <string name="launcher_empty_title">No game yet</string>
+    <string name="launcher_how">How to add a game</string>
+    <string name="launcher_how_text">1. Copy your own game to this phone: the disc image (.iso) of Dragon Age: Origins, or a .zip with your game (Dragon Age: Origins\' disc image, or State of Decay\'s folder from your console\'s storage).\n\n2. Tap + and pick it.\n\n3. Installing includes the static recompilation of the game\'s code for the phone: 5–10 minutes, plus copying the game files. You can leave the launcher meanwhile.\n\n4. Tap Play.\n\nThe game is your own copy: nothing of it comes with this app.</string>
+    <string name="nav_install_driver">Install a driver</string>
+    <string name="nav_install_saves">Install saves (.zip)</string>
+    <string name="nav_pad_editor">On-screen gamepad layout</string>
+    <string name="nav_about">About</string>
+    <string name="about_licenses">Licences</string>
+    <string name="about_licenses_text" translatable="false">XDroid360 is MIT-licensed, except its native renderer, which is GPL-3.0. Dragon Age: Origins\' game library links it, so that library and this app are GPL-3.0 as a whole (source: github.com/udarmolota/XDroid360 at the release\'s tag). It carries:\n\n• The native renderer: nfsmw-android by codepdbh, after nfsmw-nx (StevensND), NFSMW-Recompiled (madelrandel-blip) and NFSMW-Recompiled-Mobile (victorgbd) (GPL-3.0); ReXGlue SDK (BSD 3-Clause)\n• SDL 3 (zlib)\n• Mesa Turnip, StevenMXZ\'s Gen8 build (MIT)\n• liblinkernsbypass (BSD 2-Clause)\n• AndroidX, Material Components, Material icons (Apache-2.0)\n• LLVM clang, lld, libc++, libunwind, compiler-rt (Apache-2.0 with LLVM exception)\n• Android NDK sysroot (Apache-2.0, BSD; Android SDK License Agreement)\n• XenonRecomp, the recompiler the launcher runs (GPL-2.0+ as a whole, for its binutils disassembler; source: github.com/hedge-dev/XenonRecomp at ddd128bc plus scripts/patch_recompiler.py at b7bd9be of github.com/udarmolota/Dragon-Age-Origins-Recomp-Android)\n• shaderlib, the shader translator the launcher runs (GPL-3.0 as a whole), with XenosRecomp, fmt, xxHash (MIT, BSD)\n• DirectXShaderCompiler (University of Illinois/NCSA), with SPIRV-Tools, SPIRV-Headers, DirectX-Headers (Apache-2.0, MIT)\n• XenonUtils (MIT)\n• DAORecomp by 96dot, SoDRecomp (MIT)\n• Xenia (BSD 3-Clause)\n• Vulkan-Headers, VulkanMemoryAllocator, glslang, fmt, xxHash, Snappy, Dear ImGui, toml++, SIMDe, FidelityFX (Apache-2.0, MIT, BSD)\n• FFmpeg 8.0, has207/FFmpeg (LGPL 2.1+; source: github.com/has207/FFmpeg)\n• libmspack (LGPL 2.1), tiny-AES-c (Unlicense), TinySHA1\n\nThe full texts are in the licenses/ folders of the kit and the game profiles inside the APK, and in NOTICE.md at github.com/udarmolota/XDroid360.</string>
+    <string name="about_text">XDroid360: Xbox 360 games on Android, built on DAORecomp by 96dot, Xenia\'s Vulkan backend and Mesa\'s Turnip. Made with the help of AI.\n\nNo game code or data comes with this app: the phone builds each game from the player\'s own disc.\n\nDragon Age is a trademark of Electronic Arts; this project is not affiliated with EA or BioWare.</string>
+    <string name="instance_more">More</string>
+    <string name="instance_delete_go">Delete</string>
+    <string name="saves_installed">Saves installed: %1$d files</string>
+    <string name="pad_reset">Reset</string>
+    <string name="pad_done">Done</string>
+    <string name="saves_export">Export saves (.zip)</string>
+    <string name="saves_import">Import saves (.zip)</string>
+    <string name="saves_exported">Saves exported: %1$d files</string>
+    <string name="instance_delete_dev_confirm">Delete the development build\'s game \"%1$s\" with its saves? Export the saves first if you want to keep them. Added games aren\'t touched.</string>
+    <string name="bug_report_title">Report a bug</string>
+    <string name="bug_report_intro">Something went wrong? Send a report.</string>
+    <string name="bug_report_pick_game">Choose the game</string>
+    <string name="bug_report_build_failed">the build didn\'t finish</string>
+    <string name="bug_report_game">Game</string>
+    <string name="bug_report_steps">1. Choose the game above.\n2. Tap Send by email.\n3. Pick your mail app (Gmail, Outlook…).\n4. Write a few words about what happened and send.</string>
+    <string name="bug_report_send_email">Send by email</string>
+    <string name="bug_report_no_email_title">No mail app on this device?</string>
+    <string name="bug_report_no_email_text">Save the report to a file, then send it from any device to this address. Attach the file and write a few words about what happened.</string>
+    <string name="bug_report_email" translatable="false">210478@mail.ru</string>
+    <string name="bug_report_copy">Copy</string>
+    <string name="bug_report_copied">Address copied</string>
+    <string name="bug_report_save_file">Save the report to a file</string>
+    <string name="bug_report_saved">Report saved</string>
+    <string name="bug_report_no_mail_app">No mail app found: save the report to a file instead.</string>
+    <string name="settings_graphics">Graphics</string>
+    <string name="settings_env">Environment variables</string>
+    <string name="settings_env_help">KEY=VALUE, one per line, for troubleshooting: TU_DEBUG=sysmem (Turnip), DAO_PERF_OVERLAY=0, DAO_PROFILE=20 (CPU profile in dao.log), DAO_GPU_STATS=1 (GPU work per frame in dao.log), DAO_GPU_FRAME_TRACE=&lt;frame&gt;. They win over the settings above. Saved to userdata/env.txt when you leave this screen.</string>
+    <string name="settings_env_hint">e.g. TU_DEBUG=sysmem</string>
+    <string name="settings_advanced">Advanced</string>
+    <string name="setting_preset">Graphics preset</string>
+    <string name="preset_default">The game\'s own settings</string>
+    <string name="preset_medium">Medium</string>
+    <string name="preset_balanced">Balanced</string>
+    <string name="preset_low">Low</string>
+    <string name="preset_very_low">Very low</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_import">Import</string>
+    <string name="tab_export">Export</string>
+    <string name="tab_controls">Controls</string>
+    <string name="tab_projects">Projects</string>
+    <string name="transfer_no_game">Add a game first: import and export work on a game\'s saves and its gamepad layout.</string>
+    <string name="transfer_game">Game</string>
+    <string name="transfer_game_pick">Choose a game</string>
+    <string name="transfer_saves">Saves</string>
+    <string name="transfer_saves_import_hint">A .zip of saves: from another phone, another game card, or Dragon Age: Origins Recompiled on a PC. Saves with the same name are replaced.</string>
+    <string name="transfer_saves_export_hint">All this game\'s saves into one .zip, to keep or to move to another phone.</string>
+    <string name="transfer_pad">On-screen gamepad layout</string>
+    <string name="transfer_pad_import_hint">A layout file exported from XDroid360: the buttons go where they were there. It replaces this game\'s layout.</string>
+    <string name="transfer_pad_export_hint">Where you put this game\'s on-screen buttons, as a small file, to use on another phone or another game card.</string>
+    <string name="transfer_dlc">Downloadable content</string>
+    <string name="transfer_dlc_hint">Your own DLC packages and the game\'s title update: the files copied from a console\'s Content/0000000000000000/454108C0 folder (00000002 holds the DLC, 000B0000 the title update), a .zip of them, or the Ultimate Edition\'s second disc image. You can pick several. Awakening and the campaigns after it need Title Update 6 or 7.</string>
+    <string name="dlc_working">Installing downloadable content</string>
+    <string name="dlc_done">Downloadable content</string>
+    <string name="dlc_installed">Installed: %1$s</string>
+    <string name="dlc_already">Already installed: %1$s</string>
+    <string name="dlc_need_update">Not installed, they need the game\'s title update (Title Update 6 or 7, add it here first): %1$s</string>
+    <string name="dlc_update_installed">Title Update %1$d installed. Rebuild the game to use it (Update game: about as long as the first install). Awakening and the campaigns after it can be added now.</string>
+    <string name="dlc_update_already">The title update is already installed.</string>
+    <string name="dlc_update_unknown">That title update isn\'t Title Update 6 or 7 for your disc: it wasn\'t installed.</string>
+    <string name="dlc_update_other">The title updates found are for other editions of the game, not for your disc.</string>
+    <string name="dlc_later">Later</string>
+    <string name="dlc_failed">Couldn\'t install: %1$s</string>
+    <string name="dlc_nothing">No Dragon Age: Origins downloadable content was found in what you picked.</string>
+    <string name="dlc_no_space">not enough free space</string>
+    <string name="transfer_import_button">Import</string>
+    <string name="transfer_export_button">Export</string>
+    <string name="pad_exported">Gamepad layout exported</string>
+    <string name="pad_imported">Gamepad layout imported</string>
+    <string name="pad_import_bad">This isn\'t an XDroid360 gamepad layout</string>
+    <string name="projects_reddit_title" translatable="false">r/UdarMolotaDev</string>
+    <string name="projects_reddit_hint">News of all my projects</string>
+    <string name="projects_download">Download</string>
+    <string name="projects_page">Page</string>
+    <string name="projects_here">You are here</string>
+    <string name="fps_cap_label">Frame rate limit</string>
+    <string name="fps_cap_hint">A lower limit means less heat and longer battery; the game\'s own Graphics settings change the same value. Takes effect the next time the game starts.</string>
+    <string name="fps_cap_30">30 FPS</string>
+    <string name="fps_cap_60">60 FPS</string>
+    <string name="fps_cap_off">No limit</string>
+    <string name="setting_frame_rate">Frame rate</string>
+    <string name="frame_rate_value">%1$d fps</string>
+    <string name="lod_full">Full</string>
+    <string name="lod_low">Low</string>
+    <string name="lod_ultra_low">Ultra low</string>
+    <string name="check_no_d24s8">No 24-bit depth buffer: a 32-bit one is used instead.</string>
+    <!-- Adding a game: the build on the phone (BuildActivity, BuildService). -->
+    <string name="build_title">Add game</string>
+    <string name="build_reading">Reading the game…</string>
+    <string name="build_cannot">This can\'t be added</string>
+    <string name="build_details">Title %1$s\n\nGame files: %2$s (free: %3$s)\nThe build, on this phone\'s own storage: %4$s (free: %5$s)</string>
+    <string name="build_time">Installing includes the static recompilation of the game\'s code for the phone: 5–10 minutes, plus copying the game files. You can leave the launcher meanwhile.</string>
+    <string name="build_name_hint">Name</string>
+    <string name="build_start">Build</string>
+    <string name="build_close">Close</string>
+    <string name="build_preparing">Preparing…</string>
+    <string name="build_cancel">Cancel</string>
+    <string name="build_keep_going">Keep building</string>
+    <string name="build_cancel_confirm">Stop the build? The game files copied so far are kept, so Continue picks up from there.</string>
+    <string name="build_retry">Retry</string>
+    <string name="build_continue">Continue</string>
+    <string name="build_delete">Delete</string>
+    <string name="build_delete_confirm">Delete this build and the game files it copied?</string>
+    <string name="build_log">Show log</string>
+    <string name="build_done">Ready to play.</string>
+    <string name="build_done_button">Done</string>
+    <string name="build_cancelled">The build was cancelled.</string>
+    <string name="build_interrupted">The build was interrupted (the app was closed or the phone restarted).</string>
+    <string name="build_busy">Another game is being built: wait for it to finish.</string>
+    <string name="build_no_toolchain">This version of the launcher can\'t build this game: update the launcher.</string>
+    <string name="build_channel">Building games</string>
+    <string name="build_unfinished">Not finished: tap to continue</string>
+    <string name="build_running">Building…</string>
+    <string name="build_error_source_unreadable">The file or folder can\'t be read. Pick it again.</string>
+    <string name="build_error_source_not_seekable">This storage gives the file only as a stream (a cloud drive?): copy the image to the phone first.</string>
+    <string name="build_error_unknown_title">This isn\'t a game this launcher can build (pick the disc image of Dragon Age: Origins, or State of Decay as a .zip or a folder).</string>
+    <string name="build_error_missing_content">The folder lacks the game package itself (000D0000).</string>
+    <string name="build_error_unsupported_game_version">This is a version of the game the launcher isn\'t made for.</string>
+    <string name="build_error_not_enough_space">Not enough free space on the phone.</string>
+    <string name="build_error_extract_failed">The disc image or package is damaged: the game files couldn\'t be copied.</string>
+    <string name="build_error_tool_failed">A build tool failed. Retry; if it fails again, send the log in a bug report.</string>
+    <string name="build_error_compile_failed">Part of the game code didn\'t compile. Retry; if it fails again, send the log in a bug report.</string>
+    <string name="build_error_profile_mismatch">The translated game code doesn\'t match this launcher\'s runtime.</string>
+    <string name="build_error_link_failed">The game library couldn\'t be put together. Send the log in a bug report.</string>
+    <string name="build_error_abi_mismatch">The built game doesn\'t fit this launcher version.</string>
+    <string name="build_error_cancelled">Cancelled.</string>
+    <!-- The drawer's link row (Wiki, GitHub, Reddit, Support) -->
+    <string name="nav_link_wiki">Wiki</string>
+    <string name="nav_link_github">GitHub</string>
+    <string name="nav_link_reddit">Reddit</string>
+    <string name="nav_link_donate">Support</string>
+    <string name="url_github_releases" translatable="false">https://github.com/udarmolota/XDroid360/releases</string>
+    <string name="url_reddit" translatable="false">https://www.reddit.com/r/UdarMolotaDev/</string>
+    <string name="donate_title">Support development</string>
+    <string name="donate_message">Enjoying XDroid360 and want to support it?\n\nMade and maintained by me: ko-fi.com/udarmolota\n\nEvery bit helps keep the work going. Thank you! ❤</string>
+    <string name="update_title">App version</string>
+    <string name="update_checking">Checking for updates…</string>
+    <string name="update_installed">Installed: %1$s</string>
+    <string name="update_latest">Latest on GitHub: %1$s</string>
+    <string name="update_up_to_date">You\'re up to date.</string>
+    <string name="update_available">A newer version is available.</string>
+    <string name="update_failed">Couldn\'t check the latest version (%1$s).</string>
+    <string name="update_open">Open GitHub</string>
+    <string name="wiki_title">XDroid360 wiki</string>
+    <string name="wiki_text"><![CDATA[
+<h3>Installing a game</h3>
+<p>XDroid360 has no games in it: you add <b>your own copy</b>, and the phone builds it.</p>
+<p>1. Copy the game to the phone: the disc image (<b>.iso</b>, or a <b>.zip</b> with it) for Dragon Age: Origins and Mass Effect; for State of Decay, a .zip of its folder from your console\'s storage.<br>
+2. Tap <b>+</b> and pick the file. The card shows which game it is and the space it needs.<br>
+3. Tap <b>Build</b>. Dragon Age and State of Decay take 5–20 minutes, Mass Effect 30–60. You can lock the phone meanwhile; don\'t swipe the app away.<br>
+4. Tap <b>Play</b>.</p>
+
+<h3>Games and editions</h3>
+<p><b>Dragon Age: Origins</b>: the English/Italian/Spanish disc, disc 1 of the Ultimate Edition, the Russian or the German edition. <b>Mass Effect</b>: its disc image. <b>State of Decay</b>: its folder with the DLC and Title Update 6. The launcher tells you if your edition isn\'t supported yet.</p>
+
+<h3>DLC and title updates (Dragon Age)</h3>
+<p>Open the <b>Import</b> tab, pick Dragon Age, and add your DLC packages (files from a console, a .zip of them, or the Ultimate Edition\'s second disc). Warden\'s Keep, The Stone Prisoner, Return to Ostagar and the armour packs work right away. <b>Awakening</b> and the later campaigns also need <b>Title Update 7</b> for your edition: import it the same way, then run <b>Update game</b>.</p>
+
+<h3>After a launcher update</h3>
+<p>When the launcher brings a newer version of a game, <b>Play</b> asks to update it (a red note shows on its card too). Updating keeps your files, saves and settings. You can also run it from ⋮ → <b>Update game</b>.</p>
+
+<h3>Game settings (⚙ on the card)</h3>
+<p><b>Renderer</b>: Native draws the game directly with Vulkan and is much faster; Xenia (emulated) is the fallback if Native shows something wrong.<br>
+<b>Driver</b>: Automatic uses the built-in Turnip on Adreno 7xx/8xx and the phone\'s own driver elsewhere. You can install another one from the menu.<br>
+<b>Frame rate</b>: 30 is cooler and kinder to the battery; 60 is smoother.<br>
+<b>Texture detail</b>: lower it if the game runs out of memory.</p>
+
+<h3>Controls and saves</h3>
+<p>A Bluetooth or USB gamepad works as is; the on-screen controls hide while one is used. <b>Controls</b> edits the on-screen layout for each game. <b>Export</b> and <b>Import</b> back up and move saves and layouts.</p>
+
+<h3>If something goes wrong</h3>
+<p>• <b>White or black screen</b>: try the other driver (Automatic, Built-in Turnip, System) or the other renderer.<br>
+• <b>Building fails</b>: check the free space the card asked for, then tap Retry; a failed step often passes the second time.<br>
+• <b>Crashes or glitches</b>: send <b>Report a bug</b> from the menu; the logs are attached.</p>
+
+<h3>Antivirus warnings</h3>
+<p>Some scanners (and Chrome\'s download check) flag XDroid360: it carries a compiler that builds the game on your phone. That is a false positive. Download it only from GitHub, and check its certificate fingerprint there.</p>
+]]></string>
+    <!-- Dragon Age's cheats menu (GameActivity.showCheats, from PR #12 by PittePat) -->
+    <string name="cheats_title">Cheats</string>
+    <string name="cheats_close">Close</string>
+    <string name="cheat_switch">%1$s: %2$s</string>
+    <string name="cheat_on">On</string>
+    <string name="cheat_off">Off</string>
+    <string name="cheat_immortal">Immortal Party</string>
+    <string name="cheat_skills">Win Every Skill Check</string>
+    <string name="cheat_kill">Kill Nearby Enemies</string>
+    <string name="cheat_gold">Add Gold</string>
+    <string name="cheat_xp">Add Experience</string>
+    <string name="cheat_strengthen">Strengthen Party</string>
+    <string name="cheat_immortal_note">The party still takes damage, but no one in it can die.</string>
+    <string name="cheat_skills_note">Persuasion, intimidation and the other skill checks always succeed.</string>
+    <string name="cheat_kill_note">Kills up to 30 enemies the party leader can see, even those the story keeps alive: some fights may not end as they should.</string>
+    <string name="cheat_gold_note">Adds gold to the party\'s purse.</string>
+    <string name="cheat_xp_note">Experience for the whole party, as the game rewards it.</string>
+    <string name="cheat_strengthen_note">Health and mana 1,000, strength and dexterity 50, for everyone in the party. Permanent.</string>
+    <string name="cheat_done_immortal_on">The party can\'t die</string>
+    <string name="cheat_done_immortal_off">The party can die again</string>
+    <string name="cheat_done_skills_on">Every skill check succeeds</string>
+    <string name="cheat_done_skills_off">Skill checks as the game makes them</string>
+    <string name="cheat_done_killed">Enemies in sight killed</string>
+    <string name="cheat_done_gold">Added %1$s gold</string>
+    <string name="cheat_done_xp">Added %1$s XP</string>
+    <string name="cheat_done_strengthened">The party is stronger</string>
+</resources>

@@ -1,0 +1,234 @@
+// Returns when the player leaves. Two lists of characters - the game's saves and the stashed ones, X swaps them -
+// each two levels deep: the characters, then one character's saves. Every deletion is confirmed and says what it
+// takes, and a stash is confirmed too: a character leaving the game's list is not something to do by accident.
+void SavesMenu()
+{
+    struct List {
+        std::vector<SaveEntry> saves;
+        std::vector<Character> chars;
+        std::string root;
+    };
+    List lists[2];  // 0 = the game's saves, 1 = the stash
+    int list = 0;
+
+    const auto reload = [&]() {
+        for (List& l : lists) {
+            l.saves.clear();
+            l.chars.clear();
+            l.root.clear();
+        }
+        DiscoverSaves(&lists[0].saves, &lists[0].root);
+        lists[0].chars = GroupByCharacter(lists[0].saves);
+        DiscoverStashed(&lists[1].saves, &lists[1].root);
+        lists[1].chars = GroupByCharacter(lists[1].saves);
+    };
+    reload();
+
+    int level = 0;  // 0 = the characters, 1 = one character's saves
+    int sel[2] = {0, 0}, top[2] = {0, 0};
+    int open = -1;  // which character's saves level 1 is showing
+    int confirm = 0, confirm_count = 0;  // 0 none, 1 this save, 2 this character's saves, 3 stash, 4 unstash
+    std::string status;  // what the last move did, under the rows
+    bool running = true;
+
+    NWindow* win = nwindowGetDefault();
+    Framebuffer fb{};
+    if (R_FAILED(framebufferCreate(&fb, win, kWidth, kHeight, PIXEL_FORMAT_RGBA_8888, 2))) return;
+    if (R_FAILED(framebufferMakeLinear(&fb))) {
+        framebufferClose(&fb);
+        return;
+    }
+
+    hidInitializeTouchScreen();
+
+    // Anything that changes either tree comes back from the card, and every selection is pulled into what is left: a
+    // character can be gone, a save can be, and a move puts one of them in the other list.
+    const auto clamp = [&]() {
+        if (open >= int(lists[list].chars.size()))
+            open = lists[list].chars.empty() ? -1 : int(lists[list].chars.size()) - 1;
+        for (int i = 0; i < 2; ++i) {
+            const int count = i == 0 ? int(lists[list].chars.size())
+                                     : (open < 0 ? 0 : int(lists[list].chars[open].saves.size()));
+            sel[i] = count > 0 ? std::min(sel[i], count - 1) : 0;
+            top[i] = 0;
+        }
+        if (level == 1 && open < 0) level = 0;
+        confirm = 0;
+    };
+    const auto changed = [&]() {
+        reload();
+        clamp();
+    };
+    const auto delete_one = [&]() {
+        const List& l = lists[list];
+        if (level == 1 && open >= 0 && sel[1] < int(l.chars[open].saves.size()))
+            DeleteSave(l.saves[l.chars[open].saves[size_t(sel[1])]]);
+        changed();
+    };
+    const auto delete_character = [&](int at) {
+        const List& l = lists[list];
+        if (at >= 0 && at < int(l.chars.size())) {
+            const std::vector<size_t> gone = l.chars[at].saves;  // the list is about to be rebuilt
+            for (size_t i : gone) DeleteSave(l.saves[i]);
+        }
+        changed();
+    };
+    const auto open_selected = [&]() {
+        open = sel[0];
+        sel[1] = 0;
+        top[1] = 0;
+        level = 1;
+    };
+    // Stash or unstash: every save of the selected character moves, or none does.
+    const auto move_selected = [&]() {
+        const List& from = lists[list];
+        const List& to = lists[list ^ 1];
+        const int at = level == 0 ? sel[0] : open;
+        char text[192];
+        if (at >= 0 && at < int(from.chars.size())) {
+            const Character& ch = from.chars[at];
+            int moved = 0;
+            bool clash = false;
+            const bool ok = MoveCharacter(from.root, to.root, from.saves, ch, &moved, &clash);
+            if (ok)
+                std::snprintf(text, sizeof(text), "%s %d save(s) of %s", list ? "unstashed" : "stashed", moved,
+                              ch.name.c_str());
+            else if (clash)
+                std::snprintf(text, sizeof(text), "%s: the stash already holds a save of that name",
+                              list ? "not unstashed" : "not stashed");
+            else
+                std::snprintf(text, sizeof(text), "%s after %d save(s)", list ? "unstash stopped" : "stash stopped",
+                              moved);
+            LogStash(text);
+            status = text;
+        }
+        changed();
+    };
+    const auto toggle = [&]() {
+        if (level != 0) return;
+        list ^= 1;
+        sel[0] = sel[1] = 0;
+        top[0] = top[1] = 0;
+        open = -1;
+        confirm = 0;
+        status.clear();
+    };
+
+    bool was_touching = false;
+    while (appletMainLoop() && running) {
+        const u64 frame_start = armGetSystemTick();
+        PadState& pad = MenuPad();
+        padUpdate(&pad);
+        const u64 down = padGetButtonsDown(&pad);
+        const List& l = lists[list];
+        const int count = level == 0 ? int(l.chars.size()) : (open < 0 ? 0 : int(l.chars[open].saves.size()));
+        const int rows = std::min(count, kVisibleRows);
+        const auto confirm_yes = [&]() {
+            if (confirm == 1) delete_one();
+            else if (confirm == 2) delete_character(level == 0 ? sel[0] : open);
+            else if (confirm == 3 || confirm == 4) move_selected();
+        };
+
+        if (confirm) {
+            if (down & HidNpadButton_A) confirm_yes();
+            if (down & (HidNpadButton_B | HidNpadButton_X | HidNpadButton_Plus)) confirm = 0;
+        } else {
+            if (down) status.clear();
+            if (down & (HidNpadButton_B | HidNpadButton_Plus)) {
+                // One level at a time. Leaving the save browser entirely is B on the character list.
+                if (level == 1) {
+                    level = 0;
+                    open = -1;
+                } else {
+                    running = false;
+                }
+            }
+            if (down & HidNpadButton_X) toggle();
+            if (count > 0) {
+                if (down & (HidNpadButton_Down | HidNpadButton_StickLDown)) sel[level] = (sel[level] + 1) % count;
+                if (down & (HidNpadButton_Up | HidNpadButton_StickLUp)) sel[level] = (sel[level] + count - 1) % count;
+                if (down & HidNpadButton_A) {
+                    if (level == 0) open_selected();
+                    else {
+                        confirm = 1;
+                        confirm_count = 1;
+                    }
+                }
+                if (down & HidNpadButton_Y) {
+                    // On a character: stash it, or put it back. On its saves: every save of it goes.
+                    if (level == 0) {
+                        confirm = list ? 4 : 3;
+                        confirm_count = int(l.chars[sel[0]].saves.size());
+                    } else {
+                        confirm = 2;
+                        confirm_count = int(l.chars[open].saves.size());
+                    }
+                }
+            }
+        }
+
+        HidTouchScreenState touch{};
+        const bool touching = hidGetTouchScreenStates(&touch, 1) > 0 && touch.count > 0;
+        if (touching && !was_touching) {
+            const int tx = int(touch.touches[0].x), ty = int(touch.touches[0].y);
+            if (confirm) {
+                if (PendingConfirmYes(tx, ty)) confirm_yes();
+                else if (PendingConfirmNo(tx, ty)) confirm = 0;
+            } else {
+                status.clear();
+                for (int r = 0; r < rows; ++r) {
+                    const int y = kRowY0 + r * kRowPitch;
+                    if (ty < y || ty >= y + kRowH || tx < kRowX || tx >= kRowX + kRowW) continue;
+                    sel[level] = top[level] + r;
+                    if (level == 0) open_selected();
+                    else {
+                        confirm = 1;
+                        confirm_count = 1;
+                    }
+                    break;
+                }
+            }
+        }
+        was_touching = touching;
+
+        // The window follows the selection, so anything past the seventh row is reached by moving onto it.
+        if (sel[level] < top[level]) top[level] = sel[level];
+        if (sel[level] >= top[level] + kVisibleRows) top[level] = sel[level] - kVisibleRows + 1;
+        if (top[level] > count - kVisibleRows) top[level] = std::max(0, count - kVisibleRows);
+
+        u32 stride = 0;
+        g_fb = static_cast<u32*>(framebufferBegin(&fb, &stride));
+        g_stride_px = stride / sizeof(u32);
+        if (level == 0) DrawCharacterScreen(lists[list].chars, sel[0], top[0], list == 1, status.c_str());
+        else if (open >= 0) DrawCharacterSavesScreen(lists[list].saves, lists[list].chars[open], sel[1], top[1]);
+        if (confirm) {
+            const Character* ch = level == 0 ? (sel[0] < int(l.chars.size()) ? &l.chars[sel[0]] : nullptr)
+                                             : (open >= 0 ? &l.chars[open] : nullptr);
+            const std::string who = ch ? ch->name : std::string();
+            char line[192];
+            if (confirm == 1) {
+                const SaveEntry* s = (level == 1 && open >= 0 && sel[1] < int(l.chars[open].saves.size()))
+                                         ? &l.saves[l.chars[open].saves[size_t(sel[1])]]
+                                         : nullptr;
+                DrawConfirm("Delete this save?", s ? (s->name.empty() ? s->area.c_str() : s->name.c_str()) : "",
+                            "The save, its screenshot and its header entry all go.",
+                            "1 save will be deleted. This cannot be undone.", "Delete", "Cancel", true);
+            } else if (confirm == 2) {
+                std::snprintf(line, sizeof(line), "%d save(s) will be deleted. This cannot be undone.", confirm_count);
+                DrawConfirm("Delete every save of this character?", who.c_str(),
+                            "Every save listed under this character goes, with its header entries.", line, "Delete",
+                            "Cancel", true);
+            } else if (confirm == 3) {
+                std::snprintf(line, sizeof(line), "%d save(s) leave the game's list until you unstash them.",
+                              confirm_count);
+                DrawConfirm("Stash this character?", who.c_str(), "", line, "Stash", "Cancel", true, false);
+            } else {
+                std::snprintf(line, sizeof(line), "%d save(s) come back to the game's list.", confirm_count);
+                DrawConfirm("Unstash this character?", who.c_str(), "", line, "Unstash", "Cancel", true, false);
+            }
+        }
+        framebufferEnd(&fb);
+        MenuFrameRest(frame_start);
+    }
+    framebufferClose(&fb);
+}

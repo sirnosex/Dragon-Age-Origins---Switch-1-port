@@ -1,0 +1,29 @@
+{
+ "name": "shader_5249BD8DA8226716.frag",
+ "stage": "frag",
+ "attributes": [],
+ "textures": {
+  "0": "2D",
+  "1": "2D",
+  "3": "2D",
+  "8": "3D",
+  "10": "2D",
+  "11": "2D"
+ },
+ "interpolators": [],
+ "inputs": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "colors": [
+  0
+ ],
+ "has_jump": true,
+ "uses_bools": true,
+ "kill": false
+}

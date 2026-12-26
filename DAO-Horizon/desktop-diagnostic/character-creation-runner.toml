@@ -1,0 +1,9 @@
+build = ["powershell.exe", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "DAO-Horizon/desktop-diagnostic/rebuild.ps1", "-Batch", "{batch}"]
+launch = ["DAO-Horizon/build/host/desktop-diagnostic/dao-desktop-diagnostic.exe", "DAO-Horizon/local-input/game", "--vulkan-new-game", "{capture}"]
+
+[environment]
+DAO_DIAGNOSTIC_CHARACTER_NAME = "Aedan"
+DAO_DIAGNOSTIC_STRESS_START = "445"
+# Exit Preset with B, select Next with the left stick, then spend 5/1/2 points
+# across Attributes, Skills and Talents. Confirm Normal to start the origin.
+DAO_INPUT_SCRIPT = "1:START,1.5:B,3:START,3.5:B,5:START,5.5:B,7:START,7.5:B,9:START,9.5:B,11:START,11.5:B,13:START,13.5:B,15:START,15.5:B,17:START,17.5:B,19:START,19.5:B,45:START,52:A,65:A,78:A,90:A,285:A,287:A,289:A,291:A,293:A,295:A,297:A,299:A,301:A,314:B,315:LSDOWN,316:A,330:A,331:A,332:A,333:A,334:A,343:A,357:A,358:LSDOWN,359:A,371:A"

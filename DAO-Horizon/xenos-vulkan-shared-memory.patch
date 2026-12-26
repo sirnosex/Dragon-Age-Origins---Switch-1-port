@@ -1,0 +1,49 @@
+diff --git a/sdk/src/graphics/vulkan/shared_memory.cpp b/sdk/src/graphics/vulkan/shared_memory.cpp
+index 52e3519..4567fe8 100644
+--- a/sdk/src/graphics/vulkan/shared_memory.cpp
++++ b/sdk/src/graphics/vulkan/shared_memory.cpp
+@@ -120,12 +120,21 @@ bool VulkanSharedMemory::Initialize() {
+     }
+     VkMemoryRequirements buffer_memory_requirements;
+     dfn.vkGetBufferMemoryRequirements(device, buffer_, &buffer_memory_requirements);
+-    if (!rex::bit_scan_forward(
+-            buffer_memory_requirements.memoryTypeBits & vulkan_device->memory_types().device_local,
+-            &buffer_memory_type_)) {
++    const uint32_t compatible_types = buffer_memory_requirements.memoryTypeBits;
++    const uint32_t device_local_types = vulkan_device->memory_types().device_local;
++    uint32_t candidate_types = compatible_types & device_local_types;
++#if REX_PLATFORM_SWITCH
++    if (!candidate_types && compatible_types) {
++      candidate_types = compatible_types;
++      REXGPU_WARN("Shared memory: using compatible Vulkan memory without DEVICE_LOCAL "
++                  "(buffer types {:#x}, device-local types {:#x})",
++                  compatible_types, device_local_types);
++    }
++#endif
++    if (!rex::bit_scan_forward(candidate_types, &buffer_memory_type_)) {
+       REXGPU_ERROR(
+-          "Shared memory: Failed to get a device-local Vulkan memory type for "
+-          "the buffer");
++          "Shared memory: no suitable Vulkan memory type (buffer types {:#x}, "
++          "device-local types {:#x})", compatible_types, device_local_types);
+       Shutdown();
+       return false;
+     }
+@@ -147,12 +156,13 @@ bool VulkanSharedMemory::Initialize() {
+       buffer_memory_dedicated_allocate_info.buffer = buffer_;
+     }
+     VkDeviceMemory buffer_memory;
+-    if (dfn.vkAllocateMemory(device, &buffer_memory_allocate_info, nullptr, &buffer_memory) !=
+-        VK_SUCCESS) {
++    const VkResult allocation_result =
++        dfn.vkAllocateMemory(device, &buffer_memory_allocate_info, nullptr, &buffer_memory);
++    if (allocation_result != VK_SUCCESS) {
+       REXGPU_ERROR(
+           "Shared memory: Failed to allocate {} MB of memory for the Vulkan "
+-          "buffer",
+-          kBufferSize >> 20);
++          "buffer (memory type {}, VkResult {})",
++          kBufferSize >> 20, buffer_memory_type_, int(allocation_result));
+       Shutdown();
+       return false;
+     }

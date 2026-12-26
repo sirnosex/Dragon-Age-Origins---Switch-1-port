@@ -1,0 +1,23 @@
+{
+ "name": "shader_06727E2F0075EEB2.vert",
+ "stage": "vert",
+ "attributes": [
+  {
+   "index": 0,
+   "slot": 0,
+   "offset_words": 0,
+   "format": "FMT_16_16_16_16_FLOAT",
+   "stride_words": 6,
+   "signed": true,
+   "integer": true,
+   "exp_adjust": 0
+  }
+ ],
+ "textures": {},
+ "interpolators": [],
+ "inputs": [],
+ "colors": [],
+ "has_jump": false,
+ "uses_bools": false,
+ "kill": false
+}

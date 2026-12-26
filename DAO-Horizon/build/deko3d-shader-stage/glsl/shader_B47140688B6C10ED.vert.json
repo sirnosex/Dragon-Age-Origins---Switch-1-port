@@ -1,0 +1,23 @@
+{
+ "name": "shader_B47140688B6C10ED.vert",
+ "stage": "vert",
+ "attributes": [
+  {
+   "index": 0,
+   "slot": 0,
+   "offset_words": 0,
+   "format": "FMT_32_32_32_FLOAT",
+   "stride_words": 3,
+   "signed": true,
+   "integer": true,
+   "exp_adjust": 0
+  }
+ ],
+ "textures": {},
+ "interpolators": [],
+ "inputs": [],
+ "colors": [],
+ "has_jump": false,
+ "uses_bools": false,
+ "kill": false
+}

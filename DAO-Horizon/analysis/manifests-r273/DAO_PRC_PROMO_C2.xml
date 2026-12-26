@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest Type="AddIn">
+	<AddInsList>
+		<AddInItem UID="DAO_PRC_PROMO_C2" Name="PROMO_DA_Collectors" ExtendedModuleUID="Single Player" Priority="1" Enabled="1" State="2" Format="1" BioWare="1" LicenseMask="0x00000020">
+			<Title DefaultText="Collector's Edition">
+				<en-us>
+					<![CDATA[Collector's Edition]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Edition Collector]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Edizione da collezionista]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Collector's Edition]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Edición de coleccionista]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Edycja kolekcjonerska]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Коллекционное издание]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Collector's Edition]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Sběratelská edice]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Gyűjtői kiadás]]>
+				</hu-hu>
+			</Title>
+			<Description DefaultText="A collection of three special items exclusive to the Dragon Age: Origins Collector's Edition. You'll receive one item immediately. The others are available from Bodahn in the party camp. Thank you, and enjoy!">
+				<en-us>
+					<![CDATA[A collection of three special items exclusive to the Dragon Age: Origins Collector's Edition. You'll receive one item immediately. The others are available from Bodahn in the party camp. Thank you, and enjoy!]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Un pack de trois objets spéciaux exclusifs à l'édition Collector de Dragon Age: Origins. Vous recevrez un objet immédiatement ; les autres seront disponibles auprès de Bodahn à votre campement. Merci et bonnes aventures !]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Una raccolta di tre oggetti speciali esclusivi per l'edizione da collezionisti di Dragon Age: Origins. Riceverai immediatamente un oggetto, mentre gli altri saranno disponibili da Bodahn, nell'accampamento del gruppo. Grazie e buon divertimento!]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Eine Kollektion aus drei besonderen Gegenständen, die exklusiv in der Collector's Edition von Dragon Age: Origins verfügbar sind. Einen der Gegenstände erhältst du sofort, die anderen findest du bei Bodahn im Lager der Gruppe. Vielen Dank und viel Spaß!]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Una colección de tres objetos especiales exclusivos de la edición de coleccionista de Dragon Age: Origins. Recibirás uno inmediatamente. Los demás estarán disponibles en el campamento del grupo, con Bodahn. ¡Gracias y disfrútalos!]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Zestaw trzech unikalnych przedmiotów, dostępnych tylko z edycją kolekcjonerską gry Dragon Age: Początek. Jeden z przedmiotów otrzymasz natychmiast. Pozostałe dostępne są u Bodahna, w obozie drużyny. Dziękujemy i życzymy dobrej zabawy!]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Эксклюзивный набор из трех предметов — только в специальном издании Dragon Age: Начало Collector's Edition. Один предмет вы получите сразу. Остальные — у Бодана в лагере отряда. Спасибо и удачи!]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[A collection of three special items exclusive to the Dragon Age: Origins Collector's Edition. You'll receive one item immediately. The others are available from Bodahn in the party camp. Thank you, and enjoy!]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Kolekce tří speciálních předmětů vyskytujících se pouze ve sběratelské edici Dragon Age: Prameny. Jeden předmět obdržíte okamžitě. Ostatní lze získat od Bodahna v ležení družiny. Děkujeme a dobře se bavte!]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Három különleges tárgyból álló kollekció, melyet csak a Dragon Age: Vérvonalak gyűjtői kiadásában találsz meg. Egyet azonnal megkapsz, a többit Bodahntól szerezheted meg, a csapat táborában. Köszönjük, és jó szórakozást!]]>
+				</hu-hu>
+			</Description>
+			<Image>bergenhonor_module</Image>
+			<Rating DefaultText="">
+				<en-us>
+					<![CDATA[]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[]]>
+				</it-it>
+				<de-de>
+					<![CDATA[]]>
+				</de-de>
+				<es-es>
+					<![CDATA[]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[]]>
+				</hu-hu>
+			</Rating>
+			<RatingDescription DefaultText="">
+				<en-us>
+					<![CDATA[]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[]]>
+				</it-it>
+				<de-de>
+					<![CDATA[]]>
+				</de-de>
+				<es-es>
+					<![CDATA[]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[]]>
+				</hu-hu>
+			</RatingDescription>
+			<URL DefaultText="http://go.bioware.com/dragonage/store/en-us/promobioware">
+				<en-us>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/promobioware]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[http://go.bioware.com/dragonage/store/fr-fr/bandoffire (site en anglais)]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[http://go.bioware.com/dragonage/store/it-it/promobioware]]>
+				</it-it>
+				<de-de>
+					<![CDATA[http://go.bioware.com/dragonage/store/de-de/promobioware]]>
+				</de-de>
+				<es-es>
+					<![CDATA[http://go.bioware.com/dragonage/store/es-es/promobioware]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[http://go.bioware.com/dragonage/store/pl-pl/promobioware]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[http://go.bioware.com/dragonage/store/ru-ru/promobioware]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/promobioware]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[http://go.bioware.com/dragonage/store/cs-cz/promobioware]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[http://go.bioware.com/dragonage/store/hu-hu/promobioware]]>
+				</hu-hu>
+			</URL>
+			<ReleaseDate>07/10/2009</ReleaseDate>
+			<Version>1.0.9885</Version>
+			<GameVersion>9885</GameVersion>
+			<Type>1</Type>
+			<Publisher DefaultText="Electronic Arts">
+				<en-us>
+					<![CDATA[Electronic Arts]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Electronic Arts]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Electronic Arts]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Electronic Arts]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Electronic Arts]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Electronic Arts]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Electronic Arts]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Electronic Arts]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Electronic Arts]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Electronic Arts]]>
+				</hu-hu>
+			</Publisher>
+			<PrereqList/>
+			<FileList>
+				<Folder src="packages/" Type="package"/>
+				<Folder src="addins/" Type="addin"/>
+			</FileList>
+		</AddInItem>
+	</AddInsList>
+</Manifest>

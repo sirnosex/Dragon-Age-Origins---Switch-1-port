@@ -1,0 +1,46 @@
+# Game data and everything derived from it: never commit or share these.
+*.iso
+*.xex
+/game/
+/ppc/
+/ppc_tu6/
+/analysis/
+/userdata/
+/dlc/
+/title_update/
+/mods/*
+!/mods/README.txt
+
+# Downloaded and built by install.py
+/tools/
+/thirdparty/*
+# Except lmxxf's neural rendering sources (scripts/vendor_lmxxf.py), which the
+# installer builds from: the bundle is the checkout's tracked files.
+!/thirdparty/lmxxf-nr/
+# Never its weights (NVIDIA's) or binaries, should a package be unpacked there.
+/thirdparty/lmxxf-nr/**/*.f16
+/thirdparty/lmxxf-nr/**/*.f32
+/thirdparty/lmxxf-nr/**/*.i32
+/thirdparty/lmxxf-nr/**/*.fp8
+/thirdparty/lmxxf-nr/**/*.bin
+/thirdparty/lmxxf-nr/**/*.hsaco
+/thirdparty/lmxxf-nr/**/*.dll
+/thirdparty/lmxxf-nr/**/*.exe
+/thirdparty/lmxxf-nr/**/*.zip
+# AMD's Anti-Lag 2 SDK header (MIT), kept as it is: see its SOURCE. Only these
+# three files, should more of the SDK be unpacked there.
+!/thirdparty/antilag2/
+/thirdparty/antilag2/*
+!/thirdparty/antilag2/ffx_antilag2_dx12.h
+!/thirdparty/antilag2/LICENSE.txt
+!/thirdparty/antilag2/SOURCE
+/build/
+/build-*/
+/xenia/third_party
+
+# Local leftovers
+__pycache__/
+*.orig
+*.pyc
+/config/*.gen.toml
+/dist/

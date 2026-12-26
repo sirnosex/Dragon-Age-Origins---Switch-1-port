@@ -1,0 +1,13 @@
+# Guest dispatch targets through the v13 Switch tests.
+[functions]
+"0x8251B630" = {}
+"0x82A365C8" = {}
+"0x82F582A8" = {}
+"0x82F5CE68" = {}
+"0x82FEDA78" = {}
+"0x82FEDB50" = {}
+"0x82FF6670" = {}
+"0x83048748" = {}
+"0x82A04398" = {}
+"0x83064B48" = {}
+"0x83032578" = {}

@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest Type="AddIn">
+	<AddInsList>
+		<AddInItem UID="DAO_PRC_PROMO_2" Name="PROMO_Wolf_Charm" ExtendedModuleUID="Single Player" Priority="1" Enabled="1" State="2" Format="1" BioWare="1" LicenseMask="0x00000002">
+			<Title DefaultText="Feral Wolf Charm">
+				<en-us>
+					<![CDATA[Feral Wolf Charm]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Charme de loup féral]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Talismano del lupo selvaggio]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Talisman des wilden Wolfes]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Amuleto de lobo salvaje]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Talizman Dzikiego Wilka]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Талисман дикого волка]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Feral Wolf Charm]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Talisman z divokého vlka]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Ordas talizmán]]>
+				</hu-hu>
+			</Title>
+			<Description DefaultText="Chasind hunters favor charms like this, supposedly enchanted on moonlit nights by scantily clad witches deep in the heart of the Korcari Wilds. But perhaps that is just wishful thinking.">
+				<en-us>
+					<![CDATA[Chasind hunters favor charms like this, supposedly enchanted on moonlit nights by scantily clad witches deep in the heart of the Korcari Wilds. But perhaps that is just wishful thinking.]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Les chasseurs chasinds apprécient les charmes tels que celui-ci, censé avoir été créé une nuit sans lune par des sorcières dépenaillées au coeur des terres sauvages. Peut-être ont-ils simplement l'imagination trop féconde.]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[I cacciatori Chasind preferiscono questi talismani, apparentemente incantati durante le notti di luna piena da streghe poco vestite nel cuore delle Selve Korcari... Ma forse è solo un'illusione.]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Die Jäger der Chasind schwören auf derartige Talismane, die angeblich in Mondnächten von spärlich bekleideten Hexen tief im Herzen der Korcari-Wildnis verzaubert werden. Das könnte allerdings auch reines Wunschdenken sein.]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Este tipo de amuletos son apreciados por los cazadores chasind. Supuestamente, unas brujas escasamente vestidas han encantado estos amuletos en noches iluminadas por la luna en el corazón de la espesura de Korcari. Pero quizás no sea más que una leyenda.]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Tego typu talizmany są szczególnie popularne wśród chasyndzkich łowców. Plotka głosi, że zaklinają je skąpo odziane wiedźmy gdzieś w głębi Głuszy Korcari. Możliwe jednak, że to tylko pobożne życzenia.]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Хасиндские охотники обожают подобные талисманы. Их якобы зачаровывают лунными ночами в самом сердце Диких земель Коркари весьма скудно одетые ведьмы. Впрочем, вполне возможно, охотники принимают желаемое за действительное.]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Chasind hunters favor charms like this, supposedly enchanted on moonlit nights by scantily clad witches deep in the heart of the Korcari Wilds. But perhaps that is just wishful thinking.]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Chasindští lovci preferují talisamny, jako jsou tyhle. Údajně jsou jim uděleny kouzelné vlastnosti v nocích za svitu měsíce spoře oděnými čarodějnicemi hluboko v srdci divočin Korcari. Ale možná, že to je jen zbožné přání.]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[A kaszind vadászok szeretik az ilyesmit. Többnyire holdfényes éjszakákon kántálják hiányosan öltözött boszorkányok a Korcari-vadon szívében, de lehet, hogy az igazság nem ennyire vonzó.]]>
+				</hu-hu>
+			</Description>
+			<Image>feralwolfcharm</Image>
+			<Rating DefaultText="">
+				<en-us>
+					<![CDATA[]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[]]>
+				</it-it>
+				<de-de>
+					<![CDATA[]]>
+				</de-de>
+				<es-es>
+					<![CDATA[]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[]]>
+				</hu-hu>
+			</Rating>
+			<RatingDescription DefaultText="">
+				<en-us>
+					<![CDATA[]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[]]>
+				</it-it>
+				<de-de>
+					<![CDATA[]]>
+				</de-de>
+				<es-es>
+					<![CDATA[]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[]]>
+				</hu-hu>
+			</RatingDescription>
+			<URL DefaultText="http://go.bioware.com/dragonage/store/en-us/wolfcharm">
+				<en-us>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/wolfcharm]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[http://go.bioware.com/dragonage/store/fr-fr/bandoffire (site en anglais)]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[http://go.bioware.com/dragonage/store/it-it/wolfcharm]]>
+				</it-it>
+				<de-de>
+					<![CDATA[http://go.bioware.com/dragonage/store/de-de/wolfcharm]]>
+				</de-de>
+				<es-es>
+					<![CDATA[http://go.bioware.com/dragonage/store/es-es/wolfcharm]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[http://go.bioware.com/dragonage/store/pl-pl/wolfcharm]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[http://go.bioware.com/dragonage/store/ru-ru/wolfcharm]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/wolfcharm]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[http://go.bioware.com/dragonage/store/cs-cz/wolfcharm]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[http://go.bioware.com/dragonage/store/hu-hu/wolfcharm]]>
+				</hu-hu>
+			</URL>
+			<ReleaseDate>07/10/2009</ReleaseDate>
+			<Version>1.0.9885</Version>
+			<GameVersion>9885</GameVersion>
+			<Type>1</Type>
+			<Publisher DefaultText="Electronic Arts">
+				<en-us>
+					<![CDATA[Electronic Arts]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Electronic Arts]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Electronic Arts]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Electronic Arts]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Electronic Arts]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Electronic Arts]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Electronic Arts]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Electronic Arts]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Electronic Arts]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Electronic Arts]]>
+				</hu-hu>
+			</Publisher>
+			<PrereqList/>
+			<FileList>
+				<Folder src="packages/" Type="package"/>
+				<Folder src="addins/" Type="addin"/>
+			</FileList>
+		</AddInItem>
+	</AddInsList>
+</Manifest>

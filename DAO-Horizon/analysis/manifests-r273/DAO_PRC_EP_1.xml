@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest Type="AddIn">
+	<AddInsList>
+		<AddInItem UID="DAO_PRC_EP_1" Name="PRC_EP1" ExtendedModuleUID="DAO_PRC_EP_1" Priority="110" Enabled="1" State="2" Format="1" BioWare="1" LicenseMask="0x00000001">		<Title DefaultText="Dragon Age: Awakening">			<en-us>				<![CDATA[Dragon Age: Awakening]]>			</en-us>
+				<fr-fr>
+					<![CDATA[Dragon Age: Awakening]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Dragon Age: Awakening]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Dragon Age: Awakening]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Dragon Age: El Despertar]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Dragon Age: Przebudzenie]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Dragon Age: Пробуждение]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Dragon Age: Awakening]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Dragon Age: Procitnutí]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Dragon Age: Eszmélés]]>
+				</hu-hu>
+			</Title>
+			<Description DefaultText="The archdemon lies dead--and yet in coastal Amaranthine, strange darkspawn still plague the land. As the newly appointed commander of the Grey Wardens, you must rebuild your shattered stronghold, recruit new Wardens to the cause, and defeat this terrifying menace.  Includes: * A brand new campaign * Five new party members -- plus the return of an old favorite * Six new specializations * Nearly 70 new player abilities  To begin this epic adventure: * From the main menu, select New Game, then either import your character from Dragon Age: Origins or create a new, high-level hero!">
+				<en-us>
+					<![CDATA[The archdemon lies dead--and yet in coastal Amaranthine, strange darkspawn still plague the land. As the newly appointed commander of the Grey Wardens, you must rebuild your shattered stronghold, recruit new Wardens to the cause, and defeat this terrifying menace.
+
+Includes:
+* A brand new campaign
+* Five new party members -- plus the return of an old favorite
+* Six new specializations
+* Nearly 70 new player abilities
+
+To begin this epic adventure:
+* From the main menu, select New Game, then either import your character from Dragon Age: Origins or create a new, high-level hero!]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[L'archidémon est terrassé... et pourtant, d'étranges engeances persistent à écumer la contrée d'Amaranthine. Fraîchement désigné nouveau commandeur-garde, vous devez rebâtir votre forteresse, rallier d'autres Gardes des ombres à votre cause et dissiper cette funeste menace.
+
+Comprend :
+* Une campagne inédite
+* Six nouveaux compagnons
+* Six nouvelles spécialisations
+* Presque 70 nouvelles capacités 
+
+Pour entreprendre cette aventure épique :
+* Depuis le menu principal, sélectionnez Nouvelle partie, puis importez votre personnage depuis Dragon Age: Origins ou créez un nouvel avatar de haut niveau !]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[L'arcidemone è morto, eppure strani prole oscura infestano ancora la regione costiera di Amaranthine. Nei panni del nuovo comandante dei Custodi Grigi, dovrai ricostruire la tua fortezza, reclutare nuovi Custodi per la causa e fermare questa terrificante minaccia.
+
+Include:
+* Una nuova campagna
+* Sei nuovi membri del gruppo
+* Sei nuove specializzazioni
+* Circa 70 nuove capacità
+
+Per iniziare questa epica avventura:
+* Dal menu principale, seleziona Nuova partita e importa il tuo personaggio di Dragon Age: Origins o crea un nuovo eroe di alto livello!]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Obwohl der Erzdämon vernichtet wurde, wird das an der Küste gelegene Arltum Amaranthine weiterhin von sonderbarer Dunkler Brut heimgesucht. Als frisch ernannte Kommandantin der Grauen Wächter musst du deine geschwächte Festung wieder aufbauen, neue Wächter für die vor dir liegende Aufgabe rekrutieren und dieser schrecklichen Bedrohung ein Ende bereiten.
+
+Umfasst:
+* Eine brandneue Kampagne
+* Sechs neue Gruppenmitglieder
+* Sechs neue Spezialisierungen
+* Annähernd 70 neue Spielerfähigkeiten
+
+So beginnst du dieses epische Abenteuer:
+* Wähle im Hauptmenü die Option "Neues Spiel" und importiere dann entweder deinen Charakter aus Dragon Age: Origins oder erstelle einen neuen, hochstufigen Helden!]]>
+				</de-de>
+				<es-es>
+					<![CDATA[El archidemonio está muerto y, pese a ello, extraños engendros tenebrosos siguen plagando la costa de Amaranthine. Te acaban de nombrar comandante de los guardas grises y, como tal, deberás reconstruir la fortaleza de la orden, reclutar a nuevos guardas para la causa y derrotar a esa terrible amenaza.
+
+Incluye:
+* Una campaña completamente nueva
+* Seis miembros del grupo más
+* Seis especializaciones nuevas
+* Cerca de 70 aptitudes añadidas para el jugador
+
+Para empezar esta épica aventura:
+* En el menú principal, selecciona "Nueva partida" e importa tu personaje de Dragon Age: Origins o crea directamente un nuevo héroe de nivel alto.]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Arcydemon nie żyje, ale dziwne mroczne pomioty wciąż nękają nadmorski region Amarantu. Jako nowo mianowany komendant Szarej Straży, musisz odbudować swoją zniszczoną twierdzę, zwerbować nowych Strażników oraz pokonać przerażające zagrożenie.
+
+Zawiera:
+* Całkowicie nową kampanię
+* Sześciu nowych członków drużyny
+* Sześć nowych specjalizacji
+* Niemal 70 nowych zdolności 
+
+Aby rozpocząć tę epicką przygodę:
+* Z poziomu głównego menu wybierz nową grę, a następnie zaimportuj swoją postać z Dragon Age: Początek lub stwórz nowego bohatera wysokiego poziomu!]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Архидемон погиб, но в приморском Амарантайне странные порождения тьмы по-прежнему творят злодеяния. Вы только что назначены командором Серых Стражей. Ваша задача — восстановить поврежденную крепость, призвать новых Стражей для новой борьбы и отразить ужасную угрозу.
+
+Включено:
+* Абсолютно новая кампания
+* Шесть новых спутников
+* Шесть новых специализаций
+* Около 70 новых возможностей игрока
+
+Чтобы начать новую эпопею:
+* В главном меню выберите "Новая игра", а потом либо импортируйте вашего персонажа из "Dragon Age: Начало", либо создайте нового героя высокого уровня!]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[The archdemon lies dead--and yet in coastal Amaranthine, strange darkspawn still plague the land. As the newly appointed commander of the Grey Wardens, you must rebuild your shattered stronghold, recruit new Wardens to the cause, and defeat this terrifying menace.
+
+Includes:
+* A brand new campaign
+* Five new party members -- plus the return of an old favorite
+* Six new specializations
+* Nearly 70 new player abilities
+
+To begin this epic adventure:
+* From the main menu, select New Game, then either import your character from Dragon Age: Origins or create a new, high-level hero!]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Arcidémon je mrtev - přesto však zemi na pobřeží u Amaranthinu pustoší podivní zplozenci. Jakožto nově ustanovený velitel Šedých strážců musíte znovu vybudovat zničenou pevnost, získat pro svoji věc nové strážce a porazit tuto strašlivou hrozbu.
+
+Zahrnuje:
+* Úplně novou kampaň
+* Šest nových společníků
+* Šest nových specializací
+* Téměř 70 nových schopností
+
+Jak toto nové dobrodružství spustit:
+* V hlavní nabídce zvolte Nová hra a importujte svoji postavu z Dragon Age: Prameny, nebo si vytvořte nového hrdinu na vyšší úrovni.]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[A vezérdémon halott, a partmenti Amaranthine tartományt azonban különös éjfattyak seregei dúlják. Az ottani szürke kamarások újonnan kinevezett parancsnokaként rád vár a feladat, hogy megerősítsd düledező erődödet, új kamarásokat toborozz, és véget vess a fenyegetésnek.
+
+Tartalma:
+* Vadonatúj hadjárat
+* Hat új csapattag
+* Hat új specializáció
+* Majd' 70 új képesség
+
+A nagy kaland megkezdéséhez:
+* Válaszd az Új játékot a főmenüben, majd importáld karakteredet a Dragon Age: Vérvonalakból, vagy alkoss új, magas szintű hőst!]]>
+				</hu-hu>
+			</Description>
+			<Image>awake_module</Image>
+			<Rating DefaultText="M for Mature">
+				<en-us>
+					<![CDATA[M for Mature]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[M pour public mature]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[M come Maturo]]>
+				</it-it>
+				<de-de>
+					<![CDATA[M for Mature]]>
+				</de-de>
+				<es-es>
+					<![CDATA[M (adultos)]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[PEGI 18+]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA["В" значит Взрослый]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[M for Mature]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[M for Mature]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[M (felnőtteknek)]]>
+				</hu-hu>
+			</Rating>
+			<RatingDescription DefaultText="(For Mature Audiences)">
+				<en-us>
+					<![CDATA[(For Mature Audiences)]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[(Pour joueurs matures)]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[(Per un pubblico maturo)]]>
+				</it-it>
+				<de-de>
+					<![CDATA[(For Mature Audiences)]]>
+				</de-de>
+				<es-es>
+					<![CDATA[(Para público adulto)]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[(Dla dorosłych odbiorców)]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[(Для взрослой аудитории)]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[(For Mature Audiences)]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[(Pro dospělé uživatele)]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[(csak felnőtteknek)]]>
+				</hu-hu>
+			</RatingDescription>
+			<URL DefaultText="http://go.bioware.com/dragonage/store/en-us/awakening">
+				<en-us>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/awakening]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[http://go.bioware.com/dragonage/store/fr-fr/awakening]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[http://go.bioware.com/dragonage/store/it-it/awakening]]>
+				</it-it>
+				<de-de>
+					<![CDATA[http://go.bioware.com/dragonage/store/de-de/awakening]]>
+				</de-de>
+				<es-es>
+					<![CDATA[http://go.bioware.com/dragonage/store/es-es/awakening]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[http://go.bioware.com/dragonage/store/pl-pl/awakening]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[http://go.bioware.com/dragonage/store/ru-ru/awakening]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/awakening]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/awakening]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[http://go.bioware.com/dragonage/store/hu-hu/awakening]]>
+				</hu-hu>
+			</URL>
+			<ReleaseDate>07/02/2010</ReleaseDate>
+			<Version>V1.0.11075</Version>
+			<GameVersion>11075</GameVersion>
+			<Type>2</Type>
+			<Publisher DefaultText="Electronic Arts">
+				<en-us>
+					<![CDATA[Electronic Arts]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Electronic Arts]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Electronic Arts]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Electronic Arts]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Electronic Arts]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Electronic Arts]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Electronic Arts]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Electronic Arts]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Electronic Arts]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Electronic Arts]]>
+				</hu-hu>
+			</Publisher>
+			<PrereqList/>
+			<FileList>
+				<Folder src="packages/" Type="package"/>
+				<Folder src="addins/" Type="addin"/>
+			</FileList>
+		</AddInItem>
+	</AddInsList>
+</Manifest>

@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest Type="AddIn">
+	<AddInsList>
+		<AddInItem UID="DAO_PRC_PROMO_3" Name="PROMO_GM_Belt" ExtendedModuleUID="Single Player" Priority="1" Enabled="1" State="2" Format="1" BioWare="1" LicenseMask="0x00000004">
+			<Title DefaultText="Guildmaster's Belt">
+				<en-us>
+					<![CDATA[Guildmaster's Belt]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Ceinture de maître de guilde]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Cintura del capogilda]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Gürtel des Gildenmeisters]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Cinturón del maestre del gremio]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Pas Przywódcy Gildii]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Пояс гильдмастера]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Guildmaster's Belt]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Opasek mistra cechu]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Céhmester öve]]>
+				</hu-hu>
+			</Title>
+			<Description DefaultText="Most peasants despise the guildmasters of Denerim for growing fat off their labors--quite literally, in the case of this belt's former owner, who could have stood to lose a pound or two.">
+				<en-us>
+					<![CDATA[Most peasants despise the guildmasters of Denerim for growing fat off their labors--quite literally, in the case of this belt's former owner, who could have stood to lose a pound or two.]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[La plupart des paysans n'ont que mépris envers les maîtres de guildes de Dénérim, qui s'engraissent sur leur dos. A propos de graisse, le précédent propriétaire de cette imposante ceinture aurait sans doute été avisé de perdre quelques kilos.]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[La maggior parte dei contadini disprezza i capogilda di Denerim poiché ingrassano grazie al lavoro altrui... Letteralmente, nel caso dell'ex proprietario di questa cintura, che avrebbe sicuramente dovuto perdere un paio di chili.]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Die meisten Bauern verachten die Gildenmeister Denerims, die die harte Arbeit anderer ausbeuten, um sich selbst ein sattes Leben im Überfluss zu gönnen. Im Falle des ehemaligen Besitzers dieses Gürtels ist dies wörtlich zu nehmen, denn ihm hätten ein oder zwei Pfund weniger wohl kaum geschadet.]]>
+				</de-de>
+				<es-es>
+					<![CDATA[La mayoría de los campesinos desprecian a los maestres de los gremios de Denerim por engordar gracias a su trabajo, literalmente. En el caso del antiguo propietario de este cinturón, no le habría venido mal perder una libra o dos.]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Większość chłopów nienawidzi przywódców gildii z Denerim za to, że ci utuczyli się na ich ciężkiej pracy--i to dosłownie, na co dowodem mógłby być poprzedni właściciel tego pasa, któremu wyszłoby na zdrowie, gdyby zrzucił parę kilogramów.]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Большинство крестьян презирает денеримских гильдмастеров за то, что они в своих трудах обрастают жирком — причем в буквальном смысле этого слова, судя по бывшему владельцу этого пояса, которому явно не помешало бы сбросить пару килограмм.]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Most peasants despise the guildmasters of Denerim for growing fat off their labors--quite literally, in the case of this belt's former owner, who could have stood to lose a pound or two.]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Většina rolníků nesnáší Denerimské mistry cechu za to, jak tloustnou z toho, že nepracují--v tomto případě mohl předchozí majitel pár kilo zhubnout.]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[A legtöbb paraszt nem kedveli a denerimi céhmestereket, mivel azok az ő munkájukon híznak. Különösen igaznak látszik ez ennek az övnek az előző tulajdonosa esetében, akinek bizonyosan volt némi túlsúlya.]]>
+				</hu-hu>
+			</Description>
+			<Image>guildbelt_module</Image>
+			<Rating DefaultText="">
+				<en-us>
+					<![CDATA[]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[]]>
+				</it-it>
+				<de-de>
+					<![CDATA[]]>
+				</de-de>
+				<es-es>
+					<![CDATA[]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[]]>
+				</hu-hu>
+			</Rating>
+			<RatingDescription DefaultText="">
+				<en-us>
+					<![CDATA[]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[]]>
+				</it-it>
+				<de-de>
+					<![CDATA[]]>
+				</de-de>
+				<es-es>
+					<![CDATA[]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[]]>
+				</hu-hu>
+			</RatingDescription>
+			<URL DefaultText="http://go.bioware.com/dragonage/store/en-us/gmbelt">
+				<en-us>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/gmbelt]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[http://go.bioware.com/dragonage/store/fr-fr/bandoffire (site en anglais)]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[http://go.bioware.com/dragonage/store/it-it/gmbelt]]>
+				</it-it>
+				<de-de>
+					<![CDATA[http://go.bioware.com/dragonage/store/de-de/gmbelt]]>
+				</de-de>
+				<es-es>
+					<![CDATA[http://go.bioware.com/dragonage/store/es-es/gmbelt]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[http://go.bioware.com/dragonage/store/pl-pl/gmbelt]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[http://go.bioware.com/dragonage/store/ru-ru/gmbelt]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/gmbelt]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[http://go.bioware.com/dragonage/store/cs-cz/gmbelt]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[http://go.bioware.com/dragonage/store/hu-hu/gmbelt]]>
+				</hu-hu>
+			</URL>
+			<ReleaseDate>07/10/2009</ReleaseDate>
+			<Version>1.0.9885</Version>
+			<GameVersion>9885</GameVersion>
+			<Type>1</Type>
+			<Publisher DefaultText="Electronic Arts">
+				<en-us>
+					<![CDATA[Electronic Arts]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Electronic Arts]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Electronic Arts]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Electronic Arts]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Electronic Arts]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Electronic Arts]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Electronic Arts]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Electronic Arts]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Electronic Arts]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Electronic Arts]]>
+				</hu-hu>
+			</Publisher>
+			<PrereqList/>
+			<FileList>
+				<Folder src="packages/" Type="package"/>
+				<Folder src="addins/" Type="addin"/>
+			</FileList>
+		</AddInItem>
+	</AddInsList>
+</Manifest>

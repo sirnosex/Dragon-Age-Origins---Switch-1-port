@@ -1,0 +1,6 @@
+start dump-frame-4491
+  loaded 1280x720
+  unique 19824
+  #000000 x655817, #3D321B x10582, #3E321B x8320 | non-bg 265783 px (28.84%) bbox (0, 1279, 512, 719)
+  ERROR Traceback (most recent call last): |   File "B:\Software\Vibecoded\Dragon Age Origins\DAO-Horizon\analysis\_cap3_r76.py", line 38, in <module> |     Image.fromarray(np.clip(a.astype(np.int16)*2,0,255).astype(np.uint8)).save(os.path.join(O, d + '_00.png')) |     ^^^^^ | NameError: name 'Image' is not defined | 
+start dump-frame-4593

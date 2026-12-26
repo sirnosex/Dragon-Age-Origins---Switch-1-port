@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_empty">Игр пока нет.\n\nНажмите кнопку ниже и выберите свою игру для Xbox 360: образ диска (.iso) или .zip. Телефон соберёт из неё игру.</string>
+    <string name="launcher_add">Добавить игру</string>
+
+    <string name="instance_play">Играть</string>
+    <string name="instance_settings">Настройки</string>
+    <string name="instance_export_log">Отправить последний лог</string>
+    <string name="instance_update">Обновить игру</string>
+    <string name="instance_update_text">Пересобрать «%1$s» под эту версию лаунчера. Файлы игры, сейвы и настройки останутся; обычно около минуты.</string>
+    <string name="instance_update_go">Обновить</string>
+    <string name="instance_update_available">Доступно обновление: %1$s</string>
+    <string name="instance_update_offer_title">Доступно обновление игры</string>
+    <string name="instance_update_offer_text">%1$s. Обновить сейчас? Сейвы и настройки останутся.</string>
+    <string name="instance_play_anyway">Играть так</string>
+    <string name="instance_update_unavailable">Эта игра собрана не на этом телефоне: добавьте её заново.</string>
+    <string name="instance_delete">Удалить</string>
+    <string name="instance_delete_confirm">Удалить «%1$s»? Отменить будет нельзя.</string>
+    <string name="instance_no_log">Лога пока нет: сначала запустите игру.</string>
+
+    <string name="setting_driver">Драйвер Vulkan</string>
+    <string name="setting_driver_pick">Выбрать файл драйвера (.so или .zip)…</string>
+    <string name="setting_driver_hint">Автоматически: встроенный Turnip на Adreno 8xx и 7xx, системный драйвер на любой другой видеокарте. Встроенный Turnip: всегда (для Adreno 8xx и 7xx). Системный драйвер: родной драйвер телефона. Свой драйвер: файл драйвера, который вы выберете.</string>
+    <string-array name="drivers">
+        <item>Автоматически</item>
+        <item>Встроенный Turnip</item>
+        <item>Системный драйвер</item>
+        <item>Свой драйвер</item>
+    </string-array>
+    <string name="setting_sysmem">Режим отрисовки Turnip (TU_DEBUG=sysmem)</string>
+    <string-array name="sysmem">
+        <item>Авто (включён для Adreno 8xx)</item>
+        <item>Включён</item>
+        <item>Выключен</item>
+    </string-array>
+    <string name="setting_hud">Инфо-панель</string>
+    <string name="setting_hud_off">Выкл</string>
+    <string name="setting_hud_fps">Только FPS</string>
+    <string name="setting_hud_full">Полная информация</string>
+    <string name="setting_hud_hint">Полная информация — полоска вверху: загрузка GPU и CPU, память, потребление, температура и график FPS. Видно, что тормозит игру.</string>
+    <string name="setting_language">Язык игры</string>
+    <string name="setting_renderer">Рендерер</string>
+    <string name="renderer_xenia">Xenia</string>
+    <string name="renderer_native">Native</string>
+    <string name="renderer_new">НОВЫЙ</string>
+    <string name="renderer_hint">Xenia эмулирует графический чип Xbox 360: самый проверенный путь. Native рисует сцены игры прямо через Vulkan, без этой эмуляции; он новый, поэтому если что-то выглядит не так, вернитесь на Xenia и отправьте отчёт об ошибке. Действует со следующего запуска игры.</string>
+    <string name="language_auto">Язык телефона</string>
+    <string name="setting_diagnostics">Диагностика для отчёта об ошибке</string>
+    <string name="setting_diagnostics_help">Пишет замеры GPU в лог игры (немного медленнее). Включите, поиграйте там, где плохо, и отправьте отчёт об ошибке.</string>
+    <string name="setting_lod">Качество текстур</string>
+    <string-array name="lod">
+        <item>Полная (самая чёткая)</item>
+        <item>Половина (по умолчанию, быстрее)</item>
+        <item>Четверть (самая быстрая, мыльная)</item>
+    </string-array>
+    <string name="setting_controls">Экранное управление</string>
+    <string name="setting_control_gamepad">Виртуальный геймпад (два стика)</string>
+    <string name="setting_control_touch">Сенсорное управление (движение + свайп)</string>
+    <string name="setting_control_hint">Слева: ведите палец от любой свободной точки для ходьбы. Справа: перемещайте палец для обзора. Камера останавливается, когда палец перестаёт двигаться. Кнопки и крестовина остаются на экране. Чувствительность камеры регулируется в настройках игры, если такая опция предусмотрена.</string>
+    <string name="setting_vibrate">Вибрация экранных кнопок</string>
+    <string name="driver_installed">Драйвер установлен: %1$s</string>
+    <string name="driver_not_found">В этом файле нет драйвера .so.</string>
+    <string name="launcher_empty_title">Игры пока нет</string>
+    <string name="launcher_how">Как добавить игру</string>
+    <string name="launcher_how_text">1. Скопируйте свою игру на телефон: образ диска (.iso) Dragon Age: Origins или .zip с игрой (образ диска Dragon Age: Origins или папка State of Decay из памяти консоли).\n\n2. Нажмите + и выберите её.\n\n3. Установка включает статическую перекомпиляцию кода игры под телефон: 5–10 минут плюс копирование файлов игры. Лаунчер можно свернуть.\n\n4. Нажмите «Играть».\n\nИгра — ваша личная копия: в приложении нет ничего из неё.</string>
+    <string name="nav_install_driver">Установить драйвер</string>
+    <string name="nav_install_saves">Установить сохранения (.zip)</string>
+    <string name="nav_pad_editor">Раскладка экранного геймпада</string>
+    <string name="nav_about">О программе</string>
+    <string name="about_licenses">Лицензии</string>
+    <string name="about_text">XDroid360: игры Xbox 360 на Android, на основе DAORecomp от 96dot, Vulkan-бэкенда Xenia и Turnip из Mesa. Сделано с помощью ИИ.\n\nКода и данных игр в приложении нет: телефон собирает каждую игру со своего диска игрока.\n\nDragon Age — товарный знак Electronic Arts; проект не связан с EA и BioWare.</string>
+    <string name="instance_more">Ещё</string>
+    <string name="instance_delete_go">Удалить</string>
+    <string name="saves_installed">Сохранения установлены: файлов %1$d</string>
+    <string name="pad_reset">Сбросить</string>
+    <string name="pad_done">Готово</string>
+    <string name="saves_export">Экспорт сохранений (.zip)</string>
+    <string name="saves_import">Импорт сохранений (.zip)</string>
+    <string name="saves_exported">Сохранения экспортированы: файлов %1$d</string>
+    <string name="instance_delete_dev_confirm">Удалить игру сборки разработки «%1$s» вместе с сохранениями? Если сохранения нужны, сначала экспортируйте их. Добавленные игры не пострадают.</string>
+    <string name="bug_report_title">Сообщить об ошибке</string>
+    <string name="bug_report_intro">Что-то пошло не так? Отправьте отчёт.</string>
+    <string name="bug_report_pick_game">Выберите игру</string>
+    <string name="bug_report_build_failed">сборка не закончилась</string>
+    <string name="bug_report_game">Игра</string>
+    <string name="bug_report_steps">1. Выберите игру выше.\n2. Нажмите «Отправить по почте».\n3. Выберите почтовое приложение (Gmail, Outlook…).\n4. Напишите пару слов о том, что случилось, и отправьте.</string>
+    <string name="bug_report_send_email">Отправить по почте</string>
+    <string name="bug_report_no_email_title">Нет почтового приложения?</string>
+    <string name="bug_report_no_email_text">Сохраните отчёт в файл и отправьте его с любого устройства на этот адрес. Приложите файл и напишите пару слов о том, что случилось.</string>
+    <string name="bug_report_copy">Скопировать</string>
+    <string name="bug_report_copied">Адрес скопирован</string>
+    <string name="bug_report_save_file">Сохранить отчёт в файл</string>
+    <string name="bug_report_saved">Отчёт сохранён</string>
+    <string name="bug_report_no_mail_app">Почтовое приложение не найдено: сохраните отчёт в файл.</string>
+    <string name="settings_graphics">Графика</string>
+    <string name="settings_env">Переменные окружения</string>
+    <string name="settings_env_help">KEY=VALUE, по одной на строку, для отладки: TU_DEBUG=sysmem (Turnip), DAO_PERF_OVERLAY=0, DAO_PROFILE=20 (профиль CPU в dao.log), DAO_GPU_STATS=1 (работа видеокарты за кадр в dao.log), DAO_GPU_FRAME_TRACE=&lt;кадр&gt;. Важнее настроек выше. Сохраняются в userdata/env.txt при выходе с экрана.</string>
+    <string name="settings_env_hint">например, TU_DEBUG=sysmem</string>
+    <string name="settings_advanced">Дополнительно</string>
+    <string name="setting_preset">Пресет графики</string>
+    <string name="preset_default">Как в игре</string>
+    <string name="preset_medium">Средний</string>
+    <string name="preset_balanced">Сбалансированный</string>
+    <string name="preset_low">Низкий</string>
+    <string name="preset_very_low">Очень низкий</string>
+    <string name="tab_home">Главная</string>
+    <string name="tab_import">Импорт</string>
+    <string name="tab_export">Экспорт</string>
+    <string name="tab_controls">Управление</string>
+    <string name="tab_projects">Проекты</string>
+    <string name="transfer_no_game">Сначала добавьте игру: импорт и экспорт работают с её сохранениями и раскладкой джойстика.</string>
+    <string name="transfer_game">Игра</string>
+    <string name="transfer_game_pick">Выберите игру</string>
+    <string name="transfer_saves">Сохранения</string>
+    <string name="transfer_saves_import_hint">.zip с сохранениями: с другого телефона, из другой карточки игры или из Dragon Age: Origins Recompiled на ПК. Сохранения с тем же именем заменяются.</string>
+    <string name="transfer_saves_export_hint">Все сохранения этой игры в один .zip, чтобы сохранить копию или перенести на другой телефон.</string>
+    <string name="transfer_pad">Раскладка экранного джойстика</string>
+    <string name="transfer_pad_import_hint">Файл раскладки, экспортированный из XDroid360: кнопки встанут туда же, где были. Заменяет раскладку этой игры.</string>
+    <string name="transfer_pad_export_hint">Расположение экранных кнопок этой игры маленьким файлом, чтобы перенести его на другой телефон или в другую карточку игры.</string>
+    <string name="transfer_dlc">Дополнения (DLC)</string>
+    <string name="transfer_dlc_hint">Ваши собственные пакеты DLC и обновление игры: файлы, скопированные с консоли из папки Content/0000000000000000/454108C0 (в 00000002 лежат DLC, в 000B0000 обновление), .zip с ними или образ второго диска Ultimate Edition. Можно выбрать несколько. Awakening и последующим кампаниям нужно обновление Title Update 6 или 7.</string>
+    <string name="dlc_working">Установка дополнений</string>
+    <string name="dlc_done">Дополнения</string>
+    <string name="dlc_installed">Установлено: %1$s</string>
+    <string name="dlc_already">Уже установлено: %1$s</string>
+    <string name="dlc_need_update">Не установлено, нужно обновление игры (Title Update 6 или 7, сначала добавьте его здесь): %1$s</string>
+    <string name="dlc_update_installed">Установлено обновление Title Update %1$d. Пересоберите игру, чтобы оно заработало (Update game: примерно как первая установка). Теперь можно добавить Awakening и последующие кампании.</string>
+    <string name="dlc_update_already">Обновление игры уже установлено.</string>
+    <string name="dlc_update_unknown">Это обновление не Title Update 6 или 7 для вашего диска: оно не установлено.</string>
+    <string name="dlc_update_other">Найденные обновления сделаны для других изданий игры, не для вашего диска.</string>
+    <string name="dlc_later">Позже</string>
+    <string name="dlc_failed">Не удалось установить: %1$s</string>
+    <string name="dlc_nothing">В выбранном не нашлось дополнений для Dragon Age: Origins.</string>
+    <string name="dlc_no_space">не хватает свободного места</string>
+    <string name="transfer_import_button">Импорт</string>
+    <string name="transfer_export_button">Экспорт</string>
+    <string name="pad_exported">Раскладка джойстика экспортирована</string>
+    <string name="pad_imported">Раскладка джойстика импортирована</string>
+    <string name="pad_import_bad">Это не раскладка джойстика XDroid360</string>
+    <string name="projects_reddit_hint">Новости всех моих проектов</string>
+    <string name="projects_download">Скачать</string>
+    <string name="projects_page">Страница</string>
+    <string name="projects_here">Вы здесь</string>
+    <string name="fps_cap_label">Ограничение FPS</string>
+    <string name="fps_cap_hint">Чем ниже предел, тем меньше нагрев и дольше работает батарея; настройки графики в самой игре меняют это же значение. Действует со следующего запуска игры.</string>
+    <string name="fps_cap_30">30 FPS</string>
+    <string name="fps_cap_60">60 FPS</string>
+    <string name="fps_cap_off">Без ограничения</string>
+    <string name="setting_frame_rate">Частота кадров</string>
+    <string name="frame_rate_value">%1$d кадров/с</string>
+    <string name="lod_full">Полные</string>
+    <string name="lod_low">Низкие</string>
+    <string name="lod_ultra_low">Очень низкие</string>
+    <string name="check_no_d24s8">Нет 24-битного буфера глубины: используется 32-битный.</string>
+    <!-- Adding a game: the build on the phone (BuildActivity, BuildService). -->
+    <string name="build_title">Добавить игру</string>
+    <string name="build_reading">Читаю игру…</string>
+    <string name="build_cannot">Эту игру не добавить</string>
+    <string name="build_details">Title %1$s\n\nФайлы игры: %2$s (свободно: %3$s)\nСборка, во внутренней памяти телефона: %4$s (свободно: %5$s)</string>
+    <string name="build_time">Установка включает статическую перекомпиляцию кода игры под телефон: 5–10 минут плюс копирование файлов игры. Лаунчер можно свернуть.</string>
+    <string name="build_name_hint">Название</string>
+    <string name="build_start">Собрать</string>
+    <string name="build_close">Закрыть</string>
+    <string name="build_preparing">Подготовка…</string>
+    <string name="build_cancel">Отменить</string>
+    <string name="build_keep_going">Продолжить сборку</string>
+    <string name="build_cancel_confirm">Остановить сборку? Уже скопированные файлы игры останутся, «Продолжить» начнёт с этого места.</string>
+    <string name="build_retry">Повторить</string>
+    <string name="build_continue">Продолжить</string>
+    <string name="build_delete">Удалить</string>
+    <string name="build_delete_confirm">Удалить эту сборку и скопированные файлы игры?</string>
+    <string name="build_log">Показать лог</string>
+    <string name="build_done">Можно играть.</string>
+    <string name="build_done_button">Готово</string>
+    <string name="build_cancelled">Сборка отменена.</string>
+    <string name="build_interrupted">Сборка прервалась (приложение закрыли или телефон перезагрузился).</string>
+    <string name="build_busy">Сейчас собирается другая игра: дождитесь конца.</string>
+    <string name="build_no_toolchain">Эта версия лаунчера не может собрать эту игру: обновите лаунчер.</string>
+    <string name="build_channel">Сборка игр</string>
+    <string name="build_unfinished">Не доделано: нажмите, чтобы продолжить</string>
+    <string name="build_running">Собирается…</string>
+    <string name="build_error_source_unreadable">Файл или папку не прочитать. Выберите заново.</string>
+    <string name="build_error_source_not_seekable">Это хранилище отдаёт файл только потоком (облако?): сначала скопируйте образ на телефон.</string>
+    <string name="build_error_unknown_title">Эту игру лаунчер собрать не может (выберите образ диска Dragon Age: Origins или State of Decay в .zip или папкой).</string>
+    <string name="build_error_missing_content">В папке нет пакета самой игры (000D0000).</string>
+    <string name="build_error_unsupported_game_version">Эта версия игры не та, под которую сделан лаунчер.</string>
+    <string name="build_error_not_enough_space">На телефоне не хватает места.</string>
+    <string name="build_error_extract_failed">Образ диска или пакет повреждён: файлы игры не скопировались.</string>
+    <string name="build_error_tool_failed">Сбой инструмента сборки. Повторите; если опять — отправьте лог в отчёте об ошибке.</string>
+    <string name="build_error_compile_failed">Часть кода игры не скомпилировалась. Повторите; если опять — отправьте лог в отчёте об ошибке.</string>
+    <string name="build_error_profile_mismatch">Переведённый код игры не совпадает со средой этого лаунчера.</string>
+    <string name="build_error_link_failed">Библиотеку игры не удалось собрать. Отправьте лог в отчёте об ошибке.</string>
+    <string name="build_error_abi_mismatch">Собранная игра не подходит к этой версии лаунчера.</string>
+    <string name="build_error_cancelled">Отменено.</string>
+    <!-- Ряд ссылок внизу меню (Вики, GitHub, Reddit, Поддержать) -->
+    <string name="nav_link_wiki">Вики</string>
+    <string name="nav_link_github">GitHub</string>
+    <string name="nav_link_reddit">Reddit</string>
+    <string name="nav_link_donate">Поддержать</string>
+    <string name="donate_title">Поддержать разработку</string>
+    <string name="donate_message">Нравится XDroid360 и хочется поддержать?\n\nДелаю и поддерживаю его я: ko-fi.com/udarmolota\n\nЛюбая помощь помогает продолжать работу. Спасибо! ❤</string>
+    <string name="update_title">Версия приложения</string>
+    <string name="update_checking">Проверяю обновления…</string>
+    <string name="update_installed">Установлена: %1$s</string>
+    <string name="update_latest">Последняя на GitHub: %1$s</string>
+    <string name="update_up_to_date">У вас последняя версия.</string>
+    <string name="update_available">Есть новая версия.</string>
+    <string name="update_failed">Не удалось проверить последнюю версию (%1$s).</string>
+    <string name="update_open">Открыть GitHub</string>
+    <string name="wiki_title">Вики XDroid360</string>
+    <string name="wiki_text"><![CDATA[
+<h3>Установка игры</h3>
+<p>В XDroid360 нет игр: вы добавляете <b>свою копию</b>, и телефон её собирает.</p>
+<p>1. Скопируйте игру на телефон: образ диска (<b>.iso</b> или <b>.zip</b> с ним) для Dragon Age: Origins и Mass Effect; для State of Decay — .zip его папки из памяти консоли.<br>
+2. Нажмите <b>+</b> и выберите файл. Карточка покажет, что это за игра и сколько ей нужно места.<br>
+3. Нажмите <b>Собрать</b>. Dragon Age и State of Decay собираются 5–20 минут, Mass Effect — 30–60. Телефон можно заблокировать; только не смахивайте приложение.<br>
+4. Нажмите <b>Играть</b>.</p>
+
+<h3>Игры и издания</h3>
+<p><b>Dragon Age: Origins</b>: английский/итальянский/испанский диск, первый диск Ultimate Edition, русское («Начало») или немецкое издание. <b>Mass Effect</b>: образ его диска. <b>State of Decay</b>: его папка с DLC и Title Update 6. Если ваше издание пока не поддерживается, лаунчер так и скажет.</p>
+
+<h3>DLC и обновления (Dragon Age)</h3>
+<p>Откройте вкладку <b>Импорт</b>, выберите Dragon Age и добавьте свои пакеты DLC (файлы с консоли, .zip с ними или второй диск Ultimate Edition). Warden\'s Keep, The Stone Prisoner, Return to Ostagar и наборы брони работают сразу. <b>Awakening</b> и поздним кампаниям нужен ещё <b>Title Update 7</b> для вашего издания: импортируйте его так же и сделайте <b>Обновить игру</b>.</p>
+
+<h3>После обновления лаунчера</h3>
+<p>Если лаунчер принёс новую версию игры, при <b>Играть</b> он предложит её обновить (на карточке тоже появится красная надпись). Обновление сохраняет файлы, сейвы и настройки. Его можно запустить и вручную: ⋮ → <b>Обновить игру</b>.</p>
+
+<h3>Настройки игры (⚙ на карточке)</h3>
+<p><b>Рендерер</b>: Native рисует игру напрямую через Vulkan и намного быстрее; Xenia (эмуляция) — запасной, если в Native что-то не так.<br>
+<b>Драйвер</b>: «Автоматически» берёт встроенный Turnip на Adreno 7xx/8xx и родной драйвер телефона на остальных. Другой можно установить из меню.<br>
+<b>Частота кадров</b>: 30 — холоднее и бережёт батарею, 60 — плавнее.<br>
+<b>Детализация текстур</b>: уменьшите, если игре не хватает памяти.</p>
+
+<h3>Управление и сейвы</h3>
+<p>Геймпад по Bluetooth или USB работает сразу, экранные кнопки при нём прячутся. <b>Управление</b> меняет раскладку экранных кнопок для каждой игры. <b>Экспорт</b> и <b>Импорт</b> сохраняют и переносят сейвы и раскладки.</p>
+
+<h3>Если что-то не так</h3>
+<p>• <b>Белый или чёрный экран</b>: попробуйте другой драйвер («Автоматически», встроенный Turnip, системный) или другой рендерер.<br>
+• <b>Сборка падает</b>: проверьте, хватает ли места, которое просила карточка, и нажмите «Повторить»: упавший шаг часто проходит со второго раза.<br>
+• <b>Вылеты или артефакты</b>: отправьте <b>Сообщить об ошибке</b> из меню, логи прикрепятся сами.</p>
+
+<h3>Предупреждения антивирусов</h3>
+<p>Некоторые антивирусы (и проверка загрузок в Chrome) ругаются на XDroid360: внутри есть компилятор, который собирает игру на телефоне. Это ложная тревога. Скачивайте приложение только с GitHub и сверяйте там отпечаток сертификата.</p>
+]]></string>
+    <!-- Меню читов Dragon Age (GameActivity.showCheats, из PR #12 от PittePat) -->
+    <string name="cheats_title">Читы</string>
+    <string name="cheats_close">Закрыть</string>
+    <string name="cheat_switch">%1$s: %2$s</string>
+    <string name="cheat_on">вкл.</string>
+    <string name="cheat_off">выкл.</string>
+    <string name="cheat_immortal">Бессмертная группа</string>
+    <string name="cheat_skills">Все проверки навыков успешны</string>
+    <string name="cheat_kill">Убить врагов рядом</string>
+    <string name="cheat_gold">Добавить золото</string>
+    <string name="cheat_xp">Добавить опыт</string>
+    <string name="cheat_strengthen">Усилить группу</string>
+    <string name="cheat_immortal_note">Группа по-прежнему получает урон, но никто в ней не может умереть.</string>
+    <string name="cheat_skills_note">Убеждение, запугивание и другие проверки навыков всегда успешны.</string>
+    <string name="cheat_kill_note">Убивает до 30 врагов, которых видит лидер группы, даже тех, кого сюжет оставляет в живых: некоторые бои могут закончиться не так, как задумано.</string>
+    <string name="cheat_gold_note">Добавляет золото в кошелёк группы.</string>
+    <string name="cheat_xp_note">Опыт всей группе, как его даёт игра.</string>
+    <string name="cheat_strengthen_note">Здоровье и мана 1000, сила и ловкость 50 для всех в группе. Навсегда.</string>
+    <string name="cheat_done_immortal_on">Группа не может умереть</string>
+    <string name="cheat_done_immortal_off">Группа снова смертна</string>
+    <string name="cheat_done_skills_on">Все проверки навыков успешны</string>
+    <string name="cheat_done_skills_off">Проверки навыков как в игре</string>
+    <string name="cheat_done_killed">Враги в поле зрения убиты</string>
+    <string name="cheat_done_gold">Добавлено золота: %1$s</string>
+    <string name="cheat_done_xp">Добавлено опыта: %1$s</string>
+    <string name="cheat_done_strengthened">Группа стала сильнее</string>
+</resources>

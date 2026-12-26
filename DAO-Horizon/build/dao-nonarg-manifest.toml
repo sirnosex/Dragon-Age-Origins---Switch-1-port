@@ -1,0 +1,10 @@
+[project]
+name = "dao"
+sdk_version = "0.10.0"
+game_root = "../local-input"
+
+[entrypoint]
+file_path = "../local-input/default.xex"
+out_directory_path = "generated/dao-nonarg"
+includes = ["dao-codegen-options.toml", "dao-overrides.toml", "dao-share-registers.toml", "dao-nonarg-overrides.toml"]
+

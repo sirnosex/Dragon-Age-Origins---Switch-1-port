@@ -1,0 +1,84 @@
+{
+ "name": "shader_BC24D52000F8C0A2.vert",
+ "stage": "vert",
+ "attributes": [
+  {
+   "index": 0,
+   "slot": 0,
+   "offset_words": 4,
+   "format": "FMT_8_8_8_8",
+   "stride_words": 9,
+   "signed": false,
+   "integer": false,
+   "exp_adjust": 0
+  },
+  {
+   "index": 1,
+   "slot": 0,
+   "offset_words": 5,
+   "format": "FMT_8_8_8_8",
+   "stride_words": 9,
+   "signed": false,
+   "integer": true,
+   "exp_adjust": 0
+  },
+  {
+   "index": 2,
+   "slot": 0,
+   "offset_words": 6,
+   "format": "FMT_8_8_8_8",
+   "stride_words": 9,
+   "signed": false,
+   "integer": false,
+   "exp_adjust": 0
+  },
+  {
+   "index": 3,
+   "slot": 0,
+   "offset_words": 7,
+   "format": "FMT_8_8_8_8",
+   "stride_words": 9,
+   "signed": false,
+   "integer": false,
+   "exp_adjust": 0
+  },
+  {
+   "index": 4,
+   "slot": 0,
+   "offset_words": 8,
+   "format": "FMT_16_16_FLOAT",
+   "stride_words": 9,
+   "signed": true,
+   "integer": true,
+   "exp_adjust": 0
+  },
+  {
+   "index": 5,
+   "slot": 1,
+   "offset_words": 0,
+   "format": "FMT_32_32_32_32_FLOAT",
+   "stride_words": 4,
+   "signed": true,
+   "integer": true,
+   "exp_adjust": 0
+  }
+ ],
+ "textures": {},
+ "interpolators": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "inputs": [],
+ "colors": [],
+ "has_jump": false,
+ "uses_bools": false,
+ "kill": false
+}

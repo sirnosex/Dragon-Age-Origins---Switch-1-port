@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest Type="AddIn">
+	<AddInsList>
+		<AddInItem UID="DAO_PRC_NRX_1" Name="PRC1 - Grey Warden Base" ExtendedModuleUID="Single Player" Priority="1" Enabled="1" State="2" Format="1" BioWare="1" LicenseMask="0x00000001">
+			<Title DefaultText="Warden's Keep">
+				<en-us>
+					<![CDATA[Warden's Keep]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[La forteresse des Gardes des ombres]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Fortezza dei Custodi]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Wächter-Festung]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Castillo de los guardas]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Twierdza Strażnika]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Крепость Стражей]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Warden's Keep]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Pevnost Strážců]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Kamarás erőd]]>
+				</hu-hu>
+			</Title>
+			<Description DefaultText="Two centuries ago, the Grey Wardens were expelled from Ferelden amidst a storm of blood and betrayal. Their fortress remains at remote Soldier's Peak, overgrown and reportedly haunted. Now comes a chance to unearth this lost chapter of Grey Warden history, to unravel the mystery behind its fall, and finally reclaim it for the order!  To begin the journey to Soldier's Peak: * Return to your party camp from the world map and seek out a merchant named Levi Dryden.  Includes: * A fun dungeon-delving adventure. * A set of ancient Grey Warden armor, complete with heraldry. * A chance to gain two of six mysterious new abilities. * A new base complete with merchants and a party chest to store your hard-earned loot.">
+				<en-us>
+					<![CDATA[Two centuries ago, the Grey Wardens were expelled from Ferelden amidst a storm of blood and betrayal. Their fortress remains at remote Soldier's Peak, overgrown and reportedly haunted. Now comes a chance to unearth this lost chapter of Grey Warden history, to unravel the mystery behind its fall, and finally reclaim it for the order!
+
+To begin the journey to Soldier's Peak:
+* Return to your party camp from the world map and seek out a merchant named Levi Dryden.
+
+Includes:
+* A fun dungeon-delving adventure.
+* A set of ancient Grey Warden armor, complete with heraldry.
+* A chance to gain two of six mysterious new abilities.
+* A new base complete with merchants and a party chest to store your hard-earned loot.]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Voilà deux siècles, les Gardes des ombres furent chassés de Férelden au cours d'événements entachés de sang et de trahison. Leur forteresse subsiste au lointain Pic du soldat, un bastion d'histoire à l'abandon et réputé hanté. Aujourd'hui, l'occasion est offerte de rouvrir ce chapitre oublié de l'histoire des Gardes des ombres, de percer les mystères qui ont jadis présidé à sa chute et d'enfin la revendiquer au nom de l'Ordre ! Pour commencer votre périple vers le Pic du soldat : Retournez à votre campement depuis la carte du monde et soyez à l'affût d'un marchand nommé Levi Dryden. Comprend : (1) Une palpitante exploration de donjon. (2) L'opportunité d'acquérir deux parmi six nouvelles mystérieuses capacités.]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Due secoli fa, i Custodi Grigi furono scacciati dal Ferelden in seguito a una burrascosa vicenda di sangue e tradimento. La loro fortezza restò nel remoto Picco del Soldato, coperta di vegetazione e, secondo alcune voci, infestata. Ecco la possibilità di narrare questo capitolo perduto della storia dei Custodi Grigi, di svelare il mistero dietro la loro caduta e di reclamarlo per l'ordine! Per iniziare il viaggio verso il Picco del Soldato: Torna all'accampamento del tuo gruppo dalla mappa del mondo e cerca un mercante di nome Levi Dryden. Comprende: (1) Una divertente avventura fatta di esplorazioni nei dungeon. (2) La possibilità di guadagnare due fra sei nuove, misteriose abilità.]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Die Grauen Wächter wurden vor zwei Jahrhunderten in einem Sturm aus Blut und Verrat aus Ferelden vertrieben. Zurück blieb ihre Festung auf dem abgelegenen Soldatengipfel, die inzwischen überwuchert und angeblich verflucht ist. Nun bietet sich die Möglichkeit, dieses verloren geglaubte Kapitel der Geschichte der Grauen Wächter zu ergründen, das Geheimnis ihres Sturzes zu lüften und die Festung endlich für den Orden zurückzufordern! So beginnst du deine Reise nach Soldatengipfel: Kehre von der Weltkarte zum Lager deiner Gruppe zurück und suche einen Händler namens Levi Dryden auf. Enthält: (1) Ein spannendes Abenteuer in den Tiefen der Festung. (2) Die Möglichkeit, zwei von sechs mysteriösen neuen Fähigkeiten zu erwerben. ]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Hace dos siglos, los guardas grises fueron expulsados de Ferelden en una tormenta de sangre y traición. Su fortaleza aún se eleva en el distante Pico del Soldado, cubierta por la maleza y, según se dice, encantada. Es el momento de recuperar este capítulo perdido de la historia de los guardas grises, de desentrañar el misterio de su caída... ¡y de reclamar la fortaleza para la orden! Para iniciar el viaje al Pico del Soldado: Regresa al campamento del grupo desde el mapa del mundo y busca a un mercader llamado Levi Dryden. Incluye: (1) Una aventura de mazmorras. (2) Una antigua armadura de guarda gris con heráldica. (3) La posibilidad de ganar dos de las seis misteriosas aptitudes nuevas.]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Dwa stulecia temu, Szara Straż została wygnana z Fereldenu, pośród rozlewu krwi i aktów zdrady. Na niedostępnym Szczycie Wojownika pozostała po niej zarośnięta i rzekomo nawiedzona forteca. Teraz pojawiła się w końcu szansa odkrycia zaginionego rozdziału historii Szarych Strażników, ujawnienia tajemnicy upadku fortecy oraz, przede wszystkim, jej odzyskania dla bractwa! Aby rozpocząć podróż na Szczyt Wojownika: Wróć z mapy świata do obozu drużyny i poszukaj kupca o imieniu Levi Dryden. Zawiera: (1) Wciągającą przygodę związaną z eksploracją podziemi. (2) Zestaw starożytnej zbroi Szarej Straży, łącznie z insygniami. (3) Szansę zdobycia dwóch z sześciu nowych, tajemniczych zdolności.]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Два века назад Серые Стражи были изгнаны из Ферелдена в результате кровавой бури и подлой измены. Их далекая крепость на Солдатском пике заросла бурьяном и стала прибежищем неупокоенных духов. Сейчас настал момент восстановить утерянную главу истории Серых Стражей, раскрыть тайну ее падения и вернуть ее ордену! Отправьтесь в путь на Солдатский пик: Вернитесь с карты мира в лагерь отряда и найдите купца по имени Леви Драйден. Состав: (1) Захватывающее приключение в подземельях. (2) Комплект древней брони Серых Стражей с геральдическими знаками. (3) Шанс получить две из шести новых секретных способностей. (4) Новая база с купцами и сундуком отряда для хранения кровью и потом добытых сокровищ.]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Two centuries ago, the Grey Wardens were expelled from Ferelden amidst a storm of blood and betrayal. Their fortress remains at remote Soldier's Peak, overgrown and reportedly haunted. Now comes a chance to unearth this lost chapter of Grey Warden history, to unravel the mystery behind its fall, and finally reclaim it for the order!
+
+To begin the journey to Soldier's Peak:
+* Return to your party camp from the world map and seek out a merchant named Levi Dryden.
+
+Includes:
+* A fun dungeon-delving adventure.
+* A set of ancient Grey Warden armor, complete with heraldry.
+* A chance to gain two of six mysterious new abilities.
+* A new base complete with merchants and a party chest to store your hard-earned loot.]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Před dvěma stoletími byli Šedí strážci za pomoci zrady a množství prolité krve vyhnáni z Fereldenu. Jejich pevnost se zachovala na odlehlém Vojenském vrcholku - je opuštěná, zarostlá a podle všeho v ní straší. Nyní se naskýtá šance odkrýt tuto ztracenou kapitolu dějin Šedých strážců, odhalit tajemství, které stálo za jejím dobytím, a v neposlední řadě také šance na to, aby byla tato pevnost znovu navrácena do rukou řádu!
+
+Chceš-li zahájit cestu k Vojenskému vrcholku:
+* Vrať se pomocí Mapy světa do tábora své skupiny a vyhledej obchodníka jménem Levi Dryden.
+
+Obsahuje:
+* Zábavné dobrodružství při pátrání v opuštěné pevnosti.
+* Sadu starodávné zbroje Šedých strážců, která obsahuje i vlastní znak.
+* Šanci na získání dvou ze šesti tajemných nových dovedností.
+* Novou základnu, v níž nechybí obchodníci a truhla výpravy, kde se dají uskladnit těžce vydobyté poklady.]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Kétszáz esztendővel ezelőtt a Szürke Kamarásokat száműzték Fereldenből - vérzivataros, árulásokkal terhes időszak volt ez. Erődjük mind a mai napig áll még a távoli Harcosbércnél igaz, meghódította a természet, ráadásul azt beszélik, kísértetek járják. Íme, most lehetőség kínálkozik arra, hogy megismerd a Szürke Kamarások történelmének ezen elfeledett fejezetét, hogy felfedd a bukás titkait, s hogy visszaszerezd az erődöt a rend számára!
+
+Ha útra szeretnél kelni a Harcosbérc felé:
+* Térj vissza a csapatod táborába a világtérképről és keresd meg a Levi Dryden nevű kereskedőt.
+
+Tartalma:
+* Egy hamisítatlan labirintus-kaland
+* Egy öltözetnyi ősi Szürke Kamarás páncél, teljes heraldikával.
+* Lehetőség arra, hogy hat új, titokzatos képességből szert tégy kettőre.
+* Egy új tábor kereskedőkkel, továbbá egy csapatláda, amiben a fáradságos munkával megszerzett vagyonod tárolhatod.]]>
+				</hu-hu>
+			</Description>
+			<Image>gwb_module</Image>
+			<Rating DefaultText="">
+				<en-us>
+					<![CDATA[]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[]]>
+				</it-it>
+				<de-de>
+					<![CDATA[]]>
+				</de-de>
+				<es-es>
+					<![CDATA[]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[]]>
+				</hu-hu>
+			</Rating>
+			<RatingDescription DefaultText="">
+				<en-us>
+					<![CDATA[]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[]]>
+				</it-it>
+				<de-de>
+					<![CDATA[]]>
+				</de-de>
+				<es-es>
+					<![CDATA[]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[]]>
+				</hu-hu>
+			</RatingDescription>
+			<URL DefaultText="http://go.bioware.com/dragonage/store/en-us/soldierspeak">
+				<en-us>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/soldierspeak]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[http://go.bioware.com/dragonage/store/fr-fr/soldierspeak]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[http://go.bioware.com/dragonage/store/it-it/soldierspeak]]>
+				</it-it>
+				<de-de>
+					<![CDATA[http://go.bioware.com/dragonage/store/de-de/soldierspeak]]>
+				</de-de>
+				<es-es>
+					<![CDATA[http://go.bioware.com/dragonage/store/es-es/soldierspeak]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[http://go.bioware.com/dragonage/store/pl-pl/soldierspeak]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[http://go.bioware.com/dragonage/store/ru-ru/soldierspeak]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/soldierspeak]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[http://go.bioware.com/dragonage/store/cs-cz/soldierspeak]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[http://go.bioware.com/dragonage/store/hu-hu/soldierspeak]]>
+				</hu-hu>
+			</URL>
+			<ReleaseDate>07/10/2009</ReleaseDate>
+			<Version>1.0.9885</Version>
+			<GameVersion>9885</GameVersion>
+			<Type>1</Type>
+			<Publisher DefaultText="Electronic Arts">
+				<en-us>
+					<![CDATA[Electronic Arts]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Electronic Arts]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Electronic Arts]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Electronic Arts]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Electronic Arts]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Electronic Arts]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Electronic Arts]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Electronic Arts]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Electronic Arts]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Electronic Arts]]>
+				</hu-hu>
+			</Publisher>
+			<PrereqList/>
+			<FileList>
+				<Folder src="packages/" Type="package"/>
+				<Folder src="addins/" Type="addin"/>
+			</FileList>
+		</AddInItem>
+	</AddInsList>
+</Manifest>

@@ -1,0 +1,39 @@
+{
+ "name": "shader_E738064AD0EF1F23.frag",
+ "stage": "frag",
+ "attributes": [],
+ "textures": {
+  "0": "2D",
+  "1": "2D",
+  "2": "2D",
+  "3": "2D",
+  "4": "2D",
+  "5": "2D",
+  "8": "3D",
+  "9": "2D",
+  "10": "2D",
+  "11": "2D",
+  "12": "2D",
+  "13": "2D",
+  "14": "2D",
+  "15": "2D"
+ },
+ "interpolators": [],
+ "inputs": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  7,
+  8,
+  9
+ ],
+ "colors": [
+  0
+ ],
+ "has_jump": true,
+ "uses_bools": true,
+ "kill": false
+}

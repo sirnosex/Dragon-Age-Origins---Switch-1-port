@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest Type="AddIn">
+	<AddInsList>
+		<AddInItem UID="DAO_PRC_PROMO_LNP" Name="PROMO_LionsPaw" ExtendedModuleUID="Single Player" Priority="1" Enabled="1" State="2" Format="1" BioWare="1" LicenseMask="0x00000040">
+			<Title DefaultText="The Lion's Paw">
+				<en-us>
+					<![CDATA[The Lion's Paw]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[La patte du lion]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Zampa di leone]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Die Löwenpranke]]>
+				</de-de>
+				<es-es>
+					<![CDATA[La pata del león]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Łapa Lwa]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Львиная Лапа]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[The Lion's Paw]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Lví tlapa]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Az Oroszlánláb]]>
+				</hu-hu>
+			</Title>
+			<Description DefaultText="Lady Rosamund, an infamous outlaw of the Korcari Wilds, wore these regal boots. Through clever ambushes and surprising tactics, she spent decades preying on merchants and eluding the king's guards until one day she simply disappeared. Some still brave the Wilds in search of her hidden hoard of treasure.">
+				<en-us>
+					<![CDATA[Lady Rosamund, an infamous outlaw of the Korcari Wilds, wore these regal boots. Through clever ambushes and surprising tactics, she spent decades preying on merchants and eluding the king's guards until one day she simply disappeared. Some still brave the Wilds in search of her hidden hoard of treasure.]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Ces bottes royales appartenaient jadis à dame Rosamund, hors-la-loi notoire dans les terres sauvages de Korcari qui passa des décennies à dévaliser les marchands et à se jouer des gardes, jusqu'au jour où elle disparut brusquement. Certains bravent toujours les terres sauvages dans l'espoir de trouver son trésor secret.]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Lady Rosamund, una malfamata fuorilegge delle Selve Korcari, indossava questi stivali regali. Grazie ad astute imboscate e attacchi a sorpresa, trascorse decenni a depredare i mercanti e a eludere le guardie del re, finché, un giorno, sparì nel nulla. Qualcuno osa ancora sfidare le Selve in cerca del suo tesoro nascosto.]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Diese majestätischen Stiefel wurden von Lady Rosamund, einer berüchtigten Banditin der Korcari-Wildnis, getragen. Es ist ihr über Jahrzehnte hinweg gelungen, durch raffinierte Hinterhalte und überraschende Strategien Händler auszurauben und den königlichen Wachen zu entkommen, bis sie schließlich einfach verschwand. Noch immer wagen sich Abenteurer in die Wildnis, um nach ihren gewaltigen Schätzen zu suchen.]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Rosamund, una infame forajido de la espesura de Korcari, llevaba estas regias botas. Pasó décadas acosando a mercaderes y evitando a los guardias reales gracias a sus astutas emboscadas y a sus sorprendentes tácticas, hasta que un día desapareció. Algunos todavía se aventuran en la espesura en busca de su tesoro escondido.]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Te królewskie buty nosiła lady Rosamunda, wyjęta spod prawa i otoczona złą sławą mieszkanka Głuszy Korcari. Przez całe dziesięciolecia organizowała sprytne zasadzki na kupców i unikała żołnierzy króla, by pewnego dnia po prostu zniknąć bez śladu. Są tacy, którzy nadal przeczesują Głuszę w poszukiwaniu jej ukrytego skarbu.]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Эти поистине королевские сапоги носила леди Розамунда, нечестивая разбойница из Диких земель Коркари. Устраивая хитроумные засады и пользуясь тактическими уловками, она много лет охотилась на купцов и ускользала от королевской стражи, пока однажды попросту не исчезла. И по сей день кое-кто рыщет в Диких землях, надеясь отыскать спрятанные ею сокровища.]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Lady Rosamund, an infamous outlaw of the Korcari Wilds, wore these regal boots. Through clever ambushes and surprising tactics, she spent decades preying on merchants and eluding the king's guards until one day she simply disappeared. Some still brave the Wilds in search of her hidden hoard of treasure.]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Tyto nádherné boty patřily lady Rosamundě, nechvalně známé desperátce z Korcarijské pustiny. Díky chytrým přepadům a překvapivé taktice strávila desetiletí okrádáním obchodníků, přičemž se jí neustále dařilo unikat královským strážím. Nakonec jednoho dne prostě zmizela. Dodnes se najdou tací, kteří se do Pustiny vydávají v naději, že se jim podaří nalézt její nashromážděné poklady.]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[E fejedelmi lábbelit egykor Rosamund úrhölgy, a Korcari vadon hírhedett haramiája viselte. Évtizedeken át keserítette a kalmárok életét merész rajtaütéseivel és kiszámíthatatlan taktikájával. Sikerrel kerülte el a királyi fegyvereseket, egy napon azonban nyoma veszett. Vadonban elrejtett kincseit némelyek mindmáig keresik.]]>
+				</hu-hu>
+			</Description>
+			<Image>lionspaw_module</Image>
+			<Rating DefaultText="">
+				<en-us>
+					<![CDATA[]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[]]>
+				</it-it>
+				<de-de>
+					<![CDATA[]]>
+				</de-de>
+				<es-es>
+					<![CDATA[]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[]]>
+				</hu-hu>
+			</Rating>
+			<RatingDescription DefaultText="">
+				<en-us>
+					<![CDATA[]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[]]>
+				</it-it>
+				<de-de>
+					<![CDATA[]]>
+				</de-de>
+				<es-es>
+					<![CDATA[]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[]]>
+				</hu-hu>
+			</RatingDescription>
+			<URL DefaultText="http://go.bioware.com/dragonage/store/en-us/lionspaw">
+				<en-us>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/lionspaw]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/lionspaw]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/lionspaw]]>
+				</it-it>
+				<de-de>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/lionspaw]]>
+				</de-de>
+				<es-es>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/lionspaw]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/lionspaw]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/lionspaw]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/lionspaw]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA['http://go.bioware.com/dragonage/store/en-us/lionspaw]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[http://go.bioware.com/dragonage/store/hu-hu/lionspaw]]>
+				</hu-hu>
+			</URL>
+			<ReleaseDate>07/10/2009</ReleaseDate>
+			<Version>1.0.9885</Version>
+			<GameVersion>9885</GameVersion>
+			<Type>1</Type>
+			<Publisher DefaultText="Electronic Arts">
+				<en-us>
+					<![CDATA[Electronic Arts]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Electronic Arts]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Electronic Arts]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Electronic Arts]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Electronic Arts]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Electronic Arts]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Electronic Arts]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Electronic Arts]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Electronic Arts]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Electronic Arts]]>
+				</hu-hu>
+			</Publisher>
+			<PrereqList/>
+			<FileList>
+				<Folder src="packages/" Type="package"/>
+				<Folder src="addins/" Type="addin"/>
+			</FileList>
+		</AddInItem>
+	</AddInsList>
+</Manifest>

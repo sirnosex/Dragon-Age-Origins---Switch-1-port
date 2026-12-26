@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest Type="AddIn">
+	<AddInsList>
+		<AddInItem UID="DAO_PRC_DRK" Name="DAO_PRC_DRK" ExtendedModuleUID="DAO_PRC_DRK" Priority="500" Enabled="1" State="2" Format="1" BioWare="1" LicenseMask="0x00000000">		<Title DefaultText="The Darkspawn Chronicles">			<en-us>				<![CDATA[The Darkspawn Chronicles]]>				</en-us>
+				<fr-fr>
+					<![CDATA[Les Chroniques des engeances]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Cronache della Prole Oscura]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Die Chroniken der Dunklen Brut]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Crónicas de los engendros]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Kroniki Mrocznych Pomiotów]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Хроники порождений тьмы]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[The Darkspawn Chronicles]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Kroniky zplozenců]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Éjfattyú krónikák]]>
+				</hu-hu>
+			</Title>
+			<Description DefaultText="Play as the darkspawn! The city of Denerim, jewel of Ferelden, girds itself for war. As a hurlock vanguard, you alone hold the power to make thralls of your fellow darkspawn and drive them into the heat of battle. Heed the archdemon's call--Denerim must burn!  Includes: * A standalone adventure in which you command genlocks, hurlocks, shrieks, and even the mighty ogres. * A look at an alternate history: what if your character had died in the Joining ceremony, and the Grey Wardens marched under Alistair's command instead?  To begin this dark new tale: * From the main menu, select New Game, then select The Darkspawn Chronicles.">
+				<en-us>
+					<![CDATA[Play as the darkspawn! The city of Denerim, jewel of Ferelden, girds itself for war. As a hurlock vanguard, you alone hold the power to make thralls of your fellow darkspawn and drive them into the heat of battle. Heed the archdemon's call--Denerim must burn!
+
+Includes:
+* A standalone adventure in which you command genlocks, hurlocks, shrieks, and even the mighty ogres.
+* A look at an alternate history: what if your character had died in the Joining ceremony, and the Grey Wardens marched under Alistair's command instead?
+
+To begin this dark new tale:
+* From the main menu, select New Game, then select The Darkspawn Chronicles.]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[La cité de Dénérim, joyau de Férelden, se prépare à la guerre. Vous incarnez un porte-étendard hurlock qui est le seul à détenir le pouvoir d'asservir des engeances et de les mener au coeur de la bataille. Respectez le voeu de l'archidémon et mettez Dénérim à feu et à sang ! Contient :* Une aventure en solitaire où vous commandez des genlocks, des hurlocks, des hurleurs et même de puissants ogres.* Un aperçu d'une histoire alternative : que se serait-il passé si votre personnage était mort lors de la cérémonie de l'Union et si les Gardes des ombres avaient été sous la coupe d'Alistair ? Pour découvrir cette sombre histoire inédite :* dans le menu principal, sélectionner Nouvelle partie, puis Les Chroniques des engeances.]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[La città di Denerim, gioiello del Ferelden, si prepara alla guerra. Nei panni di un'avanguardia hurlock, avrai il potere di reclutare diversi prole oscura tra i tuoi servitori e di guidarli nel cuore della battaglia. Rispondi al richiamo dell'arcidemone: Denerim deve bruciare!
+
+Include:
+* Un'avventura indipendente, nella quale comanderai genlock, hurlock, shriek e persino possenti ogre.
+* Una storia alternativa: cosa sarebbe successo se il tuo personaggio fosse morto durante il rituale dell'Unione, e i Custodi Grigi avessero marciato sotto il comando di Alistair?
+
+Per iniziare questa nuova avventura oscura:
+* Dal menu principale, seleziona Nuova partita, e poi Cronache della Prole Oscura.]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Die Stadt Denerim, das Juwel Fereldens, rüstet sich für den Krieg. Als Hurlock-Vorhut hast allein du die Macht, andere der Dunklen Brut zu deinen Knechten zu machen und sie in die Schlacht zu führen. Folge dem Ruf des Erzdämons - Denerim muss brennen!
+
+Umfasst:
+* Ein eigenständiges Abenteuer, bei dem du Genlocks, Hurlocks, Kreischer und sogar die mächtigen Oger befehligst.
+* Einen Ausblick auf einen alternativen Verlauf der Geschichte: Was wäre geschehen, wenn dein Charakter das Beitrittsritual nicht überlebt hätte und die Grauen Wächter stattdessen unter Alistairs Führung gekämpft hätten?
+
+So beginnst du diese düstere neue Geschichte:
+* Wähle im Hauptmenü die Option "Neues Spiel" und dann "Die Chroniken der Dunklen Brut".]]>
+				</de-de>
+				<es-es>
+					<![CDATA[La ciudad de Denerim, la joya de Ferelden, se prepara para la guerra. Como vanguardia hurlock que eres, solo tú tienes el poder de convertir en siervos a tus compañeros engendros y conducirlos al fragor de la batalla. Escucha la llamada del archidemonio: ¡Denerim debe arder por los cuatro costados!
+
+Incluye:
+* Una aventura independiente en la que puedes dar órdenes a genlocks, hurlocks, chillidos e incluso a los poderosos ogros.
+* Una mirada a la historia alternativa: ¿qué habría pasado si tu personaje hubiera muerto durante la Iniciación y los guardas grises hubieran seguido a Alistair en vez de a ti?
+
+Para empezar esta nueva historia tenebrosa:
+* En el menú principal, selecciona Nueva partida y a continuación Crónicas de los engendros.]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Denerim, klejnot Fereldenu, szykuje się do wojny. Jako przodownik ze straży przedniej hurloków, masz możliwość uczynienia sług z innych mrocznych pomiotów i skierować ich w samo serce walki. Wysłuchaj wołania arcydemona--Denerim musi spłonąć!
+
+
+
+Zawiera:
+
+* Samodzielną przygodę, w której dowodzisz genlokami, hurlokami, wrzeszczotami, a nawet potężnymi ogrami.
+
+* Spojrzenie na historię alternatywną: co by się stało, gdyby Twoja postać zginęła podczas ceremonii Dołączenia, a dowódcą Szarej Straży został Alistair?
+
+
+
+Aby rozpocząć tę nową, mroczną opowieść:
+
+* Z głównego menu wybierz Nową grę, a następnie zaznacz Kroniki Mrocznych Pomiotów.]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Город Денерим, жемчужина Ферелдена, готовится к войне. Будучи авангардом гарлоков, вы обладаете уникальной властью порабощать других порождений тьмы и отправлять их в гущу битвы. Следуйте зову архидемона: Денерим должен сгореть дотла!
+
+Включает:
+* Отдельное приключение, в котором вы можете командовать генлоками, гарлоками, крикунами и даже грозными ограми.
+* Альтернативная история: что было бы, если бы ваш персонаж умер при Посвящении и Серыми Стражами командовал бы Алистер?
+
+Чтобы начать игру за темную сторону
+* Выберите в главном меню "Новая игра", а затем выберите пункт Хроники порождений тьмы.]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Play as the darkspawn! The city of Denerim, jewel of Ferelden, girds itself for war. As a hurlock vanguard, you alone hold the power to make thralls of your fellow darkspawn and drive them into the heat of battle. Heed the archdemon's call--Denerim must burn!
+
+Includes:
+* A standalone adventure in which you command genlocks, hurlocks, shrieks, and even the mighty ogres.
+* A look at an alternate history: what if your character had died in the Joining ceremony, and the Grey Wardens marched under Alistair's command instead?
+
+To begin this dark new tale:
+* From the main menu, select New Game, then select The Darkspawn Chronicles.]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Město Denerim, perla Fereldenu, se připravuje na válku. Ty, vířivec průzkumník, máš jako jediný moc učinit s ostatních zplozenců své otroky a vést je do bitevní vřavy. Poslechni výzvu arcidémona – Denerim musí lehnout popelem! 
+
+Obsahuje:
+* Samostatnou dobrodružnou hru, ve které povedeš svíječe, vířivce, křiklouny a všemocné zlobry. 
+* Pohled do alternativní historie: Co by se stalo, kdyby tvá postava zahynula při obřadu Přijímání a Šedé strážce by místo tebe vedl Alistair? 
+
+Chceš-li zahájit tento nový temný příběh:
+* Vyber v hlavní nabídce možnost Ostatní kampaně a následně Kroniky zplozenců]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Denerim városa, a fereldeni korona ékköve, csatára készül. Csorlák élharcosként csak te vagy képes magad köré gyűjteni éjfattyú társaidat, hogy harcba vezesd őket. Halld a vezérdémon parancsát: Denerimnek égnie kell!
+
+Tartalom:
+* Önálló küldetés, melyben csorlákokat, csesznyéket, süvöltőket és nagyerejű ogarakat irányíthatsz.
+* Pillantás egy sosemvolt jelenbe: mi lett volna, ha karaktered nem éli túl a Csatlakozást, és a szürke kamarások Alistair parancsnoksága alatt küzdenek?
+
+Az új, sötét fejezet eléréséhez:
+* Válaszd a főmenüben az Új játék, majd az Éjfattyú krónikák opciót.]]>
+				</hu-hu>
+			</Description>
+			<Image>drkspwn_chron_module</Image>
+			<Rating DefaultText="M for Mature">
+				<en-us>
+					<![CDATA[M for Mature]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[M pour public mature]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[M come Maturo]]>
+				</it-it>
+				<de-de>
+					<![CDATA[M for Mature]]>
+				</de-de>
+				<es-es>
+					<![CDATA[M (adultos)]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[PEGI 18+]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA["В" значит Взрослый]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[M for Mature]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[M for Mature]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[M (felnőtteknek)]]>
+				</hu-hu>
+			</Rating>
+			<RatingDescription DefaultText="(For Mature Audiences)">
+				<en-us>
+					<![CDATA[(For Mature Audiences)]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[(Pour joueurs matures)]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[(Per un pubblico maturo)]]>
+				</it-it>
+				<de-de>
+					<![CDATA[(For Mature Audiences)]]>
+				</de-de>
+				<es-es>
+					<![CDATA[(Para público adulto)]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[(Dla dorosłych odbiorców)]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[(Для взрослой аудитории)]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[(For Mature Audiences)]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[(Pro dospělé uživatele)]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[(csak felnőtteknek)]]>
+				</hu-hu>
+			</RatingDescription>
+			<URL DefaultText="http://go.bioware.com/dragonage/store/en-us/darkspawn">
+				<en-us>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/darkspawn]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/darkspawn]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[http://go.bioware.com/dragonage/store/it-it/darkspawn]]>
+				</it-it>
+				<de-de>
+					<![CDATA[http://go.bioware.com/dragonage/store/de-de/darkspawn]]>
+				</de-de>
+				<es-es>
+					<![CDATA[http://go.bioware.com/dragonage/store/es-es/darkspawn]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[http://go.bioware.com/dragonage/store/pl-pl/darkspawn]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-ru/darkspawn]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/darkspawn]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[http://go.bioware.com/dragonage/store/cs-cz/darkspawn]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[http://go.bioware.com/dragonage/store/hu-hu/darkspawn]]>
+				</hu-hu>
+			</URL>
+			<ReleaseDate>28/04/2010</ReleaseDate>
+			<Version>V1.0.11885</Version>
+			<GameVersion>11885</GameVersion>
+			<Type>2</Type>
+			<Publisher DefaultText="Electronic Arts">
+				<en-us>
+					<![CDATA[Electronic Arts]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Electronic Arts]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Electronic Arts]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Electronic Arts]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Electronic Arts]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Electronic Arts]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Electronic Arts]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Electronic Arts]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Electronic Arts]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Electronic Arts]]>
+				</hu-hu>
+			</Publisher>
+			<PrereqList/>
+			<FileList>
+				<Folder src="packages/" Type="package"/>
+				<Folder src="addins/" Type="addin"/>
+			</FileList>
+		</AddInItem>
+	</AddInsList>
+</Manifest>

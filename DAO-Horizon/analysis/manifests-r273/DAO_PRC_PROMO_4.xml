@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest Type="AddIn">
+	<AddInsList>
+		<AddInItem UID="DAO_PRC_PROMO_4" Name="PROMO_Band_Fire" ExtendedModuleUID="Single Player" Priority="1" Enabled="1" State="2" Format="1" BioWare="1" LicenseMask="0x00000008">
+			<Title DefaultText="Band of Fire">
+				<en-us>
+					<![CDATA[Band of Fire]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Anneau de feu]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Anello del fuoco]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Feuerring]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Sortija de fuego]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Ognista Obrączka]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Кольцо огня]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Band of Fire]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Prstýnek ohně]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Tűzpánt]]>
+				</hu-hu>
+			</Title>
+			<Description DefaultText="The magical fire used to forge these rings requires great care, but unfortunate incidents of singed eyebrows and burnt hair still result. There is some speculation that this is why the Formari often shave their heads.">
+				<en-us>
+					<![CDATA[The magical fire used to forge these rings requires great care, but unfortunate incidents of singed eyebrows and burnt hair still result. There is some speculation that this is why the Formari often shave their heads.]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[L'âtre magique qui intervient dans la fabrication de ces anneaux nécessite un soin de tous les instants ; même ainsi, on risque fort de se roussir les cheveux ou les sourcils. D'aucuns prétendent d'ailleurs que c'est la raison pour laquelle les Formori ont coutume de se raser le crâne.]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Il fuoco magico usato per forgiare questi anelli richiede grande cautela, ma, ciononostante, si verificano comunque sfortunati incidenti che portano a sopracciglia e capelli bruciati. Si dice che sia per questo che i Formari si radono la testa.]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Obwohl das magische Feuer, in dem diese Ringe geschmiedet werden, äußerste Sorgfalt verlangt, sind versengte Augenbrauen und Haare keine Seltenheit. Es wird spekuliert, dass sich die Formari aus diesem Grund häufig die Schädel kahl scheren.]]>
+				</de-de>
+				<es-es>
+					<![CDATA[El fuego mágico empleado para forjar estas sortijas requiere mucha atención, pero a pesar de ello se producen casos de pelo quemado y cejas chamuscadas. Se cree que éste podría ser el motivo por el cual los formari suelen afeitarse la cabeza.]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[W pobliżu magicznego ognia, którego użyto do wykucia tych pierścieni, zachować należy szczególną ostrożność. Mimo to zdarzają się przypadki opalonych brwi i włosów. Przypuszcza się, że to właśnie dlatego wielu Formari goli głowy na łyso.]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[С магическим огнем, в котором выковывают эти кольца, следует обращаться крайне осторожно, и все равно то и дело кто-нибудь подпалит себе брови или сожжет волосы. Быть может, именно поэтому формари так часто бреют головы.]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[The magical fire used to forge these rings requires great care, but unfortunate incidents of singed eyebrows and burnt hair still result. There is some speculation that this is why the Formari often shave their heads.]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Kouzelný oheň, který byl použit při kování tohoto prstenu, vyžaduje velkou péči, bohužel i přesto dojde ke spálení obočí a vlasů. Jsou zde spekulace, že z tohoto důvodu si Formejci často holí své hlavy.]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Nagy óvatossággal szabad csak közeledni ahhoz a varázstűzhöz, amelynek hőjében ezeket a gyűrűket kovácsolták, mivel könnyen leégetheti az óvatlan a szemöldökét. Egyesek szerint ezért borotválják a fejüket az elmélyültek.]]>
+				</hu-hu>
+			</Description>
+			<Image>bandfire_module</Image>
+			<Rating DefaultText="">
+				<en-us>
+					<![CDATA[]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[]]>
+				</it-it>
+				<de-de>
+					<![CDATA[]]>
+				</de-de>
+				<es-es>
+					<![CDATA[]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[]]>
+				</hu-hu>
+			</Rating>
+			<RatingDescription DefaultText="">
+				<en-us>
+					<![CDATA[]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[]]>
+				</it-it>
+				<de-de>
+					<![CDATA[]]>
+				</de-de>
+				<es-es>
+					<![CDATA[]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[]]>
+				</hu-hu>
+			</RatingDescription>
+			<URL DefaultText="http://go.bioware.com/dragonage/store/en-us/bandoffire">
+				<en-us>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/bandoffire]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[http://go.bioware.com/dragonage/store/fr-fr/bandoffire (site en anglais)]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[http://go.bioware.com/dragonage/store/it-it/bandoffire]]>
+				</it-it>
+				<de-de>
+					<![CDATA[http://go.bioware.com/dragonage/store/de-de/bandoffire]]>
+				</de-de>
+				<es-es>
+					<![CDATA[http://go.bioware.com/dragonage/store/es-es/bandoffire]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[http://go.bioware.com/dragonage/store/pl-pl/bandoffire]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[http://go.bioware.com/dragonage/store/ru-ru/bandoffire]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/bandoffire]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[http://go.bioware.com/dragonage/store/cs-cz/bandoffire]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[http://go.bioware.com/dragonage/store/hu-hu/bandoffire]]>
+				</hu-hu>
+			</URL>
+			<ReleaseDate>07/10/2009</ReleaseDate>
+			<Version>1.0.9885</Version>
+			<GameVersion>9885</GameVersion>
+			<Type>1</Type>
+			<Publisher DefaultText="Electronic Arts">
+				<en-us>
+					<![CDATA[Electronic Arts]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Electronic Arts]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Electronic Arts]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Electronic Arts]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Electronic Arts]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Electronic Arts]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Electronic Arts]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Electronic Arts]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Electronic Arts]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Electronic Arts]]>
+				</hu-hu>
+			</Publisher>
+			<PrereqList/>
+			<FileList>
+				<Folder src="packages/" Type="package"/>
+				<Folder src="addins/" Type="addin"/>
+			</FileList>
+		</AddInItem>
+	</AddInsList>
+</Manifest>

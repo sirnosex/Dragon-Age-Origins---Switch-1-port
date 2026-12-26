@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest Type="AddIn">
+	<AddInsList>
+		<AddInItem UID="DAO_PRC_CP_3" Name="PRC_CP3_Gift" ExtendedModuleUID="Single Player" Priority="300" Enabled="1" State="2" Format="1" BioWare="1" LicenseMask="0x00000001">
+			<Title DefaultText="Feastday Gifts">
+				<en-us>
+					<![CDATA[Feastday Gifts]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Présents de Satinalia]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Regali della festa]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Festtags-Geschenke]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Regalos festivos]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Świąteczne podarunki]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Праздничные подарки]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Feastday Gifts]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Sváteční dárky]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Lakoma-napi ajándékok]]>
+				</hu-hu>
+			</Title>
+			<Description DefaultText="Throughout Thedas, the great holiday of Satinalia is marked by sumptuous feasts, wild celebration, and naming the town fool as ruler for a day. Amid the feasting, it is customary for friends, lovers, and traveling companions to exchange gifts.  To access this content, you will need to be able to visit the merchant Bodahn in the party camp.  Includes: • Ten unique feastday gifts that your party members are sure to love. Each gift is specific to one potential companion. • Two types of lousy gifts to let your companions know you weren't completely serious. • A chance to explore the approval system in Dragon Age: Origins at greater depth by making your companions adore you.  To find the gifts: • Bodahn stocks the gifts in his store at the party camp year-round.">
+				<en-us>
+					<![CDATA[Throughout Thedas, the great holiday of Satinalia is marked by sumptuous feasts, wild celebration, and naming the town fool as ruler for a day. Amid the feasting, it is customary for friends, lovers, and traveling companions to exchange gifts.  To access this content, you will need to be able to visit the merchant Bodahn in the party camp.
+
+Includes:
+•	Ten unique feastday gifts that your party members are sure to love. Each gift is specific to one potential companion.
+•	Two types of lousy gifts to let your companions know you weren't completely serious.
+•	A chance to explore the approval system in Dragon Age: Origins at greater depth by making your companions adore you.
+
+To find the gifts:
+•	Bodahn stocks the gifts in his store at the party camp year-round.]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[REMARQUE : POUR ACHETER MOINS CHER DES PRESENTS ET DES FARCES DE SATINALIA, ACHETEZ LE PACK INTEGRAL DE SATINALIA !
+
+Partout dans Thédas, la fête de Satinalia donne lieu à une grande liesse populaire. Durant les festivités, il est d'usage d'échanger des présents entre amis et amoureux.
+
+Pour accéder à ce contenu, il faudra que vous rendiez visite au marchand Bodahn au campement du groupe.
+
+Comprend :
+* Dix présents de Satinalia uniques que vos compagnons adoreront. Chaque cadeau est destiné à un compagnon en particulier.
+* Deux types de cadeaux grotesques à offrir à vos compagnons pour contrepeser vos largesses.
+* L'opportunité d'explorer plus avant le système d'approbation de Dragon Age: Origins en comblant de satisfaction tous vos compagnons.
+
+Pour trouver ces présents :
+* Bodahn propose ces articles toute l'année au campement du groupe.]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[NOTA: PER ACQUISTARE A UN PREZZO SCONTATO I DONI E GLI SCHERZI DEL GIORNO DI FESTA, ACQUISTA IL PACCHETTO COMPLETO DEL GIORNO DI FESTA!
+
+In tutto il Thedas, la grande festività di Satinalia è caratterizzata da sontuosi banchetti e sfrenati festeggiamenti. In questa occasione, è tradizione che gli amici e gli amanti si scambino dei regali.
+
+Per accedere a questo contenuto, dovrai poter visitare il mercante Bodahn nell'accampamento del gruppo.
+
+Comprende:
+* Dieci doni per il giorno di festa che sicuramente faranno la gioia dei membri del tuo gruppo. Ogni dono è specifico per un potenziale compagno.
+* Due tipi di doni disgustosi, se vorrai fare uno scherzo ai tuoi compagni.
+* Possibilità di esplorare il sistema di approvazione di Dragon Age: Origins in modo più approfondito, per far sì che i tuoi compagni ti adorino.
+
+Come trovare i doni:
+* Bodahn vende i doni nel suo negozio nell'accampamento del gruppo durante tutto l'anno.]]>
+				</it-it>
+				<de-de>
+					<![CDATA[HINWEIS: DU KANNST DIE FESTTAGS-GESCHENKE AUCH GEMEINSAM MIT DEN FESTTAGS-STREICHEN IM GÜNSTIGEREN FESTTAGS-GESAMTPAKET KAUFEN!
+
+In ganz Thedas wird der bedeutende Feiertag Satinalia mit prächtigen Festen und wilden Feiern begangen. Im Rahmen der Feierlichkeiten ist es üblich, dass sich Freunde und Verliebte gegenseitig beschenken.
+
+Um auf diese Inhalte zugreifen zu können, musst du in der Lage sein, den Händler Bodahn im Lager der Gruppe aufzusuchen.
+
+Umfasst:
+* Zehn einzigartige Festtags-Geschenke, die deine Gruppenmitglieder lieben werden. Jedes Geschenk ist speziell für einen deiner möglichen Gefährten gedacht.
+* Zwei Arten von grässlichen Geschenken, die deinen Gefährten klarmachen, dass du es nicht wirklich ernst gemeint hast.
+* Eine Möglichkeit, das Vertrauenssystem von Dragon Age: Origins umfassender zu erleben, indem du deine Gefährten dazu bringst, dich zu bewundern.
+
+So findest du die Geschenke:
+* Bodahn bietet die Geschenke ganzjährig im Lager der Gruppe an.]]>
+				</de-de>
+				<es-es>
+					<![CDATA[NOTA: PARA ADQUIRIR LOS REGALOS Y BROMAS FESTIVAS CON UN DESCUENTO, COMPRA EL PAQUETE COMBINADO FESTIVO.
+
+En todo Thedas, la gran festividad de Satinalia se vive con suntuosas fiestas y grandes celebraciones. Entre los festejos, es costumbre que amigos y enamorados se intercambien regalos.
+
+Para acceder a este contenido, tendrás que poder visitar al comerciante Bodahn en el campamento del grupo.
+
+Incluye:
+* Diez regalos festivos exclusivos que los miembros de tu grupo adorarán. Cada regalo corresponde a un posible compañero en concreto.
+* Dos tipos de regalos pésimos para que tus compañeros sepan que no te lo has tomado en serio.
+* La oportunidad de hacer que tus compañeros te adoren para explorar el sistema de aprobación de Dragon Age: Origins con mayor profundidad.
+
+Para encontrar los regalos:
+* Bodahn guarda los regalos en su tienda del campamento del grupo durante todo el año.]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[UWAGA: ABY ZDOBYĆ ZARÓWNO ŚWIĄTECZNE PODARUNKI JAK I PSIKUSY PO NIŻSZEJ CENIE, KUP PODWÓJNĄ ŚWIĄTECZNĄ PACZKĘ!
+
+
+
+W całym Thedas święta Satinaliów obchodzone są niezwykle hucznie. Organizuje się wystawne uczty i szalone przyjęcia. Oprócz tych uroczystości przyjął się także zwyczaj wręczania sobie wzajemnie podarunków.
+
+
+
+Aby skorzystać z tej zawartości, musisz mieć możliwość odwiedzenia kupca Bodahna w obozie drużyny.
+
+
+
+Zawiera:
+
+* Dziesięć unikalnych świątecznych podarunków, które z całą pewnością zachwycą członków twojej drużyny. Każdy prezent przeznaczony jest dla określonej osoby.
+
+* Dwa rodzaje żartobliwych podarunków, aby pokazać towarzyszom, że nie podchodzisz do tego całkiem serio.
+
+* Możliwość dokładniejszego zgłębienia systemu aprobaty w grze, przez sprawienie, że twoi towarzysze zaczną cię ubóstwiać.
+
+
+
+Aby zdobyć podarunki:
+
+* Podarunki przez okrągły rok są dostępne w sklepie Bodahna.]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[ПРИМЕЧАНИЕ. ЧТОБЫ КУПИТЬ СО СКИДКОЙ ОДНОВРЕМЕННО И ПОДАРКИ, И ПРЕДМЕТЫ ДЛЯ РОЗЫГРЫШЕЙ, ВЫБИРАЙТЕ ВМЕСТО ЭТОГО ТОВАРА ПРАЗДНИЧНЫЙ КОМБОКОМПЛЕКТ!
+
+В честь великого праздника Сатиналья по всему Тедасу проводятся карнавалы и пышные торжества. Во время праздника друзья и влюбленные обычно обмениваются подарками.
+
+Чтобы получить доступ к этому контенту, необходимо иметь возможность навестить купца Бодана в лагере отряда.
+
+В комплект входят:
+* Десять уникальных праздничных подарков, которые наверняка понравятся вашим спутникам. Каждый подарок рассчитан на одного из возможных спутников.
+* Два вида дурацких подарков, чтобы охладить возникшие теплые чувства спутников.
+* Возможность досконально исследовать систему симпатий в игре Dragon Age: Начало, заставив спутников обожать вас.
+
+Как найти подарки:
+* В любое время года подарки есть в лавке Бодана в лагере отряда.
+]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Throughout Thedas, the great holiday of Satinalia is marked by sumptuous feasts, wild celebration, and naming the town fool as ruler for a day. Amid the feasting, it is customary for friends, lovers, and traveling companions to exchange gifts.  To access this content, you will need to be able to visit the merchant Bodahn in the party camp.
+
+Includes:
+•	Ten unique feastday gifts that your party members are sure to love. Each gift is specific to one potential companion.
+•	Two types of lousy gifts to let your companions know you weren't completely serious.
+•	A chance to explore the approval system in Dragon Age: Origins at greater depth by making your companions adore you.
+
+To find the gifts:
+•	Bodahn stocks the gifts in his store at the party camp year-round.]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[POZNÁMKA: ABYSTE MOHLI NAKUPOVAT JAK SVÁTEČNÍ DÁRKY, TAK SVÁTEČNÍ LEGRÁCKY SE SLEVOU, ZAKUPTE SI RADĚJI SVÁTEČNÍ KOMBINACI!
+
+Velkolepé svátky Satinalie jsou po celém Thedasu slaveny nákladnými hostinami a bujarými veselicemi. V průběhu oslav si přátelé a milenci navzájem dávají dárky. 
+
+Chcete-li se dostat k tomuto obsahu, musíte navštívit obchodníka Bodahna v táboře družiny.
+
+Obsahuje:
+* Deset jedinečných svátečních dárků, které se vašim společníkům budou určitě líbit. Každý dárek je vhodný pro jednoho potenciálního společníka.
+* Dva typy pochybných dárků, díky kterým společníci poznají, že to nemyslíte tak úplně vážně.
+* Šanci lépe poznat systém věrnosti v Dragon Age: Prameny, protože vaši společníci vás budou zbožňovat.
+
+Jak najít dárky:
+* Bodahn dárky po celý rok skladuje ve svém obchodě v táboře družiny.]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[FIGYELEM: HOGY KEDVEZMÉNYES ÁRON JUSS A LAKOMA-NAPI AJÁNDÉKOKHOZ ÉS TRÉFÁKHOZ, VEDD MEG INKÁBB A LAKOMA-NAPI KOMBÓ CSOMAGOT!
+
+Satinalia ünnepe a bőséges lakomák, a szertelen vidámság és a bolondból csinált uralkodók napja Thedas-szerte. A vigasság közepette a barátok, szeretők és útitársak hagyományosan megtréfálják egymást.
+
+E tartalom eléréséhez fel kell keresned Bodahn kereskedőt a csapat táborában.
+
+Tartalma:
+* Tíz egyedi lakoma-napi ajándék, melyeket garantáltan imádni fognak csapatod tagjai. Minden egyes csapattag a hozzá illő ajándékot kapja.
+* Kétféle kitolás, hogy társaid rájöjjenek: nem veszed véresen komolyan a dolgokat.
+* Lehetőség a Dragon Age: Vérvonalak elfogadás rendszerének mélyebb megismerésére társaid imádatának elnyerése útján.
+
+Az ajándékok elérése:
+* Bodahn boltja a csapat táborában egész évben kínálja őket.]]>
+				</hu-hu>
+			</Description>
+			<Image>feastday_gifts_module</Image>
+			<Rating DefaultText="M for Mature">
+				<en-us>
+					<![CDATA[M for Mature]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[M pour public mature]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[M come Maturo]]>
+				</it-it>
+				<de-de>
+					<![CDATA[M for Mature]]>
+				</de-de>
+				<es-es>
+					<![CDATA[M (adultos)]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[PEGI 18+]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA["В" значит Взрослый]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[M for Mature]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[M for Mature]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[M (felnőtteknek)]]>
+				</hu-hu>
+			</Rating>
+			<RatingDescription DefaultText="M for Mature">
+				<en-us>
+					<![CDATA[M for Mature]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[M pour public mature]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[M come Maturo]]>
+				</it-it>
+				<de-de>
+					<![CDATA[M for Mature]]>
+				</de-de>
+				<es-es>
+					<![CDATA[M (adultos)]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[PEGI 18+]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA["В" значит Взрослый]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[M for Mature]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[M for Mature]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[M (felnőtteknek)]]>
+				</hu-hu>
+			</RatingDescription>
+			<URL DefaultText="http://go.bioware.com/dragonage/store/en-us/feastday">
+				<en-us>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/feastday]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[http://go.bioware.com/dragonage/store/fr-fr/feastday]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[http://go.bioware.com/dragonage/store/it-it/feastday]]>
+				</it-it>
+				<de-de>
+					<![CDATA[http://go.bioware.com/dragonage/store/de-de/feastday]]>
+				</de-de>
+				<es-es>
+					<![CDATA[http://go.bioware.com/dragonage/store/es-es/feastday]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[http://go.bioware.com/dragonage/store/pl-pl/feastday]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[http://go.bioware.com/dragonage/store/ru-ru/feastday]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/feastday]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[http://go.bioware.com/dragonage/store/en-us/feastday (stránka v angličtině)]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[http://go.bioware.com/dragonage/store/hu-hu/feastday]]>
+				</hu-hu>
+			</URL>
+			<ReleaseDate>10/03/2010</ReleaseDate>
+			<Version>.11385</Version>
+			<GameVersion>11385</GameVersion>
+			<Type>1</Type>
+			<Publisher DefaultText="Electronic Arts">
+				<en-us>
+					<![CDATA[Electronic Arts]]>
+				</en-us>
+				<fr-fr>
+					<![CDATA[Electronic Arts]]>
+				</fr-fr>
+				<it-it>
+					<![CDATA[Electronic Arts]]>
+				</it-it>
+				<de-de>
+					<![CDATA[Electronic Arts]]>
+				</de-de>
+				<es-es>
+					<![CDATA[Electronic Arts]]>
+				</es-es>
+				<pl-pl>
+					<![CDATA[Electronic Arts]]>
+				</pl-pl>
+				<ru-ru>
+					<![CDATA[Electronic Arts]]>
+				</ru-ru>
+				<pseudo>
+					<![CDATA[Electronic Arts]]>
+				</pseudo>
+				<cs-cz>
+					<![CDATA[Electronic Arts]]>
+				</cs-cz>
+				<hu-hu>
+					<![CDATA[Electronic Arts]]>
+				</hu-hu>
+			</Publisher>
+			<PrereqList/>
+			<FileList>
+				<Folder src="packages/" Type="package"/>
+				<Folder src="addins/" Type="addin"/>
+			</FileList>
+		</AddInItem>
+	</AddInsList>
+</Manifest>

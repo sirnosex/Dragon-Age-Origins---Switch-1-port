@@ -1,0 +1,19 @@
+{
+ "name": "shader_5C9754DABA5552D1.frag",
+ "stage": "frag",
+ "attributes": [],
+ "textures": {
+  "0": "2D"
+ },
+ "interpolators": [],
+ "inputs": [
+  0,
+  1
+ ],
+ "colors": [
+  0
+ ],
+ "has_jump": false,
+ "uses_bools": false,
+ "kill": false
+}

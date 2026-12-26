@@ -1,0 +1,25 @@
+{
+ "name": "shader_3A1E41A9136908F9.vert",
+ "stage": "vert",
+ "attributes": [
+  {
+   "index": 0,
+   "slot": 95,
+   "offset_words": 0,
+   "format": "FMT_32_32_FLOAT",
+   "stride_words": 2,
+   "signed": true,
+   "integer": true,
+   "exp_adjust": 0,
+   "reg": 0,
+   "mask": 15
+  }
+ ],
+ "textures": {},
+ "interpolators": [],
+ "inputs": [],
+ "colors": [],
+ "has_jump": false,
+ "uses_bools": false,
+ "kill": false
+}
